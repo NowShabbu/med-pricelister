@@ -1,0 +1,7226 @@
+[
+  {
+    "id": 50,
+    "name": "Brogel",
+    "ingredient": "Spirulina",
+    "strength": "500 mg",
+    "manufacturer": "Bronson  Laboratories (BD) Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 51,
+    "name": "Braintel",
+    "ingredient": "Brahmi Rasayan",
+    "strength": NaN,
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 52,
+    "name": "Bolardi",
+    "ingredient": "Saccharomyces Boulardii",
+    "strength": "500 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 53,
+    "name": "Bolardi",
+    "ingredient": "Saccharomyces Boulardii",
+    "strength": "250 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 54,
+    "name": "Bliss",
+    "ingredient": "Silymarin [Milk thistle]",
+    "strength": "140 mg",
+    "manufacturer": "Purnava Limited",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 55,
+    "name": "Black Cohos",
+    "ingredient": "Black Cohosh [Cimicifuga Racemosa]",
+    "strength": "40 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 6.5
+  },
+  {
+    "id": 56,
+    "name": "Biovit-E",
+    "ingredient": "Vitamin E [Alpha Tocopherol Acetate]",
+    "strength": "200 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 57,
+    "name": "Bioprem",
+    "ingredient": "Biotin",
+    "strength": "2500 mcg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 58,
+    "name": "Bioprem",
+    "ingredient": "Biotin",
+    "strength": "1000 mcg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 59,
+    "name": "Bioglo",
+    "ingredient": "Biotin",
+    "strength": "1000 mcg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 60,
+    "name": "Bioglo",
+    "ingredient": "Biotin",
+    "strength": "2500 mcg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 61,
+    "name": "Biogen",
+    "ingredient": "Collagen II & GAGs",
+    "strength": "1 gm",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 26.33
+  },
+  {
+    "id": 62,
+    "name": "Bio-7",
+    "ingredient": "Biotin",
+    "strength": "1000 mcg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 63,
+    "name": "Bilogin",
+    "ingredient": "Ginkgo Biloba",
+    "strength": "60 mg",
+    "manufacturer": "Alien Pharma",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 64,
+    "name": "Biloba",
+    "ingredient": "Ginkgo Biloba",
+    "strength": "60 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 65,
+    "name": "Betaburn",
+    "ingredient": "\u03b2-Sitosterol",
+    "strength": "0.25% w/w",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 66,
+    "name": "Bel",
+    "ingredient": "Belgiri [Bael fruit + Connessi bark]",
+    "strength": "(1 gm+0.5 gm)/5 ml",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 67,
+    "name": "Basokof",
+    "ingredient": "Herbal cough syrup [Vasakarista]",
+    "strength": NaN,
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 68,
+    "name": "Basak",
+    "ingredient": "Herbal cough syrup [Vasakarista]",
+    "strength": NaN,
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 69,
+    "name": "Bandish",
+    "ingredient": "Bandish [Oak Galls, Tannic acid]",
+    "strength": "15.63 mg+78.12 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 70,
+    "name": "Balarist-A",
+    "ingredient": "Balarista",
+    "strength": NaN,
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2099,
+    "name": "B-Mycin",
+    "ingredient": "Neomycin Sulfate + Bacitracin Zinc",
+    "strength": "(5 mg+250 IU)/gm",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2100,
+    "name": "B-Dexa",
+    "ingredient": "Dexamethasone",
+    "strength": "0.5 mg",
+    "manufacturer": "Belsen Pharmaceuticals Ltd.",
+    "unitPrice": 0.5
+  },
+  {
+    "id": 2101,
+    "name": "B-Cort",
+    "ingredient": "Betamethasone Sodium Phosphate",
+    "strength": "0.10%",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2102,
+    "name": "B-Cef",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Belsen Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 2103,
+    "name": "B-Cef",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Belsen Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2104,
+    "name": "B-Card",
+    "ingredient": "Atenolol",
+    "strength": "50 mg",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 0.77
+  },
+  {
+    "id": 2105,
+    "name": "B-50 Forte",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2106,
+    "name": "B-50 Forte",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 1.25
+  },
+  {
+    "id": 2107,
+    "name": "B-50 Forte",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2108,
+    "name": "B Easy",
+    "ingredient": "Montelukast Sodium",
+    "strength": "5 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 7.01
+  },
+  {
+    "id": 2109,
+    "name": "B Easy",
+    "ingredient": "Montelukast Sodium",
+    "strength": "10 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 2130,
+    "name": "Baclodol",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2131,
+    "name": "Baclobac",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 2132,
+    "name": "Baclobac",
+    "ingredient": "Baclofen",
+    "strength": "5 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 4.52
+  },
+  {
+    "id": 2133,
+    "name": "Baclium",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2134,
+    "name": "Baclax",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2135,
+    "name": "Backtone",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 2136,
+    "name": "Backtone",
+    "ingredient": "Baclofen",
+    "strength": "5 mg",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 5.5
+  },
+  {
+    "id": 2137,
+    "name": "Bacilex",
+    "ingredient": "Pivmecillinam",
+    "strength": "200 mg",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 2138,
+    "name": "Bacilax",
+    "ingredient": "Probiotic Combination [9 Billion]",
+    "strength": "9 billion",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 2139,
+    "name": "Bacifen",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2140,
+    "name": "Bacben",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2141,
+    "name": "Bacaid",
+    "ingredient": "Baclofen",
+    "strength": "5 mg",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 2142,
+    "name": "Bacaid",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 8.27
+  },
+  {
+    "id": 2143,
+    "name": "Babysol Junior",
+    "ingredient": "Sodium Chloride + Dextrose",
+    "strength": "0.45%+5%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2144,
+    "name": "Babysol",
+    "ingredient": "Sodium Chloride + Dextrose",
+    "strength": "0.225%+5%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2145,
+    "name": "Babykion",
+    "ingredient": "Phytomenadione (Injection)",
+    "strength": "2 mg/0.2 ml",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2146,
+    "name": "Baby Zinc",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 1.76
+  },
+  {
+    "id": 2147,
+    "name": "Baby saline",
+    "ingredient": "Sodium Chloride + Dextrose",
+    "strength": "0.225%+5%",
+    "manufacturer": "Libra Infusions Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2148,
+    "name": "Babiz",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2149,
+    "name": "B3",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Al-Madina Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 2150,
+    "name": "B126",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2151,
+    "name": "B-Zn",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2152,
+    "name": "B-Vit 4",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2153,
+    "name": "B-Sol",
+    "ingredient": "Balanced Salt Solution",
+    "strength": NaN,
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2154,
+    "name": "B-Prolol",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "2.5 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 6.01
+  },
+  {
+    "id": 2155,
+    "name": "B-Plus",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2156,
+    "name": "B-Plex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 0.46
+  },
+  {
+    "id": 2157,
+    "name": "B-Plex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2158,
+    "name": "B-One",
+    "ingredient": "Thiamine Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.74
+  },
+  {
+    "id": 2159,
+    "name": "B-Mycin",
+    "ingredient": "Neomycin Sulfate + Bacitracin Zinc",
+    "strength": "(5 mg+500 IU)/gm",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2161,
+    "name": "Bactin",
+    "ingredient": "Ciprofloxacin",
+    "strength": "250 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 8.54
+  },
+  {
+    "id": 2162,
+    "name": "Bactin",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2163,
+    "name": "Bactikil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 2164,
+    "name": "Bactikil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2165,
+    "name": "Bactikil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 2166,
+    "name": "Bactazim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 2167,
+    "name": "Bactazim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2168,
+    "name": "Bactazim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 2169,
+    "name": "Bactamox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2170,
+    "name": "Bactamox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 5.81
+  },
+  {
+    "id": 2171,
+    "name": "Bactamox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2172,
+    "name": "Bactamox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 3.38
+  },
+  {
+    "id": 2173,
+    "name": "Bactacef DS",
+    "ingredient": "Cephradine",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2174,
+    "name": "Bactacef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2175,
+    "name": "Bactacef",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 12.5
+  },
+  {
+    "id": 2176,
+    "name": "Bactab",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 2177,
+    "name": "Bacron",
+    "ingredient": "Mupirocin",
+    "strength": "2% w/w",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2178,
+    "name": "Bacofen",
+    "ingredient": "Baclofen",
+    "strength": "5 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 2179,
+    "name": "Bacofen",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2180,
+    "name": "Bacnil",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2181,
+    "name": "Bacmax",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2182,
+    "name": "Bacmax",
+    "ingredient": "Baclofen",
+    "strength": "5 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 2183,
+    "name": "Baclon",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 8.06
+  },
+  {
+    "id": 2184,
+    "name": "Baclon",
+    "ingredient": "Baclofen",
+    "strength": "5 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 4.54
+  },
+  {
+    "id": 2185,
+    "name": "Baclomax",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2186,
+    "name": "Baclomark",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Hallmark Pharmaceuticals Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 2187,
+    "name": "Bacloflex",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2188,
+    "name": "Baclofen",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 2189,
+    "name": "Baclofen",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 2190,
+    "name": "Baclof",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 9.5
+  },
+  {
+    "id": 2192,
+    "name": "Bambelor",
+    "ingredient": "Bambuterol Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 2193,
+    "name": "Bambelor",
+    "ingredient": "Bambuterol Hydrochloride",
+    "strength": "20 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 2194,
+    "name": "Bambelor",
+    "ingredient": "Bambuterol Hydrochloride",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2195,
+    "name": "Baloxa",
+    "ingredient": "Baloxavir Marboxil",
+    "strength": "20 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2196,
+    "name": "Baloxa",
+    "ingredient": "Baloxavir Marboxil",
+    "strength": "40 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2197,
+    "name": "Balovir",
+    "ingredient": "Baloxavir Marboxil",
+    "strength": "40 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2198,
+    "name": "Baloflu",
+    "ingredient": "Baloxavir Marboxil",
+    "strength": "20 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2199,
+    "name": "Baloflu",
+    "ingredient": "Baloxavir Marboxil",
+    "strength": "40 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2200,
+    "name": "Balo",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 7.58
+  },
+  {
+    "id": 2201,
+    "name": "Balancia",
+    "ingredient": "Citicoline Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 2202,
+    "name": "Bakticef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "2 gm/vial",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2203,
+    "name": "Bakticef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2204,
+    "name": "Bakticef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2205,
+    "name": "Bactropen",
+    "ingredient": "Mupirocin",
+    "strength": "2% w/w",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2206,
+    "name": "Bactrocin",
+    "ingredient": "Mupirocin",
+    "strength": "2% w/w",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2207,
+    "name": "Bactroban",
+    "ingredient": "Mupirocin",
+    "strength": "2% w/w",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2208,
+    "name": "Bactriben",
+    "ingredient": "Mupirocin",
+    "strength": "2% w/w",
+    "manufacturer": "DBL Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2209,
+    "name": "Bactovate",
+    "ingredient": "Betamethasone + Neomycin Sulphate (Topical)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2210,
+    "name": "Bactokil",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2211,
+    "name": "Bactokil",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 12.5
+  },
+  {
+    "id": 2212,
+    "name": "Bactokil",
+    "ingredient": "Cephradine",
+    "strength": "250 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 6.5
+  },
+  {
+    "id": 2213,
+    "name": "Bactoderm",
+    "ingredient": "Mupirocin",
+    "strength": "2% w/w",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2214,
+    "name": "Bactocycline",
+    "ingredient": "Tetracycline Hydrochloride (Oral)",
+    "strength": "250 mg",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 1.65
+  },
+  {
+    "id": 2215,
+    "name": "Bactin HC",
+    "ingredient": "Ciprofloxacin + Hydrocortisone Acetate",
+    "strength": "0.3%+1%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2216,
+    "name": "Bactin D",
+    "ingredient": "Ciprofloxacin + Dexamethasone",
+    "strength": "0.3%+0.1%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2217,
+    "name": "Bactin",
+    "ingredient": "Ciprofloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2218,
+    "name": "Bactin",
+    "ingredient": "Ciprofloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2219,
+    "name": "Bactin",
+    "ingredient": "Ciprofloxacin",
+    "strength": "750 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 18.06
+  },
+  {
+    "id": 2223,
+    "name": "Bdflox",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Bengal drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2224,
+    "name": "Bdflox",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Bengal drugs Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2225,
+    "name": "BC-Card",
+    "ingredient": "Amlodipine Besilate + Atenolol",
+    "strength": "5 mg+50 mg",
+    "manufacturer": "Al-Madina Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2226,
+    "name": "Barri",
+    "ingredient": "Baricitinib",
+    "strength": "4 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 2227,
+    "name": "Barixen",
+    "ingredient": "Baricitinib",
+    "strength": "2 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 2228,
+    "name": "Baritor",
+    "ingredient": "Baricitinib",
+    "strength": "2 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 2229,
+    "name": "Baritinib",
+    "ingredient": "Baricitinib",
+    "strength": "2 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 2230,
+    "name": "Barinix",
+    "ingredient": "Baricitinib",
+    "strength": "2 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 2231,
+    "name": "Barinib",
+    "ingredient": "Baricitinib",
+    "strength": "2 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 2232,
+    "name": "Barinez",
+    "ingredient": "Baricitinib",
+    "strength": "2 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 2233,
+    "name": "Barif",
+    "ingredient": "Febuxostat",
+    "strength": "40 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 12.03
+  },
+  {
+    "id": 2234,
+    "name": "Barif",
+    "ingredient": "Febuxostat",
+    "strength": "80 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 22.06
+  },
+  {
+    "id": 2235,
+    "name": "Baricit",
+    "ingredient": "Baricitinib",
+    "strength": "4 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 2236,
+    "name": "Baricit",
+    "ingredient": "Baricitinib",
+    "strength": "2 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 2237,
+    "name": "Baricent",
+    "ingredient": "Baricitinib",
+    "strength": "2 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 2238,
+    "name": "Barcavir",
+    "ingredient": "Entecavir",
+    "strength": "1 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 90.0
+  },
+  {
+    "id": 2239,
+    "name": "Barcavir",
+    "ingredient": "Entecavir",
+    "strength": "0.5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 48.0
+  },
+  {
+    "id": 2240,
+    "name": "Barbit",
+    "ingredient": "Phenobarbital",
+    "strength": "200 mg/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2241,
+    "name": "Barbit",
+    "ingredient": "Phenobarbital",
+    "strength": "20 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2242,
+    "name": "Barbit",
+    "ingredient": "Phenobarbital",
+    "strength": "60 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 1.14
+  },
+  {
+    "id": 2243,
+    "name": "Barbit",
+    "ingredient": "Phenobarbital",
+    "strength": "30 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.78
+  },
+  {
+    "id": 2244,
+    "name": "Banxyt",
+    "ingredient": "Flupentixol + Melitracen",
+    "strength": "0.5 mg+10 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 2245,
+    "name": "Bantovet-N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (Topical)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "DBL Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2246,
+    "name": "Bantovet-CL",
+    "ingredient": "Betamethasone + Clotrimazole",
+    "strength": "0.1%+1%",
+    "manufacturer": "DBL Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2247,
+    "name": "Bantovet",
+    "ingredient": "Betamethasone Valerate",
+    "strength": "0.10%",
+    "manufacturer": "DBL Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2248,
+    "name": "Bantovet",
+    "ingredient": "Betamethasone Valerate",
+    "strength": "0.10%",
+    "manufacturer": "DBL Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2249,
+    "name": "Bangay Ultra",
+    "ingredient": "Methyl Salicylate + Menthol + Camphor",
+    "strength": "30%+10%+4%",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2250,
+    "name": "Bangay",
+    "ingredient": "Methyl Salicylate + Menthol",
+    "strength": "30%+8%",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2251,
+    "name": "Bambutol",
+    "ingredient": "Bambuterol Hydrochloride",
+    "strength": "20 mg",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 2252,
+    "name": "Bambutol",
+    "ingredient": "Bambuterol Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 2254,
+    "name": "Beforte",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 0.57
+  },
+  {
+    "id": 2255,
+    "name": "Beforte",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 0.43
+  },
+  {
+    "id": 2256,
+    "name": "Beflam",
+    "ingredient": "Ibuprofen",
+    "strength": "400 mg",
+    "manufacturer": "Bengal drugs Ltd.",
+    "unitPrice": 1.82
+  },
+  {
+    "id": 2257,
+    "name": "Bedom",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Bengal drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2258,
+    "name": "Bedom",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Bengal drugs Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 2259,
+    "name": "Bedine",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Bengal drugs Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 2260,
+    "name": "Bederm",
+    "ingredient": "Clobetasol Propionate (Topical Preparation)",
+    "strength": "0.05%",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2261,
+    "name": "Becovir",
+    "ingredient": "Tenofovir Disoproxil Fumarate",
+    "strength": "300 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 85.25
+  },
+  {
+    "id": 2262,
+    "name": "Becovent",
+    "ingredient": "Beclomethasone Dipropionate (Inhaler)",
+    "strength": "100 mcg/puff",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2263,
+    "name": "Becosules Gold",
+    "ingredient": "Vitamin B complex + Vitamin C",
+    "strength": NaN,
+    "manufacturer": "Renata Limited",
+    "unitPrice": 3.02
+  },
+  {
+    "id": 2264,
+    "name": "Becosules",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Renata Limited",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 2265,
+    "name": "Becospray",
+    "ingredient": "Beclomethasone Dipropionate (Nasal Spray)",
+    "strength": "50 mcg/spray",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2266,
+    "name": "Becoson-M",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 2267,
+    "name": "Becoson",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2268,
+    "name": "Becoson",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.56
+  },
+  {
+    "id": 2269,
+    "name": "Becoral Dx",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "600 mg+400 IU",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2270,
+    "name": "Becoral D",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2271,
+    "name": "Beconex ZI",
+    "ingredient": "Iron Polymaltose Complex + Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2272,
+    "name": "Beconex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2273,
+    "name": "Beconase",
+    "ingredient": "Beclomethasone Dipropionate (Nasal Spray)",
+    "strength": "50 mcg/spray",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2274,
+    "name": "Becobion",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2275,
+    "name": "Beclovan",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2276,
+    "name": "Beclovan",
+    "ingredient": "Baclofen",
+    "strength": "5 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 5.5
+  },
+  {
+    "id": 2277,
+    "name": "Beclomin",
+    "ingredient": "Beclomethasone Dipropionate (Inhaler)",
+    "strength": "250 mcg/puff",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2278,
+    "name": "Beclomin",
+    "ingredient": "Beclomethasone Dipropionate (Inhaler)",
+    "strength": "100 mcg/puff",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2279,
+    "name": "Beclomet",
+    "ingredient": "Beclomethasone Dipropionate (Nasal Spray)",
+    "strength": "50 mcg/spray",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2280,
+    "name": "Beclocort (HFA)",
+    "ingredient": "Beclomethasone Dipropionate (Inhaler)",
+    "strength": "250 mcg/puff",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2281,
+    "name": "Beclocort (HFA)",
+    "ingredient": "Beclomethasone Dipropionate (Inhaler)",
+    "strength": "100 mcg/puff",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2282,
+    "name": "Bec Plus",
+    "ingredient": "Super antioxidant [vitamins & minerals]",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 4.02
+  },
+  {
+    "id": 2283,
+    "name": "Bec",
+    "ingredient": "Betacarotene + Vitamin C + Vitamin E",
+    "strength": "6 mg+200 mg+50 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 2.26
+  },
+  {
+    "id": 2285,
+    "name": "Benadip",
+    "ingredient": "Amlodipine Besilate + Benazepril Hydrochloride",
+    "strength": "2.5 mg+10 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 2286,
+    "name": "Benadip",
+    "ingredient": "Amlodipine Besilate + Benazepril Hydrochloride",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2287,
+    "name": "Bena-Flu",
+    "ingredient": "Diphenhydramine Hydrochloride",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2288,
+    "name": "Ben-Kof",
+    "ingredient": "Dextromethorphan + Phenylephrine + Triprolidine",
+    "strength": "(20 mg+10 mg+2.5 mg)/5 ml",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2289,
+    "name": "Ben-A",
+    "ingredient": "Albendazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2290,
+    "name": "Ben-A",
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 5.01
+  },
+  {
+    "id": 2291,
+    "name": "Bemvas",
+    "ingredient": "Bempedoic acid",
+    "strength": "180 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2292,
+    "name": "Bemsivir",
+    "ingredient": "Remdesivir",
+    "strength": "5 mg/ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2293,
+    "name": "Bempid",
+    "ingredient": "Bempedoic acid",
+    "strength": "180 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 2294,
+    "name": "Belsar",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "40 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 2295,
+    "name": "Belsar",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2296,
+    "name": "Beloxin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Belsen Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2297,
+    "name": "Belox",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2298,
+    "name": "Belox",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2299,
+    "name": "Belox",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "250 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 5.5
+  },
+  {
+    "id": 2300,
+    "name": "Belopid",
+    "ingredient": "Bempedoic acid",
+    "strength": "180 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2301,
+    "name": "Belocef DS",
+    "ingredient": "Cephradine",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2302,
+    "name": "Belocef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2303,
+    "name": "Belocef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2304,
+    "name": "Belocef",
+    "ingredient": "Cephradine",
+    "strength": "250 mg",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 12.05
+  },
+  {
+    "id": 2305,
+    "name": "Belinta",
+    "ingredient": "Ticagrelor",
+    "strength": "60 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 2306,
+    "name": "Belinta",
+    "ingredient": "Ticagrelor",
+    "strength": "90 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 48.0
+  },
+  {
+    "id": 2307,
+    "name": "Belas",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2308,
+    "name": "Beklo",
+    "ingredient": "Baclofen",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2309,
+    "name": "Beklo",
+    "ingredient": "Baclofen",
+    "strength": "25 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 20.08
+  },
+  {
+    "id": 2310,
+    "name": "Beklo",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 9.5
+  },
+  {
+    "id": 2311,
+    "name": "Beklo",
+    "ingredient": "Baclofen",
+    "strength": "5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 5.5
+  },
+  {
+    "id": 2312,
+    "name": "Beforte-Z",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2313,
+    "name": "Beforte-M",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 1.1
+  },
+  {
+    "id": 2316,
+    "name": "Benocef",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2317,
+    "name": "Benmet",
+    "ingredient": "Metronidazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2318,
+    "name": "Benmet",
+    "ingredient": "Metronidazole",
+    "strength": "400 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 1.26
+  },
+  {
+    "id": 2319,
+    "name": "Benlor",
+    "ingredient": "Desloratadine",
+    "strength": "5 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 2320,
+    "name": "Benkill CV",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "500 mg+125 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 2321,
+    "name": "Benkill CV",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "250 mg+62.5 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 2322,
+    "name": "Benkill",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 2323,
+    "name": "Benkill",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 2324,
+    "name": "Benidon",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2325,
+    "name": "Benidon",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 2326,
+    "name": "Benformin",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 2327,
+    "name": "Benformin",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2328,
+    "name": "Benfloxin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2329,
+    "name": "Benfast",
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 4.02
+  },
+  {
+    "id": 2330,
+    "name": "Bendopa",
+    "ingredient": "Levodopa + Benserazide",
+    "strength": "100 mg+25 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 2331,
+    "name": "Bendopa",
+    "ingredient": "Levodopa + Benserazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 2332,
+    "name": "Bendopa",
+    "ingredient": "Levodopa + Benserazide",
+    "strength": "200 mg+50 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 2333,
+    "name": "Bendil",
+    "ingredient": "Diphenhydramine Hydrochloride + Zinc Acetate",
+    "strength": "2%+0.1%",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2334,
+    "name": "Bendex",
+    "ingredient": "Mebendazole",
+    "strength": "100 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 1.15
+  },
+  {
+    "id": 2335,
+    "name": "Bendex",
+    "ingredient": "Mebendazole",
+    "strength": "500 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 2336,
+    "name": "Bendamax",
+    "ingredient": "Bendamustine",
+    "strength": "25 mg/vial",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2337,
+    "name": "Benda DS",
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 2338,
+    "name": "Bencart",
+    "ingredient": "Glucosamine Sulfate + Chondroitin",
+    "strength": "250 mg+200 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2339,
+    "name": "Benazin",
+    "ingredient": "Tetrabenazine",
+    "strength": "25 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 2340,
+    "name": "Benazin",
+    "ingredient": "Tetrabenazine",
+    "strength": "12.5 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 2341,
+    "name": "Benalgin XR",
+    "ingredient": "Paracetamol",
+    "strength": "665 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 2342,
+    "name": "Benalgin Plus",
+    "ingredient": "Paracetamol + Caffeine",
+    "strength": "500 mg+65 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 2343,
+    "name": "Benalgin",
+    "ingredient": "Paracetamol",
+    "strength": "120 mg/5 ml",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2344,
+    "name": "Benadip",
+    "ingredient": "Amlodipine Besilate + Benazepril Hydrochloride",
+    "strength": "10 mg+20 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2347,
+    "name": "Benzith",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2348,
+    "name": "Benzit",
+    "ingredient": "Flupentixol + Melitracen",
+    "strength": "0.5 mg+10 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 2349,
+    "name": "Benzenod",
+    "ingredient": "Rivastigmine Tartrate",
+    "strength": "1.5 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 23.0
+  },
+  {
+    "id": 2350,
+    "name": "Benzenod",
+    "ingredient": "Rivastigmine Tartrate",
+    "strength": "3 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 2351,
+    "name": "Benzapen",
+    "ingredient": "Benzathine Penicillin",
+    "strength": "12 lac units/vial",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2352,
+    "name": "Benzalic",
+    "ingredient": "Benzoic Acid + Salicylic Acid",
+    "strength": "6%+3%",
+    "manufacturer": "Central Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2353,
+    "name": "Benzac",
+    "ingredient": "Benzoyl Peroxide",
+    "strength": "4%",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2354,
+    "name": "Benzabiol",
+    "ingredient": "Benzyl Benzoate",
+    "strength": "1.25 gm/5 ml",
+    "manufacturer": "Aztec Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2355,
+    "name": "Benz",
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "manufacturer": "Belsen Pharmaceuticals Ltd.",
+    "unitPrice": 3.2
+  },
+  {
+    "id": 2356,
+    "name": "Benvit-Z",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2357,
+    "name": "Benvit-Z",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 2358,
+    "name": "Benvit M",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 1.8
+  },
+  {
+    "id": 2359,
+    "name": "Benvit B",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.52
+  },
+  {
+    "id": 2360,
+    "name": "Benvit B",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2361,
+    "name": "Bentol",
+    "ingredient": "Silver Sulfadiazine",
+    "strength": "1%",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2362,
+    "name": "Bentid",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 2363,
+    "name": "Bensal",
+    "ingredient": "Benzoic Acid + Salicylic Acid",
+    "strength": "6%+3%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2364,
+    "name": "Benquil",
+    "ingredient": "Midazolam",
+    "strength": "15 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2365,
+    "name": "Benquil",
+    "ingredient": "Midazolam",
+    "strength": "7.5 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2366,
+    "name": "Benprox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 2367,
+    "name": "Benprox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2368,
+    "name": "Benprox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "750 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 2369,
+    "name": "Benozol BR",
+    "ingredient": "Brinzolamide + Brimonidine Tartrate",
+    "strength": "1%+0.2%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2370,
+    "name": "Benozol",
+    "ingredient": "Brinzolamide",
+    "strength": "1%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2371,
+    "name": "Benoxil",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2372,
+    "name": "Benoxil",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 6.73
+  },
+  {
+    "id": 2373,
+    "name": "Benoxiclin",
+    "ingredient": "Clindamycin + Benzoyl peroxide",
+    "strength": "1%+5%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2374,
+    "name": "Benostar",
+    "ingredient": "Benzydamine Hydrochloride",
+    "strength": "0.15%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2375,
+    "name": "Benosol",
+    "ingredient": "Benzyl Benzoate",
+    "strength": "1.25 gm/5 ml",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2376,
+    "name": "Benocef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2378,
+    "name": "Bestcef Forte",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2379,
+    "name": "Bestcef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 50.19
+  },
+  {
+    "id": 2380,
+    "name": "Bestcef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 2381,
+    "name": "Bestcef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2382,
+    "name": "Bestal",
+    "ingredient": "Iron + Folic acid + Vitamin B complex + Vitamin C",
+    "strength": NaN,
+    "manufacturer": "Modern Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 2383,
+    "name": "Besone-N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (Topical)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2384,
+    "name": "Besone",
+    "ingredient": "Betamethasone Valerate",
+    "strength": "0.10%",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2385,
+    "name": "Besixin",
+    "ingredient": "Besifloxacin",
+    "strength": "0.60%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2386,
+    "name": "Besiven",
+    "ingredient": "Besifloxacin",
+    "strength": "0.60%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2387,
+    "name": "Besigen",
+    "ingredient": "Besifloxacin",
+    "strength": "0.60%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2388,
+    "name": "Besiflox",
+    "ingredient": "Besifloxacin",
+    "strength": "0.60%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2389,
+    "name": "Besibac",
+    "ingredient": "Besifloxacin",
+    "strength": "0.60%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2390,
+    "name": "Besectil",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Bengal drugs Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 2391,
+    "name": "Berin Plus",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 4.45
+  },
+  {
+    "id": 2392,
+    "name": "Berin",
+    "ingredient": "Thiamine Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.75
+  },
+  {
+    "id": 2393,
+    "name": "Beridom",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Belsen Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 2394,
+    "name": "Beridom",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Belsen Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2395,
+    "name": "Berdinal",
+    "ingredient": "Phenobarbital",
+    "strength": "200 mg/ml",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2396,
+    "name": "Berdinal",
+    "ingredient": "Phenobarbital",
+    "strength": "30 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.78
+  },
+  {
+    "id": 2397,
+    "name": "Bepotas",
+    "ingredient": "Bepotastine Besilate",
+    "strength": "1.50%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2398,
+    "name": "Bepost",
+    "ingredient": "Bepotastine Besilate",
+    "strength": "1.50%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2399,
+    "name": "Bepol Plus",
+    "ingredient": "Paracetamol + Caffeine",
+    "strength": "500 mg+65 mg",
+    "manufacturer": "Bengal drugs Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 2400,
+    "name": "Bepol",
+    "ingredient": "Paracetamol",
+    "strength": "120 mg/5 ml",
+    "manufacturer": "Bengal drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2401,
+    "name": "Bepogen",
+    "ingredient": "Bepotastine Besilate",
+    "strength": "1.50%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2402,
+    "name": "Beonac",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "50 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.7
+  },
+  {
+    "id": 2403,
+    "name": "Benzyl Lotion",
+    "ingredient": "Benzyl Benzoate",
+    "strength": "1.25 gm/5 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2404,
+    "name": "Benzopam",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 2405,
+    "name": "Benzol",
+    "ingredient": "Metronidazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Bengal drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2406,
+    "name": "Benzol",
+    "ingredient": "Metronidazole",
+    "strength": "400 mg",
+    "manufacturer": "Bengal drugs Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 2407,
+    "name": "Benzith",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 2409,
+    "name": "Betadine",
+    "ingredient": "Povidone Iodine",
+    "strength": "1% w/v",
+    "manufacturer": "Mundipharma (BD) Pvt. Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2410,
+    "name": "Betadine",
+    "ingredient": "Povidone Iodine",
+    "strength": "7.5% w/v",
+    "manufacturer": "Mundipharma (BD) Pvt. Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2411,
+    "name": "Betaderm N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (Topical)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2412,
+    "name": "Betaderm",
+    "ingredient": "Betamethasone Valerate",
+    "strength": "0.10%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2413,
+    "name": "Betacor HZ",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "2.5 mg+6.25 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2414,
+    "name": "Betacor HZ",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "5 mg+6.25 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2415,
+    "name": "Betacor AM",
+    "ingredient": "Bisoprolol Fumarate + Amlodipine Besilate",
+    "strength": "2.5 mg+5 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2416,
+    "name": "Betacor",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "5 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2417,
+    "name": "Betacor",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "2.5 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2418,
+    "name": "Betacin-N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (E/E)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2419,
+    "name": "Betacin-N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (E/E)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2420,
+    "name": "Betacard",
+    "ingredient": "Metoprolol Tartrate",
+    "strength": "50 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 2421,
+    "name": "Betacap TR",
+    "ingredient": "Propranolol Hydrochloride",
+    "strength": "40 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 2.51
+  },
+  {
+    "id": 2422,
+    "name": "Betacal",
+    "ingredient": "Amlodipine Besilate + Atenolol",
+    "strength": "5 mg+50 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 2423,
+    "name": "Betabis-A",
+    "ingredient": "Bisoprolol Fumarate + Amlodipine Besilate",
+    "strength": "2.5 mg+5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2424,
+    "name": "Betabis Plus",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "2.5 mg+6.25 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2425,
+    "name": "Betabis Plus",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "5 mg+6.25 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2426,
+    "name": "Betabis",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 2427,
+    "name": "Betabis",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "2.5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 6.01
+  },
+  {
+    "id": 2428,
+    "name": "Betabis",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "10 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 2429,
+    "name": "Bet-CL",
+    "ingredient": "Betamethasone + Clotrimazole",
+    "strength": "0.1%+1%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2430,
+    "name": "Bet-CL",
+    "ingredient": "Betamethasone + Clotrimazole",
+    "strength": "0.05%+1%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2431,
+    "name": "Bet-CG",
+    "ingredient": "Betamethasone + Clotrimazole + Gentamicin",
+    "strength": "0.05%+1%+0.1%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2432,
+    "name": "Bet-A",
+    "ingredient": "Betamethasone",
+    "strength": "0.5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.85
+  },
+  {
+    "id": 2433,
+    "name": "Bet-A",
+    "ingredient": "Betamethasone Valerate",
+    "strength": "0.10%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2434,
+    "name": "Bet-A",
+    "ingredient": "Betamethasone Valerate",
+    "strength": "0.10%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2435,
+    "name": "Bestron",
+    "ingredient": "Conjugated Estrogen + Bazedoxifene",
+    "strength": "0.45 mg+20 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 80.0
+  },
+  {
+    "id": 2436,
+    "name": "Bestcol",
+    "ingredient": "Rosuvastatin",
+    "strength": "10 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 25.18
+  },
+  {
+    "id": 2437,
+    "name": "Bestcol",
+    "ingredient": "Rosuvastatin",
+    "strength": "5 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2438,
+    "name": "Bestcol",
+    "ingredient": "Rosuvastatin",
+    "strength": "20 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 2440,
+    "name": "Betanosol-N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (Topical)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2441,
+    "name": "Betanol-A",
+    "ingredient": "Amlodipine Besilate + Atenolol",
+    "strength": "5 mg+50 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 2442,
+    "name": "Betanol",
+    "ingredient": "Atenolol",
+    "strength": "50 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.77
+  },
+  {
+    "id": 2443,
+    "name": "Betanol",
+    "ingredient": "Atenolol",
+    "strength": "25 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.45
+  },
+  {
+    "id": 2444,
+    "name": "Betanol",
+    "ingredient": "Atenolol",
+    "strength": "100 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 1.37
+  },
+  {
+    "id": 2445,
+    "name": "Betanic",
+    "ingredient": "Betacarotene + Vitamin C + Vitamin E",
+    "strength": "6 mg+200 mg+50 mg",
+    "manufacturer": "Modern Pharmaceuticals Ltd.",
+    "unitPrice": 3.75
+  },
+  {
+    "id": 2446,
+    "name": "Betanem",
+    "ingredient": "Meropenem Trihydrate",
+    "strength": "1 gm/vial",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2447,
+    "name": "Betanem",
+    "ingredient": "Meropenem Trihydrate",
+    "strength": "500 mg/vial",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2448,
+    "name": "Betamycin",
+    "ingredient": "Betamethasone + Neomycin Sulphate (Topical)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Supreme Pharmaceutical Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2449,
+    "name": "Betameson-N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (Topical)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2450,
+    "name": "Betameson-CL",
+    "ingredient": "Betamethasone + Clotrimazole",
+    "strength": "0.05%+1%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2451,
+    "name": "Betameson",
+    "ingredient": "Betamethasone Dipropionate",
+    "strength": "0.05%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2452,
+    "name": "Betameson",
+    "ingredient": "Betamethasone Dipropionate",
+    "strength": "0.05%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2453,
+    "name": "Betamesal",
+    "ingredient": "Betamethasone Dipropionate + Salicylic Acid",
+    "strength": "0.05%+2%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2454,
+    "name": "Betamesal",
+    "ingredient": "Betamethasone Dipropionate + Salicylic Acid",
+    "strength": "0.05%+3%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2455,
+    "name": "Betaloc-XR",
+    "ingredient": "Metoprolol Tartrate",
+    "strength": "100 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 6.05
+  },
+  {
+    "id": 2456,
+    "name": "Betaloc-XR",
+    "ingredient": "Metoprolol Tartrate",
+    "strength": "50 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 2457,
+    "name": "Betaloc",
+    "ingredient": "Metoprolol Tartrate",
+    "strength": "50 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 2.05
+  },
+  {
+    "id": 2458,
+    "name": "Betaloc",
+    "ingredient": "Metoprolol Tartrate",
+    "strength": "25 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 1.55
+  },
+  {
+    "id": 2459,
+    "name": "Betagan",
+    "ingredient": "Levobunolol",
+    "strength": "0.50%",
+    "manufacturer": "Allergan, Inc.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2460,
+    "name": "Betafix Plus",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "2.5 mg+6.25 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2461,
+    "name": "Betafix Plus",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "5 mg+6.25 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2462,
+    "name": "Betafix AM",
+    "ingredient": "Bisoprolol Fumarate + Amlodipine Besilate",
+    "strength": "2.5 mg+5 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2463,
+    "name": "Betafix",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "2.5 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2464,
+    "name": "Betafix",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "5 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2465,
+    "name": "Betadine",
+    "ingredient": "Povidone Iodine",
+    "strength": "5% w/v",
+    "manufacturer": "Mundipharma (BD) Pvt. Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2466,
+    "name": "Betadine",
+    "ingredient": "Povidone Iodine",
+    "strength": "10% w/v",
+    "manufacturer": "Mundipharma (BD) Pvt. Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2467,
+    "name": "Betadine",
+    "ingredient": "Povidone Iodine",
+    "strength": "5% w/w",
+    "manufacturer": "Mundipharma (BD) Pvt. Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2471,
+    "name": "Betmira ER",
+    "ingredient": "Mirabegron",
+    "strength": "25 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 2472,
+    "name": "Betmira ER",
+    "ingredient": "Mirabegron",
+    "strength": "50 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 55.0
+  },
+  {
+    "id": 2473,
+    "name": "Betaxol",
+    "ingredient": "Betaxolol Hydrochloride",
+    "strength": "0.25%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2474,
+    "name": "Betavate-N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (Topical)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2475,
+    "name": "Betavate-CL",
+    "ingredient": "Betamethasone + Clotrimazole",
+    "strength": "0.1%+1%",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2476,
+    "name": "Betaval N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (Topical)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2477,
+    "name": "Betaval N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (Topical)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2478,
+    "name": "Betaval",
+    "ingredient": "Betamethasone Valerate",
+    "strength": "0.10%",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2479,
+    "name": "Betaval",
+    "ingredient": "Betamethasone Valerate",
+    "strength": "0.10%",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2480,
+    "name": "Betatin",
+    "ingredient": "Betahistine Dihydrochloride",
+    "strength": "8 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 2481,
+    "name": "Betatin",
+    "ingredient": "Betahistine Dihydrochloride",
+    "strength": "16 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 2482,
+    "name": "Betastin",
+    "ingredient": "Bepotastine Besilate",
+    "strength": "1.50%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2483,
+    "name": "Betason N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (Topical)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Reman Drug Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2484,
+    "name": "Betason N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (E/E)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Reman Drug Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2485,
+    "name": "Betason N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (E/E)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Reman Drug Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2486,
+    "name": "Betasil",
+    "ingredient": "Bepotastine Besilate",
+    "strength": "1.50%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2487,
+    "name": "Betaseptic",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Mundipharma (BD) Pvt. Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2488,
+    "name": "Betasef DS",
+    "ingredient": "Cephradine",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2489,
+    "name": "Betasef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2490,
+    "name": "Betasef",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2491,
+    "name": "Betasef",
+    "ingredient": "Cephradine",
+    "strength": "250 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2492,
+    "name": "Betasef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2493,
+    "name": "Betasec",
+    "ingredient": "Atenolol",
+    "strength": "50 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.77
+  },
+  {
+    "id": 2494,
+    "name": "Betapro",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "2.5 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2495,
+    "name": "Betapro",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "5 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2496,
+    "name": "Betapro",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "10 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 2497,
+    "name": "Betapress",
+    "ingredient": "Atenolol",
+    "strength": "50 mg",
+    "manufacturer": "Cipla Limited",
+    "unitPrice": 0.68
+  },
+  {
+    "id": 2498,
+    "name": "Betaone",
+    "ingredient": "Metoprolol Tartrate",
+    "strength": "25 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 1.51
+  },
+  {
+    "id": 2499,
+    "name": "Betaone",
+    "ingredient": "Metoprolol Tartrate",
+    "strength": "50 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 2500,
+    "name": "Betanosol-N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (Topical)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2502,
+    "name": "Beuflox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "250 mg/sachet",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2503,
+    "name": "Beuflox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "750 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 2504,
+    "name": "Beuflox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "250 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 8.5
+  },
+  {
+    "id": 2505,
+    "name": "Beuflox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2506,
+    "name": "Beuflox",
+    "ingredient": "Ciprofloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2507,
+    "name": "Beuflox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "200 mg/100 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2508,
+    "name": "Beuflox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2509,
+    "name": "Beuflox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "125 mg/sachet",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2510,
+    "name": "Beucal D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 2511,
+    "name": "Betson-N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (Topical)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2512,
+    "name": "Betson-N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (E/E)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2513,
+    "name": "Betson-CL",
+    "ingredient": "Betamethasone + Clotrimazole",
+    "strength": "0.1%+1%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2514,
+    "name": "Betson-CL",
+    "ingredient": "Betamethasone + Clotrimazole",
+    "strength": "0.05%+1%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2515,
+    "name": "Betson",
+    "ingredient": "Betamethasone Dipropionate",
+    "strength": "0.05%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2516,
+    "name": "Betson",
+    "ingredient": "Betamethasone Dipropionate",
+    "strength": "0.05%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2517,
+    "name": "BetriXa",
+    "ingredient": "Betrixaban",
+    "strength": "40 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 65.0
+  },
+  {
+    "id": 2518,
+    "name": "BetriXa",
+    "ingredient": "Betrixaban",
+    "strength": "80 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 115.0
+  },
+  {
+    "id": 2519,
+    "name": "Betricin-N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (E/E)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2520,
+    "name": "Betricin-N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (E/E)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2521,
+    "name": "Betricin",
+    "ingredient": "Betamethasone Sodium Phosphate",
+    "strength": "0.10%",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2522,
+    "name": "Betovate CL",
+    "ingredient": "Betamethasone + Clotrimazole",
+    "strength": "0.1%+1%",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2523,
+    "name": "Betol",
+    "ingredient": "Betamethasone + Calcipotriol",
+    "strength": "0.05%+0.005%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2524,
+    "name": "Betnovate-N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (Topical)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2525,
+    "name": "Betnovate-N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (Topical)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2526,
+    "name": "Betnovate",
+    "ingredient": "Betamethasone Valerate",
+    "strength": "0.10%",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2527,
+    "name": "Betnovate",
+    "ingredient": "Betamethasone Valerate",
+    "strength": "0.10%",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2528,
+    "name": "Betnova",
+    "ingredient": "Betamethasone Valerate",
+    "strength": "0.10%",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2529,
+    "name": "Betnova",
+    "ingredient": "Betamethasone Valerate",
+    "strength": "0.10%",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2530,
+    "name": "Betnoson",
+    "ingredient": "Betamethasone Valerate",
+    "strength": "0.10%",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2531,
+    "name": "Betnelan",
+    "ingredient": "Betamethasone",
+    "strength": "0.5 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.76
+  },
+  {
+    "id": 2533,
+    "name": "Bextram Silver",
+    "ingredient": "Multivitamin & Multimineral [A-Z silver preparation]",
+    "strength": NaN,
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 9.5
+  },
+  {
+    "id": 2534,
+    "name": "Bextram Kids",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2535,
+    "name": "Bextram Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 9.5
+  },
+  {
+    "id": 2536,
+    "name": "Bexsul",
+    "ingredient": "Benzoic Acid + Salicylic Acid",
+    "strength": "6%+3%",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2537,
+    "name": "Bexovid",
+    "ingredient": "Nirmatrelvir + Ritonavir",
+    "strength": "150 mg+100 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2538,
+    "name": "Bexitrol F",
+    "ingredient": "Salmeterol + Fluticasone Propionate",
+    "strength": "50 mcg+500 mcg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 17.0
+  },
+  {
+    "id": 2539,
+    "name": "Bexitrol F",
+    "ingredient": "Salmeterol + Fluticasone Propionate",
+    "strength": "50 mcg+100 mcg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 6.5
+  },
+  {
+    "id": 2540,
+    "name": "Bexitrol F",
+    "ingredient": "Salmeterol + Fluticasone Propionate",
+    "strength": "(25 mcg+250 mcg)/puff",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2541,
+    "name": "Bexitrol F",
+    "ingredient": "Salmeterol + Fluticasone Propionate",
+    "strength": "(25 mcg+125 mcg)/puff",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2542,
+    "name": "Bexitrol F",
+    "ingredient": "Salmeterol + Fluticasone Propionate",
+    "strength": "50 mcg+100 mcg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2543,
+    "name": "Bexitrol F",
+    "ingredient": "Salmeterol + Fluticasone Propionate",
+    "strength": "(25 mcg+50 mcg)/puff",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2544,
+    "name": "Bexitrol F",
+    "ingredient": "Salmeterol + Fluticasone Propionate",
+    "strength": "50 mcg+250 mcg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2545,
+    "name": "Bexitrol F",
+    "ingredient": "Salmeterol + Fluticasone Propionate",
+    "strength": "50 mcg+500 mcg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2546,
+    "name": "Bexitrol F",
+    "ingredient": "Salmeterol + Fluticasone Propionate",
+    "strength": "50 mcg+250 mcg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 2547,
+    "name": "Bexipred",
+    "ingredient": "Prednisolone",
+    "strength": "20 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 6.27
+  },
+  {
+    "id": 2548,
+    "name": "Bexipred",
+    "ingredient": "Prednisolone",
+    "strength": "5 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 1.72
+  },
+  {
+    "id": 2549,
+    "name": "Bexipred",
+    "ingredient": "Prednisolone",
+    "strength": "10 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 3.23
+  },
+  {
+    "id": 2550,
+    "name": "Bexipred",
+    "ingredient": "Prednisolone Acetate",
+    "strength": "1%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2551,
+    "name": "Bexidal",
+    "ingredient": "Mebhydrolin Napadisylate",
+    "strength": "50 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 2552,
+    "name": "Bexen",
+    "ingredient": "Cefadroxil Monohydrate",
+    "strength": "500 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 12.07
+  },
+  {
+    "id": 2553,
+    "name": "Bexen",
+    "ingredient": "Cefadroxil Monohydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2554,
+    "name": "Bevixa",
+    "ingredient": "Bevacizumab",
+    "strength": "100 mg/4 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2555,
+    "name": "Bevixa",
+    "ingredient": "Bevacizumab",
+    "strength": "400 mg/16 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2556,
+    "name": "Bevit",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.43
+  },
+  {
+    "id": 2557,
+    "name": "Beviprex",
+    "ingredient": "Glycopyrronium Bromide + Formoterol Fumarate",
+    "strength": "(9 mcg+4.8 mcg)/puff",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2558,
+    "name": "Bevastim",
+    "ingredient": "Bevacizumab",
+    "strength": "100 mg/4 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2559,
+    "name": "Bevastim",
+    "ingredient": "Bevacizumab",
+    "strength": "400 mg/16 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2560,
+    "name": "Bevacimab",
+    "ingredient": "Bevacizumab",
+    "strength": "400 mg/16 ml",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2561,
+    "name": "Bevacimab",
+    "ingredient": "Bevacizumab",
+    "strength": "100 mg/4 ml",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2562,
+    "name": "Beuflox-D",
+    "ingredient": "Ciprofloxacin + Dexamethasone",
+    "strength": "0.3%+0.1%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2564,
+    "name": "Bilastin Kids",
+    "ingredient": "Bilastine",
+    "strength": "10 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2565,
+    "name": "Bilastin",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2566,
+    "name": "Bilastin",
+    "ingredient": "Bilastine",
+    "strength": "12.5 mg/5 ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2567,
+    "name": "Bilasi",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2568,
+    "name": "Bilargo",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2569,
+    "name": "Bilargo",
+    "ingredient": "Bilastine",
+    "strength": "12.5 mg/5 ml",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2570,
+    "name": "Bilargo",
+    "ingredient": "Bilastine",
+    "strength": "10 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2571,
+    "name": "Bilan Kids",
+    "ingredient": "Bilastine",
+    "strength": "10 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2572,
+    "name": "Bilanex",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2573,
+    "name": "Bilan",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2574,
+    "name": "Bilan",
+    "ingredient": "Bilastine",
+    "strength": "12.5 mg/5 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2575,
+    "name": "Bilamin",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2576,
+    "name": "Bigmet XR",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2577,
+    "name": "Bigmet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 2578,
+    "name": "Bigmet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2579,
+    "name": "Biganib",
+    "ingredient": "Brigatinib",
+    "strength": "180 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 2000.0
+  },
+  {
+    "id": 2580,
+    "name": "Biganib",
+    "ingredient": "Brigatinib",
+    "strength": "90 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 1400.0
+  },
+  {
+    "id": 2581,
+    "name": "Big B",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2582,
+    "name": "Bidip",
+    "ingredient": "Cilnidipine",
+    "strength": "5 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2583,
+    "name": "Bidip",
+    "ingredient": "Cilnidipine",
+    "strength": "10 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2584,
+    "name": "Bidicod",
+    "ingredient": "Butamirate Citrate",
+    "strength": "7.5 mg/5 ml",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2585,
+    "name": "Bicozin-I",
+    "ingredient": "Iron Polymaltose Complex + Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2586,
+    "name": "Bicozin",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2587,
+    "name": "Bicozin",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 2588,
+    "name": "Bicalon",
+    "ingredient": "Bicalutamide",
+    "strength": "50 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 2589,
+    "name": "Bical",
+    "ingredient": "Bicalutamide",
+    "strength": "50 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 80.0
+  },
+  {
+    "id": 2590,
+    "name": "Bic-F",
+    "ingredient": "Iron + Folic acid + Vitamin B complex + Vitamin C",
+    "strength": NaN,
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 3.52
+  },
+  {
+    "id": 2591,
+    "name": "Bfenac",
+    "ingredient": "Bromfenac Sodium",
+    "strength": "0.09%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2592,
+    "name": "Bextram Teen hr",
+    "ingredient": "Multivitamin & Multimineral [A-Z teen girls preparation]",
+    "strength": NaN,
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2593,
+    "name": "Bextram Teen hm",
+    "ingredient": "Multivitamin & Multimineral [A-Z teen boys preparation]",
+    "strength": NaN,
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2595,
+    "name": "BioBran",
+    "ingredient": "Arabinoxylan",
+    "strength": "1 gm/sachet",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2596,
+    "name": "Bio-Oral Saline",
+    "ingredient": "Oral Rehydration Salt [Powder]",
+    "strength": "13.95 gm",
+    "manufacturer": "Biogen Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 2597,
+    "name": "Bio-Kult",
+    "ingredient": "Probiotic Combination [14 strains]",
+    "strength": NaN,
+    "manufacturer": "ADM Protexin Ltd",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 2598,
+    "name": "Bio-Care",
+    "ingredient": "Isopropyl Alcohol + Hydrogen Peroxide + Glycerol",
+    "strength": "75%+0.125%+1.45%",
+    "manufacturer": "Biogen Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2599,
+    "name": "Binzotim",
+    "ingredient": "Brinzolamide + Timolol",
+    "strength": "1%+0.5%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2600,
+    "name": "Binoclar",
+    "ingredient": "Clarithromycin",
+    "strength": "250 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 35.4
+  },
+  {
+    "id": 2601,
+    "name": "Binoclar",
+    "ingredient": "Clarithromycin",
+    "strength": "500 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 67.0
+  },
+  {
+    "id": 2602,
+    "name": "Binoclar",
+    "ingredient": "Clarithromycin",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2603,
+    "name": "Binafin",
+    "ingredient": "Terbinafine Hydrochloride",
+    "strength": "1%",
+    "manufacturer": "Amulet Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2604,
+    "name": "Bimuty DS",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2605,
+    "name": "Bimuty",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 2606,
+    "name": "Bimolet",
+    "ingredient": "Brimonidine Tartrate + Timolol Maleate",
+    "strength": "0.2%+0.5%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2607,
+    "name": "Bimator",
+    "ingredient": "Bimatoprost + Timolol",
+    "strength": "0.03%+0.5%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2608,
+    "name": "Bimatol",
+    "ingredient": "Bimatoprost",
+    "strength": "0.03%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2609,
+    "name": "Bimaprost",
+    "ingredient": "Bimatoprost",
+    "strength": "0.03%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2610,
+    "name": "Bilxen",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2611,
+    "name": "Biltin",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2612,
+    "name": "Biltin",
+    "ingredient": "Bilastine",
+    "strength": "12.5 mg/5 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2613,
+    "name": "Biltin",
+    "ingredient": "Bilastine",
+    "strength": "10 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 13.0
+  },
+  {
+    "id": 2614,
+    "name": "Billi Meltab",
+    "ingredient": "Bilastine",
+    "strength": "10 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2615,
+    "name": "Billi",
+    "ingredient": "Bilastine",
+    "strength": "12.5 mg/5 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2616,
+    "name": "Billi",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2617,
+    "name": "Bilista Kids",
+    "ingredient": "Bilastine",
+    "strength": "10 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2618,
+    "name": "Bilista",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2619,
+    "name": "Bilicir",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "300 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 2620,
+    "name": "Bilicir",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "150 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 2621,
+    "name": "Bilfast",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2622,
+    "name": "Bilco",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "6 mg/ml",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2623,
+    "name": "Bilco",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "15 mg/5 ml",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2625,
+    "name": "Bilaxe",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2626,
+    "name": "Biomonas",
+    "ingredient": "Montelukast Sodium",
+    "strength": "10 mg",
+    "manufacturer": "Biogen Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 2627,
+    "name": "Bionaprox Plus",
+    "ingredient": "Naproxen Sodium + Esomeprazole Magnesium",
+    "strength": "375 mg+20 mg",
+    "manufacturer": "Biogen Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2628,
+    "name": "Biomec",
+    "ingredient": "Ivermectin (Tablet)",
+    "strength": "12 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 2629,
+    "name": "Biomec",
+    "ingredient": "Ivermectin (Tablet)",
+    "strength": "6 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2630,
+    "name": "Biolina Plus",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "Biogen Pharmaceuticals Ltd.",
+    "unitPrice": 13.5
+  },
+  {
+    "id": 2631,
+    "name": "Biogold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 2632,
+    "name": "Biofol",
+    "ingredient": "Calcium Folinate [Folinic Acid]",
+    "strength": "15 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 2633,
+    "name": "Biofol",
+    "ingredient": "Calcium Folinate [Folinic Acid]",
+    "strength": "5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 2634,
+    "name": "Biofez",
+    "ingredient": "Carbonyl Iron + Folic Acid + Zinc Sulfate",
+    "strength": "50 mg+0.50 mg+61.80 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 2635,
+    "name": "Biofenac",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Biogen Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 2636,
+    "name": "Biofavi",
+    "ingredient": "Favipiravir",
+    "strength": "200 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 200.0
+  },
+  {
+    "id": 2637,
+    "name": "Bioderm",
+    "ingredient": "Neomycin Sulfate + Bacitracin Zinc",
+    "strength": "(5 mg+500 IU)/gm",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2638,
+    "name": "Biocox",
+    "ingredient": "Etoricoxib",
+    "strength": "90 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 12.03
+  },
+  {
+    "id": 2639,
+    "name": "Biocort",
+    "ingredient": "Prednisolone Acetate",
+    "strength": "1%",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2640,
+    "name": "Bioclavid",
+    "ingredient": "Amoxicillin + Clavulanic Acid",
+    "strength": "500 mg+125 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 2641,
+    "name": "Bioclavid",
+    "ingredient": "Amoxicillin + Clavulanic Acid",
+    "strength": "875 mg+125 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 2642,
+    "name": "Bioclavid",
+    "ingredient": "Amoxicillin + Clavulanic Acid",
+    "strength": "250 mg+125 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 27.0
+  },
+  {
+    "id": 2643,
+    "name": "Biocin",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2644,
+    "name": "Biocin",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "4 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.2
+  },
+  {
+    "id": 2645,
+    "name": "Biocid Plus",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide + Simethicone",
+    "strength": "200 mg+200 mg+30 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 2646,
+    "name": "Biocid Plus",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide + Simethicone",
+    "strength": "(200 mg+400 mg+30 mg)/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2647,
+    "name": "Biocid MH",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide",
+    "strength": "(175 mg+225 mg)/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2648,
+    "name": "Biocid",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide",
+    "strength": "250 mg+400 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.72
+  },
+  {
+    "id": 2649,
+    "name": "Biocef",
+    "ingredient": "Cefaclor Monohydrate",
+    "strength": "250 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 2650,
+    "name": "Biocef",
+    "ingredient": "Cefaclor Monohydrate",
+    "strength": "500 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 46.5
+  },
+  {
+    "id": 2651,
+    "name": "Biocef",
+    "ingredient": "Cefaclor Monohydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2652,
+    "name": "Biocap",
+    "ingredient": "Doxycycline Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 2653,
+    "name": "Biocal-DX",
+    "ingredient": "Calcium Carbonate [Algae source] + Vitamin D3",
+    "strength": "600 mg+400 IU",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2654,
+    "name": "Biocal-D",
+    "ingredient": "Calcium Carbonate [Algae source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2655,
+    "name": "BioBran",
+    "ingredient": "Arabinoxylan",
+    "strength": "250 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 100.0
+  },
+  {
+    "id": 2657,
+    "name": "Bioxon",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2658,
+    "name": "Bioxon",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2659,
+    "name": "Bioxon",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2660,
+    "name": "Bioxim DS",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2661,
+    "name": "Bioxim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2662,
+    "name": "Bioxim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 50.14
+  },
+  {
+    "id": 2663,
+    "name": "Bioxim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 2664,
+    "name": "Biovit-M",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 2665,
+    "name": "Biovit-I",
+    "ingredient": "Vitamin C, Vitamin E, Lutein, Copper & Zinc",
+    "strength": NaN,
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2666,
+    "name": "Biovit Silver",
+    "ingredient": "Multivitamin & Multimineral [A-Z silver preparation]",
+    "strength": NaN,
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 2667,
+    "name": "Biovit PN",
+    "ingredient": "Multivitamins & Multiminerals [A-Z prenatal preparation]",
+    "strength": NaN,
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 5.03
+  },
+  {
+    "id": 2668,
+    "name": "Biovit Plus",
+    "ingredient": "Iron Polymaltose Complex + Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2669,
+    "name": "Biovit Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 2670,
+    "name": "Biovit",
+    "ingredient": "Multivitamin [Pediatric preparation]",
+    "strength": NaN,
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2671,
+    "name": "Biovit",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2672,
+    "name": "Biovit",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 2673,
+    "name": "Biotrim DS",
+    "ingredient": "Sulphamethoxazole + Trimethoprim",
+    "strength": "800 mg+160 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 2.02
+  },
+  {
+    "id": 2674,
+    "name": "Biotrim",
+    "ingredient": "Sulphamethoxazole + Trimethoprim",
+    "strength": "400 mg+80 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 1.49
+  },
+  {
+    "id": 2675,
+    "name": "Biotrim",
+    "ingredient": "Sulphamethoxazole + Trimethoprim",
+    "strength": "(200 mg+40 mg)/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2676,
+    "name": "Biotrex",
+    "ingredient": "Levamisole",
+    "strength": "40 mg/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2677,
+    "name": "Biotid",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Biogen Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 2678,
+    "name": "Biorub-I",
+    "ingredient": "Isopropyl Alcohol + Hydrogen Peroxide + Glycerol",
+    "strength": "75%+0.125%+1.45%",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2679,
+    "name": "Biorub",
+    "ingredient": "Chlorhexidine Gluconate [0.2%]",
+    "strength": "0.20%",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2680,
+    "name": "Bioron",
+    "ingredient": "Ferrous Sulfate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2681,
+    "name": "Biorolac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Biogen Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 2682,
+    "name": "Biopen VK",
+    "ingredient": "Phenoxymethyl Penicillin [Penicillin V]",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2683,
+    "name": "Biopen VK",
+    "ingredient": "Phenoxymethyl Penicillin [Penicillin V]",
+    "strength": "250 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 2.28
+  },
+  {
+    "id": 2684,
+    "name": "Bionic",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2685,
+    "name": "Bionic",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "(100 mg+100 mg+1 mg)/3 ml",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2686,
+    "name": "Bionex",
+    "ingredient": "Tranexamic Acid",
+    "strength": "500 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 2688,
+    "name": "Bisoloc",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "5 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 2689,
+    "name": "Bisoliv",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "2.5 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2690,
+    "name": "Bisoliv",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "5 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2691,
+    "name": "Bisofar",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "2.5 mg",
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2692,
+    "name": "Bisofar",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "5 mg",
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2693,
+    "name": "Bisocor Plus",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "2.5 mg+6.25 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 2694,
+    "name": "Bisocor Plus",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "5 mg+6.25 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 2695,
+    "name": "Bisocor",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "5 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 10.07
+  },
+  {
+    "id": 2696,
+    "name": "Bisocor",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "2.5 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 6.04
+  },
+  {
+    "id": 2697,
+    "name": "Bisocam",
+    "ingredient": "Bisoprolol Fumarate + Amlodipine Besilate",
+    "strength": "2.5 mg+5 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2698,
+    "name": "Bislor",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2699,
+    "name": "Bislol Plus",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "2.5 mg+6.25 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 2700,
+    "name": "Bislol Plus",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "5 mg+6.25 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 2701,
+    "name": "Bislol Plus",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "10 mg+6.25 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 16.05
+  },
+  {
+    "id": 2702,
+    "name": "Bislol Max",
+    "ingredient": "Bisoprolol Fumarate + Amlodipine Besilate",
+    "strength": "2.5 mg+5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2703,
+    "name": "Bislol",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "1.25 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 2704,
+    "name": "Bislol",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "10 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 16.11
+  },
+  {
+    "id": 2705,
+    "name": "Bislol",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 10.07
+  },
+  {
+    "id": 2706,
+    "name": "Bislol",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "2.5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 6.04
+  },
+  {
+    "id": 2707,
+    "name": "Biron Plus",
+    "ingredient": "Ferrous Sulfate + Folic Acid + Zinc Sulfate",
+    "strength": "150 mg+0.5 mg+61.8 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 2.91
+  },
+  {
+    "id": 2708,
+    "name": "Bipinor",
+    "ingredient": "Nebivolol Hydrochloride",
+    "strength": "2.5 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 5.04
+  },
+  {
+    "id": 2709,
+    "name": "Bipinor",
+    "ingredient": "Nebivolol Hydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 8.05
+  },
+  {
+    "id": 2710,
+    "name": "Biozyl",
+    "ingredient": "Metronidazole",
+    "strength": "500 mg/100 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2711,
+    "name": "Biozyl",
+    "ingredient": "Metronidazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2712,
+    "name": "Biozyl",
+    "ingredient": "Metronidazole",
+    "strength": "400 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 1.55
+  },
+  {
+    "id": 2713,
+    "name": "Biozinc-I",
+    "ingredient": "Iron Polymaltose Complex + Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2714,
+    "name": "Biozinc-B",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2715,
+    "name": "Biozinc",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2716,
+    "name": "Bioxon",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "2 gm/vial",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2718,
+    "name": "Bivara",
+    "ingredient": "Brivaracetam",
+    "strength": "25 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 2719,
+    "name": "Bivara",
+    "ingredient": "Brivaracetam",
+    "strength": "50 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 75.0
+  },
+  {
+    "id": 2720,
+    "name": "Biva",
+    "ingredient": "Bivalirudin",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2721,
+    "name": "Bisten Plus",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "10 mg+6.25 mg",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 19.18
+  },
+  {
+    "id": 2722,
+    "name": "Bisten Plus",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "2.5 mg+6.25 mg",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 2723,
+    "name": "Bisten Plus",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "5 mg+6.25 mg",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 2724,
+    "name": "Bisten",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "5 mg",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 2725,
+    "name": "Bisten",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "2.5 mg",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 2726,
+    "name": "Bisten",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "10 mg",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 2727,
+    "name": "Bispep",
+    "ingredient": "Bismuth Subsalicylate",
+    "strength": "87.5 mg/5 ml",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2728,
+    "name": "Bisotab",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "2.5 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2729,
+    "name": "Bisotab",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "5 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2730,
+    "name": "Bisoren Plus",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "5 mg+6.25 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2731,
+    "name": "Bisoren Plus",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "2.5 mg+6.25 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2732,
+    "name": "Bisoren M",
+    "ingredient": "Bisoprolol Fumarate + Amlodipine Besilate",
+    "strength": "5 mg+5 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2733,
+    "name": "Bisoren M",
+    "ingredient": "Bisoprolol Fumarate + Amlodipine Besilate",
+    "strength": "2.5 mg+5 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2734,
+    "name": "Bisoren",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "5 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2735,
+    "name": "Bisoren",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "2.5 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2736,
+    "name": "Bisopro-A",
+    "ingredient": "Bisoprolol Fumarate + Amlodipine Besilate",
+    "strength": "2.5 mg+5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2737,
+    "name": "Bisopro Plus",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "2.5 mg+6.25 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2738,
+    "name": "Bisopro Plus",
+    "ingredient": "Bisoprolol Fumarate + Hydrochlorothiazide",
+    "strength": "5 mg+6.25 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2739,
+    "name": "Bisopro",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2740,
+    "name": "Bisopro",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "2.5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2741,
+    "name": "Bisopress",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "5 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 2742,
+    "name": "Bisopress",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "2.5 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 2743,
+    "name": "Bisopol A",
+    "ingredient": "Bisoprolol Fumarate + Amlodipine Besilate",
+    "strength": "2.5 mg+5 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2744,
+    "name": "Bisopol",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "2.5 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 2745,
+    "name": "Bisopol",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "5 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 2746,
+    "name": "Bisonat",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "2.5 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2749,
+    "name": "BoneStar Kit",
+    "ingredient": "Ibandronic Acid & Calcium Orotate",
+    "strength": "150 mg+400 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2750,
+    "name": "Bonemass D",
+    "ingredient": "Alendronic Acid + Vitamin D3",
+    "strength": "70 mg+2800 IU",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 2751,
+    "name": "Bonemas",
+    "ingredient": "Alendronic acid",
+    "strength": "70 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 2752,
+    "name": "Bone-Guard",
+    "ingredient": "Ibandronic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2753,
+    "name": "Bondrova",
+    "ingredient": "Ibandronic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2754,
+    "name": "Bondrova",
+    "ingredient": "Ibandronic Acid",
+    "strength": "3 mg/3 ml",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2755,
+    "name": "Bondrix",
+    "ingredient": "Ibandronic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2756,
+    "name": "Boncare",
+    "ingredient": "Ibandronic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2757,
+    "name": "Bonaid",
+    "ingredient": "Ibandronic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2758,
+    "name": "Bonacerin",
+    "ingredient": "Glucosamine Sulfate + Diacerein",
+    "strength": "750 mg+50 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 2759,
+    "name": "Bonacal",
+    "ingredient": "Calcium Carbonate",
+    "strength": "500 mg",
+    "manufacturer": "Marksman Pharmaceuticals Ltd.",
+    "unitPrice": 2.21
+  },
+  {
+    "id": 2760,
+    "name": "Bomaz",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 4.01
+  },
+  {
+    "id": 2761,
+    "name": "BN",
+    "ingredient": "Betamethasone + Neomycin Sulphate (E/E)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2762,
+    "name": "Bludrop",
+    "ingredient": "Povidone Iodine",
+    "strength": "5% v/v",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2763,
+    "name": "Block-T",
+    "ingredient": "Tranexamic Acid",
+    "strength": "500 mg/5 ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2764,
+    "name": "Block-T",
+    "ingredient": "Tranexamic Acid",
+    "strength": "500 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 2765,
+    "name": "Blocid",
+    "ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "strength": "(500 mg+100 mg)/5 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2766,
+    "name": "Blocid",
+    "ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "strength": "500 mg+100 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 2767,
+    "name": "Bloatnil",
+    "ingredient": "Simethicone",
+    "strength": "67 mg/ml",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2768,
+    "name": "Blextin",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2769,
+    "name": "Bleonix",
+    "ingredient": "Bleomycin Sulfate",
+    "strength": "15 unit/vial",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2770,
+    "name": "Bleocin",
+    "ingredient": "Bleomycin Sulfate",
+    "strength": "15 unit/vial",
+    "manufacturer": "Nippon Kayaku Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2771,
+    "name": "Blast",
+    "ingredient": "Bilastine",
+    "strength": "10 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2772,
+    "name": "Blast",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2773,
+    "name": "Bizoran",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "10 mg+40 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 2774,
+    "name": "Bizoran",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+40 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 2775,
+    "name": "Bizoran",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 2776,
+    "name": "Bizoran",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "10 mg+20 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2777,
+    "name": "Bizi",
+    "ingredient": "Iron Polymaltose Complex + Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2780,
+    "name": "Bpcal",
+    "ingredient": "Calcium Carbonate",
+    "strength": "500 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 2781,
+    "name": "BP-Z",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 2782,
+    "name": "BP-Z",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 2783,
+    "name": "BP-Z",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2784,
+    "name": "BP Zinc",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 1.75
+  },
+  {
+    "id": 2785,
+    "name": "Boxol SR",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "75 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 5.01
+  },
+  {
+    "id": 2786,
+    "name": "Boxol",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "6 mg/ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2787,
+    "name": "Boxol",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "15 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2788,
+    "name": "Botox",
+    "ingredient": "Clostridium Botulinum Toxin Type A Neurotoxin",
+    "strength": "100 unit",
+    "manufacturer": "Allergan, Inc.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2789,
+    "name": "Bost",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2790,
+    "name": "Bost",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "(100 mg+100 mg+1 mg)/3 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2791,
+    "name": "Bortez",
+    "ingredient": "Bortezomib",
+    "strength": "2 gm/vial",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2792,
+    "name": "Bortez",
+    "ingredient": "Bortezomib",
+    "strength": "1 mg/vial",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2793,
+    "name": "Bopam",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 4.54
+  },
+  {
+    "id": 2794,
+    "name": "Bonwell-D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Al-Madina Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 2795,
+    "name": "Bontonic",
+    "ingredient": "Calcium Carbonate + Vitamin D3 + Multimineral",
+    "strength": NaN,
+    "manufacturer": "Globex Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 2796,
+    "name": "Bontiv",
+    "ingredient": "Glucosamine Sulfate + Diacerein",
+    "strength": "750 mg+50 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 2797,
+    "name": "Bonova",
+    "ingredient": "Ibandronic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2798,
+    "name": "Bonmax M",
+    "ingredient": "Calcium Carbonate + Vitamin D3 + Multimineral",
+    "strength": NaN,
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 2799,
+    "name": "Bonmax D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 2800,
+    "name": "Bonmax",
+    "ingredient": "Ibandronic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2801,
+    "name": "Bonizol",
+    "ingredient": "Zoledronic Acid [For osteoporosis]",
+    "strength": "5 mg/100 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2802,
+    "name": "Boni M",
+    "ingredient": "Calcium Carbonate + Vitamin D3 + Multimineral",
+    "strength": NaN,
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 2803,
+    "name": "Boni LGX",
+    "ingredient": "Calcium Carbonate [Algae source] + Vitamin D3",
+    "strength": "600 mg+400 IU",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 2804,
+    "name": "Boni LG",
+    "ingredient": "Calcium Carbonate [Algae source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2805,
+    "name": "Boni Gold",
+    "ingredient": "Calcium Orotate",
+    "strength": "400 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2806,
+    "name": "Boni D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 2807,
+    "name": "Bongel",
+    "ingredient": "Cetalkonium Chloride + Choline Salicylate",
+    "strength": "0.01%+8.714%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2808,
+    "name": "Bonflex",
+    "ingredient": "Glucosamine Sulfate + Chondroitin",
+    "strength": "250 mg+200 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2809,
+    "name": "Bonfix",
+    "ingredient": "Ibandronic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2811,
+    "name": "Breon",
+    "ingredient": "Vilanterol Trifenatate + Fluticasone Furoate",
+    "strength": "25 mcg+100 mcg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 2812,
+    "name": "Breon",
+    "ingredient": "Vilanterol Trifenatate + Fluticasone Furoate",
+    "strength": "25 mcg+200 mcg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 2813,
+    "name": "Bredox",
+    "ingredient": "Doxophylline",
+    "strength": "400 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2814,
+    "name": "Bredox",
+    "ingredient": "Doxophylline",
+    "strength": "200 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 2815,
+    "name": "Bredicon",
+    "ingredient": "Desogestrel",
+    "strength": "0.075 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2816,
+    "name": "Breathlin SR",
+    "ingredient": "Theophylline",
+    "strength": "200 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 1.6
+  },
+  {
+    "id": 2817,
+    "name": "Breasy",
+    "ingredient": "Montelukast Sodium",
+    "strength": "5 mg",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 7.75
+  },
+  {
+    "id": 2818,
+    "name": "Breasy",
+    "ingredient": "Montelukast Sodium",
+    "strength": "10 mg",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2819,
+    "name": "Brace",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Hallmark Pharmaceuticals Ltd.",
+    "unitPrice": 12.05
+  },
+  {
+    "id": 2820,
+    "name": "Brace",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Hallmark Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2821,
+    "name": "Brace",
+    "ingredient": "Cephradine",
+    "strength": "250 mg",
+    "manufacturer": "Hallmark Pharmaceuticals Ltd.",
+    "unitPrice": 6.53
+  },
+  {
+    "id": 2822,
+    "name": "Bpxen",
+    "ingredient": "Naproxen Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 7.5
+  },
+  {
+    "id": 2823,
+    "name": "Bpxen",
+    "ingredient": "Naproxen Sodium",
+    "strength": "250 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 2824,
+    "name": "Bptrol",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 2825,
+    "name": "Bptetra",
+    "ingredient": "Tetracycline Hydrochloride (Oral)",
+    "strength": "250 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 2826,
+    "name": "Bpnol Plus",
+    "ingredient": "Amlodipine Besilate + Atenolol",
+    "strength": "5 mg+50 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 2827,
+    "name": "Bpmox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2828,
+    "name": "Bpmox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2829,
+    "name": "Bpfort-M",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 2830,
+    "name": "Bpfort",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 0.5
+  },
+  {
+    "id": 2831,
+    "name": "Bpdox",
+    "ingredient": "Doxycycline Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 2832,
+    "name": "Bpdon",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 2833,
+    "name": "Bpclox",
+    "ingredient": "Cloxacillin Sodium",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2834,
+    "name": "Bpclox",
+    "ingredient": "Cloxacillin Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 2835,
+    "name": "BPcare AM",
+    "ingredient": "Amlodipine Besilate + Valsartan",
+    "strength": "5 mg+160 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2836,
+    "name": "Bpcare",
+    "ingredient": "Valsartan",
+    "strength": "160 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 21.25
+  },
+  {
+    "id": 2837,
+    "name": "Bpcare",
+    "ingredient": "Valsartan",
+    "strength": "80 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 11.81
+  },
+  {
+    "id": 2838,
+    "name": "Bpcal M",
+    "ingredient": "Calcium Carbonate + Vitamin D3 + Multimineral",
+    "strength": NaN,
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 2839,
+    "name": "Bpcal D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 3.3
+  },
+  {
+    "id": 2840,
+    "name": "Bpcal D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 3.3
+  },
+  {
+    "id": 2842,
+    "name": "Brite",
+    "ingredient": "Fluocinolone Acetonide + Hydroquinone + Tretinoin",
+    "strength": "0.01%+4%+0.05%",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2843,
+    "name": "Bristol Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 2844,
+    "name": "Brirel",
+    "ingredient": "Ticagrelor",
+    "strength": "90 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 75.0
+  },
+  {
+    "id": 2845,
+    "name": "Brinzopt",
+    "ingredient": "Brinzolamide",
+    "strength": "1%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2846,
+    "name": "Brinz T",
+    "ingredient": "Brinzolamide + Timolol",
+    "strength": "1%+0.5%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2847,
+    "name": "Brinz",
+    "ingredient": "Brinzolamide",
+    "strength": "1%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2848,
+    "name": "Brinop",
+    "ingredient": "Brinzolamide",
+    "strength": "1%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2849,
+    "name": "Brindin",
+    "ingredient": "Brinzolamide + Brimonidine Tartrate",
+    "strength": "1%+0.2%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2850,
+    "name": "Brimopres",
+    "ingredient": "Brimonidine Tartrate + Timolol Maleate",
+    "strength": "0.2%+0.5%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2851,
+    "name": "Brimolol",
+    "ingredient": "Brimonidine Tartrate + Timolol Maleate",
+    "strength": "0.2%+0.5%",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2852,
+    "name": "Brimodin Plus",
+    "ingredient": "Brimonidine Tartrate + Timolol Maleate",
+    "strength": "0.2%+0.5%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2853,
+    "name": "Brimodin",
+    "ingredient": "Brimonidine Tartrate",
+    "strength": "0.20%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2854,
+    "name": "Brimo",
+    "ingredient": "Brimonidine Tartrate",
+    "strength": "0.20%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2855,
+    "name": "Brigacent",
+    "ingredient": "Brigatinib",
+    "strength": "180 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 2000.0
+  },
+  {
+    "id": 2856,
+    "name": "Brigacent",
+    "ingredient": "Brigatinib",
+    "strength": "90 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 1000.0
+  },
+  {
+    "id": 2857,
+    "name": "Bricoma OSD",
+    "ingredient": "Brimonidine Tartrate",
+    "strength": "0.20%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2858,
+    "name": "Bricoma",
+    "ingredient": "Brimonidine Tartrate",
+    "strength": "0.20%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2859,
+    "name": "Bricet",
+    "ingredient": "Brivaracetam",
+    "strength": "25 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 2860,
+    "name": "Bricet",
+    "ingredient": "Brivaracetam",
+    "strength": "50 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 75.0
+  },
+  {
+    "id": 2861,
+    "name": "Bricet",
+    "ingredient": "Brivaracetam",
+    "strength": "75 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 110.0
+  },
+  {
+    "id": 2862,
+    "name": "Bricet",
+    "ingredient": "Brivaracetam",
+    "strength": "100 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 140.0
+  },
+  {
+    "id": 2863,
+    "name": "Brezofil SR",
+    "ingredient": "Doxophylline",
+    "strength": "400 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2864,
+    "name": "Brezofil",
+    "ingredient": "Doxophylline",
+    "strength": "200 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 2865,
+    "name": "Brezofil",
+    "ingredient": "Doxophylline",
+    "strength": "400 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2866,
+    "name": "Brezofil",
+    "ingredient": "Doxophylline",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2867,
+    "name": "Brexi",
+    "ingredient": "Brexpiprazole",
+    "strength": "0.5 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2868,
+    "name": "Brexi",
+    "ingredient": "Brexpiprazole",
+    "strength": "1 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2869,
+    "name": "Brevoxyl",
+    "ingredient": "Benzoyl Peroxide",
+    "strength": "4%",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2870,
+    "name": "Breton",
+    "ingredient": "Tulobuterol Hydrochloride",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2871,
+    "name": "Breton",
+    "ingredient": "Tulobuterol Hydrochloride",
+    "strength": "2 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 2873,
+    "name": "Brohexin",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2874,
+    "name": "Brofex",
+    "ingredient": "Dextromethorphan Hydrobromide",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2875,
+    "name": "Brofen",
+    "ingredient": "Ibuprofen",
+    "strength": "400 mg",
+    "manufacturer": "Aztec Pharmaceuticals Ltd.",
+    "unitPrice": 1.4
+  },
+  {
+    "id": 2876,
+    "name": "Brodil SR",
+    "ingredient": "Salbutamol",
+    "strength": "8 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 2.41
+  },
+  {
+    "id": 2877,
+    "name": "Brodil Levo",
+    "ingredient": "Levosalbutamol",
+    "strength": "50 mcg/puff",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2878,
+    "name": "Brodil Levo",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "2 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 1.91
+  },
+  {
+    "id": 2879,
+    "name": "Brodil Levo",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 1.1
+  },
+  {
+    "id": 2880,
+    "name": "Brodil Levo",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2881,
+    "name": "Brodil",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.26
+  },
+  {
+    "id": 2882,
+    "name": "Brodil",
+    "ingredient": "Salbutamol",
+    "strength": "4 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.46
+  },
+  {
+    "id": 2883,
+    "name": "Brodil",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2884,
+    "name": "Brodil",
+    "ingredient": "Salbutamol",
+    "strength": "200 mcg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 2.51
+  },
+  {
+    "id": 2885,
+    "name": "Brodil",
+    "ingredient": "Salbutamol (Inhaler)",
+    "strength": "100 mcg/puff",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2886,
+    "name": "Brodil",
+    "ingredient": "Salbutamol (Inhaler)",
+    "strength": "100 mcg/puff",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2887,
+    "name": "Brodil",
+    "ingredient": "Salbutamol",
+    "strength": "5 mg/ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2888,
+    "name": "Brodamox DS",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 6.75
+  },
+  {
+    "id": 2889,
+    "name": "Brodactam",
+    "ingredient": "Piperacillin + Tazobactam",
+    "strength": "(4 gm+0.5 gm)/vial",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2890,
+    "name": "Broculyt",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "15 mg/5 ml",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2891,
+    "name": "Brocef Plus",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "250 mg+62.5 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 28.0
+  },
+  {
+    "id": 2892,
+    "name": "Brocef Plus",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "500 mg+125 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 48.0
+  },
+  {
+    "id": 2893,
+    "name": "Brocef",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 43.0
+  },
+  {
+    "id": 2894,
+    "name": "Brocef",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 24.0
+  },
+  {
+    "id": 2895,
+    "name": "Brocast",
+    "ingredient": "Montelukast Sodium",
+    "strength": "10 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 15.05
+  },
+  {
+    "id": 2896,
+    "name": "Brocast",
+    "ingredient": "Montelukast Sodium",
+    "strength": "5 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 2897,
+    "name": "Brizy",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 2898,
+    "name": "Brizy",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "2 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 2899,
+    "name": "Brizy",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2900,
+    "name": "Briva",
+    "ingredient": "Brivaracetam",
+    "strength": "10 mg/ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2901,
+    "name": "Briva",
+    "ingredient": "Brivaracetam",
+    "strength": "50 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 75.0
+  },
+  {
+    "id": 2902,
+    "name": "Briva",
+    "ingredient": "Brivaracetam",
+    "strength": "25 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 2904,
+    "name": "Bronil-S",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Seema Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2905,
+    "name": "Brondyl",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2906,
+    "name": "Broncotrol",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2907,
+    "name": "Broncotrol",
+    "ingredient": "Salbutamol",
+    "strength": "4 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.45
+  },
+  {
+    "id": 2908,
+    "name": "Broncomet",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2909,
+    "name": "Bronchosil",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "15 mg/5 ml",
+    "manufacturer": "Apollo Pharmaceutical Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2910,
+    "name": "Bronchodex",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2911,
+    "name": "Bromoxol DS",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "8 mg/5 ml",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2912,
+    "name": "Bromoxol",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2913,
+    "name": "Bromotine",
+    "ingredient": "Bromocriptine Mesylate",
+    "strength": "2.5 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 11.03
+  },
+  {
+    "id": 2914,
+    "name": "Bromotex",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2915,
+    "name": "Bromolit",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Peoples Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2916,
+    "name": "Bromolac",
+    "ingredient": "Bromocriptine Mesylate",
+    "strength": "2.5 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 12.03
+  },
+  {
+    "id": 2917,
+    "name": "Bromofen",
+    "ingredient": "Bromfenac Sodium",
+    "strength": "0.09%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2918,
+    "name": "Bromodel",
+    "ingredient": "Bromocriptine Mesylate",
+    "strength": "2.5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 2919,
+    "name": "Bromocriptine",
+    "ingredient": "Bromocriptine Mesylate",
+    "strength": "2.5 mg",
+    "manufacturer": "City Overseas Ltd.",
+    "unitPrice": 21.2
+  },
+  {
+    "id": 2920,
+    "name": "Bromnac",
+    "ingredient": "Bromfenac Sodium",
+    "strength": "0.09%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2921,
+    "name": "Bromex",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "8 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 2922,
+    "name": "Bromex",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2923,
+    "name": "Bromergon",
+    "ingredient": "Bromocriptine Mesylate",
+    "strength": "2.5 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 14.04
+  },
+  {
+    "id": 2924,
+    "name": "Bromazep",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 4.01
+  },
+  {
+    "id": 2925,
+    "name": "Brolyt",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "4 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.8
+  },
+  {
+    "id": 2926,
+    "name": "Brolyt",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "8 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 2927,
+    "name": "Brolyt",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2928,
+    "name": "Brokof",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2929,
+    "name": "Broklin",
+    "ingredient": "Pregabalin",
+    "strength": "50 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 13.0
+  },
+  {
+    "id": 2930,
+    "name": "Broklin",
+    "ingredient": "Pregabalin",
+    "strength": "75 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 2931,
+    "name": "Broket",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 2932,
+    "name": "Broket",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2933,
+    "name": "Brohexin",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "8 mg",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 2935,
+    "name": "Budetrol",
+    "ingredient": "Budesonide + Formoterol Fumarate",
+    "strength": "400 mcg+12 mcg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 2936,
+    "name": "Budetrol",
+    "ingredient": "Budesonide + Formoterol Fumarate",
+    "strength": "200 mcg+6 mcg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 2937,
+    "name": "Budetide",
+    "ingredient": "Budesonide (Nebuliser Suspension)",
+    "strength": "1 mg/2 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2938,
+    "name": "Budetide",
+    "ingredient": "Budesonide (Nebuliser Suspension)",
+    "strength": "0.5 mg/2 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2939,
+    "name": "Budenide",
+    "ingredient": "Budesonide (Nasal Spray)",
+    "strength": "100 mcg/spray",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2940,
+    "name": "Budemet",
+    "ingredient": "Budesonide + Formoterol Fumarate",
+    "strength": "200 mcg+6 mcg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 2941,
+    "name": "Budemet",
+    "ingredient": "Budesonide + Formoterol Fumarate",
+    "strength": "400 mcg+12 mcg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 2942,
+    "name": "Budemet",
+    "ingredient": "Budesonide + Formoterol Fumarate",
+    "strength": "100 mcg+6 mcg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 2943,
+    "name": "Budefort",
+    "ingredient": "Budesonide + Formoterol Fumarate",
+    "strength": "100 mcg+6 mcg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 2944,
+    "name": "Budefort",
+    "ingredient": "Budesonide + Formoterol Fumarate",
+    "strength": "400 mcg+12 mcg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 2945,
+    "name": "Budefort",
+    "ingredient": "Budesonide + Formoterol Fumarate",
+    "strength": "200 mcg+6 mcg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 2946,
+    "name": "Bucod SR",
+    "ingredient": "Butamirate Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 2947,
+    "name": "Bucod",
+    "ingredient": "Butamirate Citrate",
+    "strength": "7.5 mg/5 ml",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2948,
+    "name": "Btiron TR",
+    "ingredient": "Ferrous Sulfate + Folic Acid + Zinc Sulfate",
+    "strength": "150 mg+0.5 mg+61.8 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 2.9
+  },
+  {
+    "id": 2949,
+    "name": "BSS GV",
+    "ingredient": "Balanced Salt Solution",
+    "strength": NaN,
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2950,
+    "name": "BSH",
+    "ingredient": "Bromfenac Sodium",
+    "strength": "0.09%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2951,
+    "name": "BS",
+    "ingredient": "Benzoic Acid + Salicylic Acid",
+    "strength": "6%+3%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2952,
+    "name": "Brozep",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 2953,
+    "name": "Broze",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 2954,
+    "name": "Broxolit",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "6 mg/ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2955,
+    "name": "Broxolit",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "15 mg/5 ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2956,
+    "name": "Broxolin",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "15 mg/5 ml",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2957,
+    "name": "Broxine",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2958,
+    "name": "Broxidil",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "15 mg/5 ml",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2959,
+    "name": "Brox",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "6 mg/ml",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2960,
+    "name": "Brox",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "15 mg/5 ml",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2961,
+    "name": "Brostin DS",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "8 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 2962,
+    "name": "Brostin",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2963,
+    "name": "Bronkolax",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2964,
+    "name": "Bronium",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 2966,
+    "name": "Buratuss",
+    "ingredient": "Butamirate Citrate",
+    "strength": "5 mg/ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2967,
+    "name": "Buratuss",
+    "ingredient": "Butamirate Citrate",
+    "strength": "7.5 mg/5 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2968,
+    "name": "Burat CR",
+    "ingredient": "Butamirate Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 2969,
+    "name": "Buprocaine",
+    "ingredient": "Oxybuprocaine Hydrochloride",
+    "strength": "0.40%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2970,
+    "name": "Bupicain Heavy",
+    "ingredient": "Bupivacaine Hydrochloride + Dextrose",
+    "strength": "0.5%+8%",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2971,
+    "name": "Bupi Heavy",
+    "ingredient": "Bupivacaine Hydrochloride + Dextrose",
+    "strength": "0.5%+8%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2972,
+    "name": "Bupi",
+    "ingredient": "Bupivacaine Hydrochloride",
+    "strength": "0.50%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2973,
+    "name": "Bupce",
+    "ingredient": "Butamirate Citrate",
+    "strength": "7.5 mg/5 ml",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2974,
+    "name": "Bumecard",
+    "ingredient": "Bumetanide",
+    "strength": "1 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 2975,
+    "name": "Bumecard",
+    "ingredient": "Bumetanide",
+    "strength": "5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 2976,
+    "name": "Bumecard",
+    "ingredient": "Bumetanide",
+    "strength": "2 mg/4 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2977,
+    "name": "Bulex",
+    "ingredient": "Butamirate Citrate",
+    "strength": "7.5 mg/5 ml",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2978,
+    "name": "Bukof",
+    "ingredient": "Butamirate Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 2979,
+    "name": "Bukof",
+    "ingredient": "Butamirate Citrate",
+    "strength": "7.5 mg/5 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2980,
+    "name": "Bufocort",
+    "ingredient": "Budesonide + Formoterol Fumarate",
+    "strength": "200 mcg+6 mcg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 9.03
+  },
+  {
+    "id": 2981,
+    "name": "Bufocort",
+    "ingredient": "Budesonide + Formoterol Fumarate",
+    "strength": "400 mcg+12 mcg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 14.05
+  },
+  {
+    "id": 2982,
+    "name": "Buflex",
+    "ingredient": "Nabumetone",
+    "strength": "750 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 2983,
+    "name": "Buflex",
+    "ingredient": "Nabumetone",
+    "strength": "500 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 2984,
+    "name": "Bufen-SR",
+    "ingredient": "Ibuprofen",
+    "strength": "300 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 4.1
+  },
+  {
+    "id": 2985,
+    "name": "Budison F",
+    "ingredient": "Budesonide + Formoterol Fumarate",
+    "strength": "(80 mcg+4.5 mcg)/puff",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2986,
+    "name": "Budison F",
+    "ingredient": "Budesonide + Formoterol Fumarate",
+    "strength": "(160 mcg+4.5 mcg)/puff",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2987,
+    "name": "Budison F",
+    "ingredient": "Budesonide + Formoterol Fumarate",
+    "strength": "400 mcg+12 mcg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 2988,
+    "name": "Budison F",
+    "ingredient": "Budesonide + Formoterol Fumarate",
+    "strength": "200 mcg+6 mcg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 2989,
+    "name": "Budison F",
+    "ingredient": "Budesonide + Formoterol Fumarate",
+    "strength": "100 mcg+6 mcg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 2990,
+    "name": "Budison",
+    "ingredient": "Budesonide (Nebuliser Suspension)",
+    "strength": "0.5 mg/2 ml",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2991,
+    "name": "Budicort ER",
+    "ingredient": "Budesonide (Tablet)",
+    "strength": "9 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 2992,
+    "name": "Budicort",
+    "ingredient": "Budesonide (Nasal Spray)",
+    "strength": "100 mcg/spray",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2993,
+    "name": "Budicort",
+    "ingredient": "Budesonide (Nebuliser Suspension)",
+    "strength": "0.5 mg/2 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2994,
+    "name": "Budicort",
+    "ingredient": "Budesonide (Nebuliser Suspension)",
+    "strength": "0.25 mg/2 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2997,
+    "name": "Buterol",
+    "ingredient": "Bambuterol Hydrochloride",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 2998,
+    "name": "Buterol",
+    "ingredient": "Bambuterol Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 1.51
+  },
+  {
+    "id": 2999,
+    "name": "Butason",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "10 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 1.75
+  },
+  {
+    "id": 3000,
+    "name": "Butefin",
+    "ingredient": "Butenafine Hydrochloride",
+    "strength": "1%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3001,
+    "name": "Butasiv",
+    "ingredient": "Butamirate Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 3002,
+    "name": "Butasiv",
+    "ingredient": "Butamirate Citrate",
+    "strength": "7.5 mg/5 ml",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3003,
+    "name": "Butasiv",
+    "ingredient": "Butamirate Citrate",
+    "strength": "5 mg/ml",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3004,
+    "name": "Butaret SR",
+    "ingredient": "Butamirate Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 3005,
+    "name": "Butaret",
+    "ingredient": "Butamirate Citrate",
+    "strength": "7.5 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3006,
+    "name": "Butaret",
+    "ingredient": "Butamirate Citrate",
+    "strength": "5 mg/ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3007,
+    "name": "Butapan",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "10 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 6.9
+  },
+  {
+    "id": 3008,
+    "name": "Butapan",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "20 mg/ml",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3009,
+    "name": "Butapan",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "20 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 13.64
+  },
+  {
+    "id": 3010,
+    "name": "Butalpen",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "10 mg",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 3011,
+    "name": "Butalin",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "United Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3012,
+    "name": "Butakof",
+    "ingredient": "Butamirate Citrate",
+    "strength": "7.5 mg/5 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3013,
+    "name": "Butakof",
+    "ingredient": "Butamirate Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 3014,
+    "name": "Butacod SR",
+    "ingredient": "Butamirate Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 3015,
+    "name": "Butacod",
+    "ingredient": "Butamirate Citrate",
+    "strength": "7.5 mg/5 ml",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3016,
+    "name": "Butacit",
+    "ingredient": "Butamirate Citrate",
+    "strength": "5 mg/ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3017,
+    "name": "Butacit",
+    "ingredient": "Butamirate Citrate",
+    "strength": "7.5 mg/5 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3018,
+    "name": "Butabrom",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "10 mg",
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 2.2
+  },
+  {
+    "id": 3019,
+    "name": "Buta",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Alkad Laboratories",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3020,
+    "name": "Burnsil",
+    "ingredient": "Silver Sulfadiazine",
+    "strength": "1%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3021,
+    "name": "Burnrid",
+    "ingredient": "Silver Sulfadiazine",
+    "strength": "1%",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3022,
+    "name": "Burnless",
+    "ingredient": "Silver Sulfadiazine",
+    "strength": "1%",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3023,
+    "name": "Burndel",
+    "ingredient": "Silver Sulfadiazine",
+    "strength": "1%",
+    "manufacturer": "Amulet Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3024,
+    "name": "Burnaid",
+    "ingredient": "Silver Sulfadiazine",
+    "strength": "1%",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3025,
+    "name": "Burna",
+    "ingredient": "Silver Sulfadiazine",
+    "strength": "1%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3026,
+    "name": "Buratuss",
+    "ingredient": "Butamirate Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 3047,
+    "name": "Byspa",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "10 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 1.6
+  },
+  {
+    "id": 3048,
+    "name": "Byloza",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 3049,
+    "name": "Buzz",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3050,
+    "name": "Buzz",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 3051,
+    "name": "Buviren",
+    "ingredient": "Sofosbuvir",
+    "strength": "400 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 600.0
+  },
+  {
+    "id": 3052,
+    "name": "Butil",
+    "ingredient": "Butamirate Citrate",
+    "strength": "7.5 mg/5 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3053,
+    "name": "Butinib",
+    "ingredient": "Ibrutinib",
+    "strength": "140 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 500.0
+  },
+  {
+    "id": 3054,
+    "name": "Buticef",
+    "ingredient": "Ceftibuten Dihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 120.0
+  },
+  {
+    "id": 3055,
+    "name": "Buticef",
+    "ingredient": "Ceftibuten Dihydrate",
+    "strength": "90 mg/5 ml",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 3056,
+    "name": "Butibac",
+    "ingredient": "Ceftibuten Dihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 120.0
+  },
+  {
+    "id": 3057,
+    "name": "Butibac",
+    "ingredient": "Ceftibuten Dihydrate",
+    "strength": "90 mg/5 ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  }
+]

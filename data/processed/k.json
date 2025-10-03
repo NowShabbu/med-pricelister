@@ -1,0 +1,2762 @@
+[
+  {
+    "id": 209,
+    "name": "Kulzam",
+    "ingredient": "Camphor + Thymol + Menthol + Eucalyptus oil",
+    "strength": NaN,
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 210,
+    "name": "Kofsol",
+    "ingredient": "Herbal cough syrup [Adhatoda Vasica]",
+    "strength": NaN,
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 211,
+    "name": "Kobi",
+    "ingredient": "Ginkgo Biloba",
+    "strength": "40 mg",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 212,
+    "name": "Kobi",
+    "ingredient": "Ginkgo Biloba",
+    "strength": "60 mg",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 213,
+    "name": "Kidcare",
+    "ingredient": "Jirakaddarista",
+    "strength": NaN,
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10254,
+    "name": "Kacin",
+    "ingredient": "Amikacin",
+    "strength": "250 mg/2 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10255,
+    "name": "Kacin",
+    "ingredient": "Amikacin",
+    "strength": "500 mg/2 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10256,
+    "name": "Kabiven Perifer",
+    "ingredient": "Glucose 11% + Vamin 18 Novum + Intralipid 20%",
+    "strength": "1440 ml/bag",
+    "manufacturer": "Fresenius Kabi",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10257,
+    "name": "Kabiven",
+    "ingredient": "Glucose 19% + Vamin 18 Novum + Intralipid 20%",
+    "strength": "1026 ml/bag",
+    "manufacturer": "Fresenius Kabi",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10258,
+    "name": "K-Y Jelly",
+    "ingredient": "Glycerol",
+    "strength": "11.25%",
+    "manufacturer": "Johnson & Johnson",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10259,
+    "name": "K-Saline N",
+    "ingredient": "Oral Rehydration Salt [Powder]",
+    "strength": "13.95 gm",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 4.59
+  },
+  {
+    "id": 10260,
+    "name": "K-Saline Fruity",
+    "ingredient": "Oral Rehydration Salt [Flavored]",
+    "strength": NaN,
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 10261,
+    "name": "Kadcyla",
+    "ingredient": "Trastuzumab Emtansine",
+    "strength": "160 mg/vial",
+    "manufacturer": "Roche Bangladesh Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10262,
+    "name": "Kadcyla",
+    "ingredient": "Trastuzumab Emtansine",
+    "strength": "100 mg/vial",
+    "manufacturer": "Roche Bangladesh Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10263,
+    "name": "Kacin",
+    "ingredient": "Amikacin",
+    "strength": "100 mg/2 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10264,
+    "name": "K-Pol",
+    "ingredient": "Paracetamol + Caffeine",
+    "strength": "500 mg+65 mg",
+    "manufacturer": "Modern Pharmaceuticals Ltd.",
+    "unitPrice": 1.9
+  },
+  {
+    "id": 10265,
+    "name": "K-One MM",
+    "ingredient": "Phytomenadione (Injection)",
+    "strength": "2 mg/0.2 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10266,
+    "name": "K-Nor",
+    "ingredient": "Calcium Polystyrene Sulfonate",
+    "strength": "99.934% w/w",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10267,
+    "name": "K-Lac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "60 mg/2 ml",
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10268,
+    "name": "K-Lac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10269,
+    "name": "K-Lac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10284,
+    "name": "Kapron",
+    "ingredient": "Ciprofloxacin",
+    "strength": "250 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10285,
+    "name": "Kapron",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10286,
+    "name": "Kapron",
+    "ingredient": "Ciprofloxacin",
+    "strength": "750 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 10287,
+    "name": "Kapron",
+    "ingredient": "Ciprofloxacin",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10288,
+    "name": "Kapron",
+    "ingredient": "Ciprofloxacin",
+    "strength": "200 mg/100 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10289,
+    "name": "Kanis",
+    "ingredient": "Clotrimazole (Ear drop)",
+    "strength": "1%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10290,
+    "name": "Kaneva",
+    "ingredient": "Erlotinib",
+    "strength": "150 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 1000.0
+  },
+  {
+    "id": 10291,
+    "name": "Kaneva",
+    "ingredient": "Erlotinib",
+    "strength": "100 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 750.0
+  },
+  {
+    "id": 10292,
+    "name": "Kcit",
+    "ingredient": "Potassium Citrate + Citric Acid",
+    "strength": "(1500 mg+250 mg)/5 ml",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10293,
+    "name": "Kayon",
+    "ingredient": "Phytomenadione (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10294,
+    "name": "Kashba",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "6 mg/ml",
+    "manufacturer": "Alkad Laboratories",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10295,
+    "name": "Kashba",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "15 mg/5 ml",
+    "manufacturer": "Alkad Laboratories",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10296,
+    "name": "Karvela",
+    "ingredient": "Sevelamer Carbonate",
+    "strength": "800 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 60.0
+  },
+  {
+    "id": 10297,
+    "name": "Karbon",
+    "ingredient": "Carbonyl Iron + Folic Acid + Zinc Sulfate + Vitamin B Complex + Vitamin C",
+    "strength": NaN,
+    "manufacturer": "Central Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 10298,
+    "name": "Kapron",
+    "ingredient": "Ciprofloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10299,
+    "name": "Kanaquine",
+    "ingredient": "Quinine Sulfate",
+    "strength": "300 mg/5 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10300,
+    "name": "Kanaquine",
+    "ingredient": "Quinine Sulfate",
+    "strength": "300 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 6.4
+  },
+  {
+    "id": 10301,
+    "name": "Kanaprim",
+    "ingredient": "Primaquine Phosphate",
+    "strength": "15 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.62
+  },
+  {
+    "id": 10302,
+    "name": "Kanamycin-POS",
+    "ingredient": "Kanamycin",
+    "strength": "0.50%",
+    "manufacturer": "ZAS Corporation",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10303,
+    "name": "Kamoxy",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 3.61
+  },
+  {
+    "id": 10304,
+    "name": "Kamoxy",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 6.78
+  },
+  {
+    "id": 10305,
+    "name": "Kamoxy",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10306,
+    "name": "Kamoxy",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10307,
+    "name": "Kalfree",
+    "ingredient": "Sucralose",
+    "strength": "8 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 10308,
+    "name": "Kalcoral-DX",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "600 mg+400 IU",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10309,
+    "name": "Kalcoral-D",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10310,
+    "name": "Kalcoral kit",
+    "ingredient": "Ibandronic Acid + Calcium Carbonate + Vitamin D3",
+    "strength": "150 mg+600 mg+400 IU",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10311,
+    "name": "Kain",
+    "ingredient": "Ketamine",
+    "strength": "50 mg/ml",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10312,
+    "name": "Kafu",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10313,
+    "name": "Kadol",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "50 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10314,
+    "name": "Kemet",
+    "ingredient": "Metronidazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10315,
+    "name": "Kemet",
+    "ingredient": "Metronidazole",
+    "strength": "400 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 1.27
+  },
+  {
+    "id": 10316,
+    "name": "Kemadrin",
+    "ingredient": "Procyclidine Hydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 1.87
+  },
+  {
+    "id": 10317,
+    "name": "Kelorac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 10318,
+    "name": "Kelorac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10319,
+    "name": "Kelac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10320,
+    "name": "Kelac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10321,
+    "name": "Kefuclav",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "250 mg+62.5 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 10322,
+    "name": "Kefuclav",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "500 mg+125 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 10323,
+    "name": "Kenodol",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10324,
+    "name": "Kemin-SR",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 10325,
+    "name": "Kemin",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 4.01
+  },
+  {
+    "id": 10326,
+    "name": "Kemin",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 10327,
+    "name": "Kefuclav",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "(125 mg+31.25 mg)/5 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10328,
+    "name": "Kefton",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10329,
+    "name": "Kefton",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 1.15
+  },
+  {
+    "id": 10330,
+    "name": "Kefim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 30.09
+  },
+  {
+    "id": 10331,
+    "name": "Kefim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 55.16
+  },
+  {
+    "id": 10332,
+    "name": "Kefim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10333,
+    "name": "Kefen",
+    "ingredient": "Ketoprofen (oral & injection)",
+    "strength": "100 mg/2 ml",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10334,
+    "name": "Kefdrin",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10335,
+    "name": "Kefdrin",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 13.6
+  },
+  {
+    "id": 10336,
+    "name": "Kefdrin",
+    "ingredient": "Cephradine",
+    "strength": "250 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 7.09
+  },
+  {
+    "id": 10337,
+    "name": "Kefat",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10338,
+    "name": "Kefat",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 1.7
+  },
+  {
+    "id": 10339,
+    "name": "Kdrox Plus",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide + Simethicone",
+    "strength": "400 mg+400 mg+30 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 10340,
+    "name": "Kdrin",
+    "ingredient": "Procyclidine Hydrochloride",
+    "strength": "10 mg/2 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10341,
+    "name": "Kdrin",
+    "ingredient": "Procyclidine Hydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 10342,
+    "name": "KCL",
+    "ingredient": "Potassium Chloride",
+    "strength": "150 mg/ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10343,
+    "name": "KCL",
+    "ingredient": "Potassium Chloride",
+    "strength": "500 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10344,
+    "name": "Kerol",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Premier Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10345,
+    "name": "Kerasol FCL",
+    "ingredient": "Salicylic Acid",
+    "strength": "2%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10346,
+    "name": "Kerasol",
+    "ingredient": "Salicylic Acid",
+    "strength": "12%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10347,
+    "name": "Kerasol",
+    "ingredient": "Salicylic Acid",
+    "strength": "6%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10348,
+    "name": "Keranil",
+    "ingredient": "Salicylic Acid",
+    "strength": "6%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10349,
+    "name": "Keranil",
+    "ingredient": "Salicylic Acid",
+    "strength": "12%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10350,
+    "name": "Keptrix",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10351,
+    "name": "Keptrix",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10352,
+    "name": "Keptrix",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10353,
+    "name": "Keptrix",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "2 gm/vial",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10354,
+    "name": "Keteks",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10355,
+    "name": "Keteks",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 10356,
+    "name": "Ketaride",
+    "ingredient": "Ketamine",
+    "strength": "50 mg/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10357,
+    "name": "Ketalar",
+    "ingredient": "Ketamine",
+    "strength": "50 mg/ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10358,
+    "name": "Ket",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 10359,
+    "name": "Ket",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10360,
+    "name": "Kerolac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 10361,
+    "name": "Kepros",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10362,
+    "name": "Kepros",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10363,
+    "name": "Kepronol",
+    "ingredient": "Ketorolac Tromethamine (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10364,
+    "name": "Keprofen",
+    "ingredient": "Ketoprofen (oral & injection)",
+    "strength": "50 mg",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 10365,
+    "name": "Keprad",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Sonear Laboratories Ltd.",
+    "unitPrice": 15.38
+  },
+  {
+    "id": 10366,
+    "name": "Keprad",
+    "ingredient": "Cephradine",
+    "strength": "250 mg",
+    "manufacturer": "Sonear Laboratories Ltd.",
+    "unitPrice": 8.2
+  },
+  {
+    "id": 10367,
+    "name": "Keor DS",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 10368,
+    "name": "Keor",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10369,
+    "name": "Keor",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 10370,
+    "name": "Keolax",
+    "ingredient": "Clobazam",
+    "strength": "10 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 2.77
+  },
+  {
+    "id": 10371,
+    "name": "Kentop",
+    "ingredient": "Ketoprofen (oral & injection)",
+    "strength": "100 mg",
+    "manufacturer": "Premier Pharmaceuticals Ltd.",
+    "unitPrice": 4.55
+  },
+  {
+    "id": 10372,
+    "name": "Kenodol",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "60 mg/2 ml",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10373,
+    "name": "Ketofenac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Doctor TIMS Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10374,
+    "name": "Ketofenac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Doctor TIMS Pharmaceuticals Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 10375,
+    "name": "Ketofast",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10376,
+    "name": "Ketofast",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 12.04
+  },
+  {
+    "id": 10377,
+    "name": "Ketof",
+    "ingredient": "Ketotifen Fumarate (Ophthalmic)",
+    "strength": "0.03%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10378,
+    "name": "Ketof",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10379,
+    "name": "Ketof",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 10380,
+    "name": "Ketodil",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 10381,
+    "name": "Ketodil",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10382,
+    "name": "Ketocure",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 10383,
+    "name": "Ketocure",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10384,
+    "name": "Ketocon",
+    "ingredient": "Ketoconazole (Shampoo)",
+    "strength": "2%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10385,
+    "name": "Ketogate",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Pharmacil Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10386,
+    "name": "Ketofun",
+    "ingredient": "Ketoconazole (Tablet)",
+    "strength": "200 mg",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 8.33
+  },
+  {
+    "id": 10387,
+    "name": "Ketoflex",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 10388,
+    "name": "Ketofimed",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "MedRx Life Science Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10389,
+    "name": "Ketocon",
+    "ingredient": "Ketoconazole (Tablet)",
+    "strength": "200 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 8.06
+  },
+  {
+    "id": 10390,
+    "name": "Ketobe",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 9.93
+  },
+  {
+    "id": 10391,
+    "name": "Ketoalfa",
+    "ingredient": "Amino Acid Keto Analogues",
+    "strength": "600 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 10392,
+    "name": "Ketoact",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10393,
+    "name": "Keto-D",
+    "ingredient": "Dexketoprofen",
+    "strength": "25 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 4.03
+  },
+  {
+    "id": 10394,
+    "name": "Keto-A",
+    "ingredient": "Ketoprofen (oral & injection)",
+    "strength": "50 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 3.52
+  },
+  {
+    "id": 10395,
+    "name": "Keto-A",
+    "ingredient": "Ketoprofen (oral & injection)",
+    "strength": "100 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 5.53
+  },
+  {
+    "id": 10396,
+    "name": "Keto-A",
+    "ingredient": "Ketoprofen (oral & injection)",
+    "strength": "100 mg/2 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10397,
+    "name": "Keto-A",
+    "ingredient": "Ketoprofen (oral & injection)",
+    "strength": "100 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 12.09
+  },
+  {
+    "id": 10398,
+    "name": "Keto SR",
+    "ingredient": "Ketoprofen (oral & injection)",
+    "strength": "100 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 10399,
+    "name": "Ketmine",
+    "ingredient": "Ketamine",
+    "strength": "50 mg/ml",
+    "manufacturer": "Grifols Biologicals LLC",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10400,
+    "name": "Ketifen",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 10401,
+    "name": "Ketifen",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10402,
+    "name": "Keteks",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "60 mg/2 ml",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10403,
+    "name": "Ketorolac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10404,
+    "name": "Ketorin",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 10.07
+  },
+  {
+    "id": 10405,
+    "name": "Ketorin",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10406,
+    "name": "Ketorif",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10407,
+    "name": "Ketorif",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 2.25
+  },
+  {
+    "id": 10408,
+    "name": "Ketorif",
+    "ingredient": "Ketotifen Fumarate (Ophthalmic)",
+    "strength": "0.03%",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10409,
+    "name": "Ketoral",
+    "ingredient": "Ketoconazole (Tablet)",
+    "strength": "200 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 9.06
+  },
+  {
+    "id": 10410,
+    "name": "Ketora",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 9.66
+  },
+  {
+    "id": 10411,
+    "name": "Ketoprix",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "60 mg/2 ml",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10412,
+    "name": "Ketoprix",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10413,
+    "name": "Ketoprix",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 10414,
+    "name": "Ketoplex",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Centeon Pharma Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 10415,
+    "name": "Ketopac",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10416,
+    "name": "Ketoseem",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Seema Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10417,
+    "name": "Ketoroz",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10418,
+    "name": "Ketoroz",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10419,
+    "name": "Ketoropack",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Marksman Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10420,
+    "name": "Ketopac",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 10421,
+    "name": "Ketonic",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10422,
+    "name": "Ketonic",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10423,
+    "name": "Ketonic",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "60 mg/2 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10424,
+    "name": "Ketonaaf",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Naafco Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10425,
+    "name": "Ketomar",
+    "ingredient": "Ketotifen Fumarate (Ophthalmic)",
+    "strength": "0.03%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10426,
+    "name": "Ketomar",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 10427,
+    "name": "Ketomar",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10428,
+    "name": "Ketolac",
+    "ingredient": "Ketorolac Tromethamine (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10429,
+    "name": "Ketolac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10430,
+    "name": "Ketolab",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10431,
+    "name": "Ketolab",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "60 mg/2 ml",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10432,
+    "name": "Ketolab",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 12.03
+  },
+  {
+    "id": 10433,
+    "name": "Kevisep Plus",
+    "ingredient": "Isopropyl Alcohol + Hydrogen Peroxide + Glycerol",
+    "strength": "75%+0.125%+1.45%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10434,
+    "name": "Kevirub",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10435,
+    "name": "Kevilon",
+    "ingredient": "Chlorhexidine Hydrochloride + Cetrimide",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10436,
+    "name": "Kevil Plus",
+    "ingredient": "Loratadine + Pseudoephedrine",
+    "strength": "10 mg+240 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 10437,
+    "name": "Kevil",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 10438,
+    "name": "Kevil",
+    "ingredient": "Loratadine",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10439,
+    "name": "Ketromin",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "60 mg/2 ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10440,
+    "name": "Ketromin",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10441,
+    "name": "Ketromin",
+    "ingredient": "Ketorolac Tromethamine (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10442,
+    "name": "Ketromin",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10443,
+    "name": "Ketozol",
+    "ingredient": "Ketoconazole (Shampoo)",
+    "strength": "2%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10444,
+    "name": "Ketoxguard",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Guardian Healthcare Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10445,
+    "name": "Ketoxguard",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Guardian Healthcare Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10446,
+    "name": "Ketovir",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10447,
+    "name": "Kfore",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 45.13
+  },
+  {
+    "id": 10448,
+    "name": "Kflam",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "60 mg/2 ml",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10449,
+    "name": "Kflam",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10450,
+    "name": "Kflam",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10451,
+    "name": "Kezona",
+    "ingredient": "Ketoconazole (Tablet)",
+    "strength": "200 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 10452,
+    "name": "Kezid MR",
+    "ingredient": "Gliclazide",
+    "strength": "30 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10453,
+    "name": "Kezid",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 8.02
+  },
+  {
+    "id": 10454,
+    "name": "Ketotifen",
+    "ingredient": "Ketotifen Fumarate (Ophthalmic)",
+    "strength": "0.03%",
+    "manufacturer": "Reman Drug Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10455,
+    "name": "Ketotifen",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 10456,
+    "name": "Ketotif",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 10457,
+    "name": "Ketotab",
+    "ingredient": "Ketoconazole (Tablet)",
+    "strength": "200 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 10458,
+    "name": "Ketosteril",
+    "ingredient": "Amino Acid + Calcium",
+    "strength": NaN,
+    "manufacturer": "Fresenius Kabi",
+    "unitPrice": 37.0
+  },
+  {
+    "id": 10459,
+    "name": "Ketosma",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 10460,
+    "name": "Ketosma",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10461,
+    "name": "Ketoshot",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10462,
+    "name": "Ketoshot",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10463,
+    "name": "Kilbac",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "750 mg/vial",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10464,
+    "name": "Kilbac",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10465,
+    "name": "Kilbac",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 10466,
+    "name": "Kilbac",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "1.5 gm/vial",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10467,
+    "name": "Kilbac",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg/vial",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10468,
+    "name": "Kilbac",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10469,
+    "name": "Kidzin",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10470,
+    "name": "Kidwel",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "MST Pharma",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10471,
+    "name": "Kidsol DS",
+    "ingredient": "Sodium Chloride + Dextrose",
+    "strength": "0.45%+5%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10472,
+    "name": "Kidsol",
+    "ingredient": "Sodium Chloride + Dextrose",
+    "strength": "0.225%+5%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10473,
+    "name": "Kidsgro",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10474,
+    "name": "Kidpred",
+    "ingredient": "Prednisolone",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10475,
+    "name": "Kidovit",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10476,
+    "name": "Kidoplex",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10477,
+    "name": "Kidomed BZ",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "MedRx Life Science Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10478,
+    "name": "Kilbac DS",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10479,
+    "name": "Kilbac",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 10480,
+    "name": "Kidizinc-B",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10481,
+    "name": "Kidizinc",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10482,
+    "name": "Kidivit",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10483,
+    "name": "Kiditonic",
+    "ingredient": "Multivitamin & Multimineral [A-Z syrup preparation]",
+    "strength": NaN,
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10484,
+    "name": "Kidifer",
+    "ingredient": "Iron Sucrose Injection [Elemental Iron]",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10485,
+    "name": "Kidicod",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10486,
+    "name": "Kidicare",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10487,
+    "name": "Kiddi",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10488,
+    "name": "Kidcef",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "40 mg/5 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10489,
+    "name": "Kidcal",
+    "ingredient": "Calcium Carbonate",
+    "strength": "250 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 1.51
+  },
+  {
+    "id": 10490,
+    "name": "Kickof",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "15 mg/5 ml",
+    "manufacturer": "Guardian Healthcare Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10491,
+    "name": "Kfore",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10492,
+    "name": "Kfore",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 25.07
+  },
+  {
+    "id": 10493,
+    "name": "Kit-63",
+    "ingredient": "Mifepristone + Misoprostol",
+    "strength": "200 mg+200 mcg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10494,
+    "name": "Kingdol",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "50 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 10495,
+    "name": "Kingcox",
+    "ingredient": "Etoricoxib",
+    "strength": "90 mg",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 11.36
+  },
+  {
+    "id": 10496,
+    "name": "Kingcox",
+    "ingredient": "Etoricoxib",
+    "strength": "60 mg",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 6.51
+  },
+  {
+    "id": 10497,
+    "name": "King seas",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10498,
+    "name": "Kinexa",
+    "ingredient": "Rivaroxaban",
+    "strength": "2.5 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10499,
+    "name": "Kinexa",
+    "ingredient": "Rivaroxaban",
+    "strength": "20 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 10500,
+    "name": "Kinexa",
+    "ingredient": "Rivaroxaban",
+    "strength": "10 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 10501,
+    "name": "Kinexa",
+    "ingredient": "Rivaroxaban",
+    "strength": "15 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 10502,
+    "name": "Kindical-DX",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "600 mg+400 IU",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10503,
+    "name": "Kindical-D",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10504,
+    "name": "Kilpro",
+    "ingredient": "Metronidazole",
+    "strength": "400 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 1.14
+  },
+  {
+    "id": 10505,
+    "name": "Kilpro",
+    "ingredient": "Metronidazole",
+    "strength": "500 mg/100 ml",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10506,
+    "name": "Kilpan",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Decent Pharma Laboratories Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10507,
+    "name": "Kilmax",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg/vial",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10508,
+    "name": "Kilmax",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "1.5 gm/vial",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10509,
+    "name": "Klabid",
+    "ingredient": "Clarithromycin",
+    "strength": "250 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 10510,
+    "name": "Klabid",
+    "ingredient": "Clarithromycin",
+    "strength": "500 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 10511,
+    "name": "Klabid",
+    "ingredient": "Clarithromycin",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10512,
+    "name": "Klabex",
+    "ingredient": "Clarithromycin",
+    "strength": "500 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 10513,
+    "name": "Kitorex",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "S.N. Pharmaceutical Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10514,
+    "name": "Kitex",
+    "ingredient": "Dexketoprofen",
+    "strength": "25 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 4.03
+  },
+  {
+    "id": 10515,
+    "name": "Kitaf",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10516,
+    "name": "Kilmax",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "750 mg/vial",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10517,
+    "name": "Kilmax",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10518,
+    "name": "Kilmax",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 10519,
+    "name": "Kilmax",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 10520,
+    "name": "Kilmax",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10521,
+    "name": "Kilgen-D",
+    "ingredient": "Moxifloxacin Hydrochloride + Dexamethasone",
+    "strength": "0.5%+0.1%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10522,
+    "name": "Kilgen",
+    "ingredient": "Moxifloxacin Hydrochloride (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10523,
+    "name": "Kofnix",
+    "ingredient": "Butamirate Citrate",
+    "strength": "7.5 mg/5 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10524,
+    "name": "Kofnix",
+    "ingredient": "Butamirate Citrate",
+    "strength": "5 mg/ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10525,
+    "name": "Kofen",
+    "ingredient": "Ketotifen Fumarate (Ophthalmic)",
+    "strength": "0.03%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10526,
+    "name": "Kofen",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 10527,
+    "name": "Kofen",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10528,
+    "name": "Kofed",
+    "ingredient": "Pseudoephedrine + Guaiphenasine + Triprolidine",
+    "strength": "(30 mg+100 mg+1.25 mg)/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10529,
+    "name": "Kof-free",
+    "ingredient": "Guaifenesin + Levomenthol + Diphenhydramine",
+    "strength": "(100 mg+1.1 mg+14 mg)/5 ml",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10530,
+    "name": "Knil",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10531,
+    "name": "Knil",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10532,
+    "name": "Knil",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "60 mg/2 ml",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10533,
+    "name": "Kmi",
+    "ingredient": "Gemifloxacin",
+    "strength": "320 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 65.0
+  },
+  {
+    "id": 10534,
+    "name": "Klokap",
+    "ingredient": "Tranexamic Acid",
+    "strength": "500 mg",
+    "manufacturer": "Doctor TIMS Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10535,
+    "name": "Klion",
+    "ingredient": "Metronidazole",
+    "strength": "200 mg",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 0.67
+  },
+  {
+    "id": 10536,
+    "name": "Klion",
+    "ingredient": "Metronidazole",
+    "strength": "400 mg",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 1.09
+  },
+  {
+    "id": 10537,
+    "name": "Klion",
+    "ingredient": "Metronidazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10538,
+    "name": "Klinkof-M",
+    "ingredient": "Guaifenesin + Levomenthol + Diphenhydramine",
+    "strength": "(100 mg+1.1 mg+14 mg)/5 ml",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10539,
+    "name": "Koftex-D",
+    "ingredient": "Dextromethorphan + Pseudoephedrine + Triprolidine",
+    "strength": "(10 mg+30 mg+1.25 mg)/5 ml",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10540,
+    "name": "Koftex",
+    "ingredient": "Pseudoephedrine + Guaiphenasine + Triprolidine",
+    "strength": "(30 mg+100 mg+1.25 mg)/5 ml",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10541,
+    "name": "Kofstar",
+    "ingredient": "Dextromethorphan + Phenylephrine + Triprolidine",
+    "strength": "(20 mg+10 mg+2.5 mg)/5 ml",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10542,
+    "name": "Kofnix SR",
+    "ingredient": "Butamirate Citrate",
+    "strength": "50 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 10543,
+    "name": "Klinkof-D",
+    "ingredient": "Diphenhydramine + Dextromethorphan + Levomenthol",
+    "strength": "(14 mg+6.5 mg+2 mg)/5 ml",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10544,
+    "name": "KleanHand",
+    "ingredient": "Isopropyl Alcohol + Hydrogen Peroxide + Glycerol",
+    "strength": "75%+0.125%+1.45%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10545,
+    "name": "Klavin",
+    "ingredient": "Clarithromycin",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10546,
+    "name": "Klavin",
+    "ingredient": "Clarithromycin",
+    "strength": "500 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 10547,
+    "name": "Klarix",
+    "ingredient": "Clarithromycin",
+    "strength": "250 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 10548,
+    "name": "Klarix",
+    "ingredient": "Clarithromycin",
+    "strength": "500 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 10549,
+    "name": "Klarix",
+    "ingredient": "Clarithromycin",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10550,
+    "name": "Klaricid",
+    "ingredient": "Clarithromycin",
+    "strength": "500 mg/vial",
+    "manufacturer": "Abbott Laboratories",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10551,
+    "name": "Klabid-DS",
+    "ingredient": "Clarithromycin",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10552,
+    "name": "Klabid ER",
+    "ingredient": "Clarithromycin",
+    "strength": "500 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 65.0
+  },
+  {
+    "id": 10553,
+    "name": "Ktin",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10554,
+    "name": "Ktin",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 10555,
+    "name": "KT",
+    "ingredient": "Potassium Chloride",
+    "strength": "150 mg/ml",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10556,
+    "name": "KT",
+    "ingredient": "Potassium Chloride",
+    "strength": "500 mg/5 ml",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10557,
+    "name": "Krimizole DS",
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "manufacturer": "Mystic Pharmaceuticals Ltd.",
+    "unitPrice": 3.25
+  },
+  {
+    "id": 10558,
+    "name": "Krimizole",
+    "ingredient": "Albendazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Mystic Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10559,
+    "name": "KPR",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Central Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10560,
+    "name": "Kpam",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 4.01
+  },
+  {
+    "id": 10561,
+    "name": "Kovlon",
+    "ingredient": "Benzalkonium chloride",
+    "strength": "1%",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10562,
+    "name": "Kovicin",
+    "ingredient": "Hydroxychloroquine Sulphate",
+    "strength": "200 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 10563,
+    "name": "Koreg",
+    "ingredient": "Carvedilol",
+    "strength": "12.5 mg",
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 10564,
+    "name": "Koreg",
+    "ingredient": "Carvedilol",
+    "strength": "25 mg",
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 10565,
+    "name": "Koreg",
+    "ingredient": "Carvedilol",
+    "strength": "6.25 mg",
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 10566,
+    "name": "Kop SR",
+    "ingredient": "Ketoprofen (oral & injection)",
+    "strength": "100 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 11.03
+  },
+  {
+    "id": 10567,
+    "name": "Koolmint",
+    "ingredient": "Methyl Salicylate + Menthol",
+    "strength": "15%+10%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10568,
+    "name": "Koolmint",
+    "ingredient": "Methyl Salicylate + Menthol",
+    "strength": "30%+8%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10569,
+    "name": "Kuit",
+    "ingredient": "Clonazepam",
+    "strength": "1 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 10570,
+    "name": "Kufflin",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "15 mg/5 ml",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10571,
+    "name": "kTx",
+    "ingredient": "Tadalafil",
+    "strength": "10 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 35.11
+  },
+  {
+    "id": 10572,
+    "name": "kTx",
+    "ingredient": "Tadalafil",
+    "strength": "20 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 60.18
+  },
+  {
+    "id": 10573,
+    "name": "kTx",
+    "ingredient": "Tadalafil",
+    "strength": "5 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 18.05
+  },
+  {
+    "id": 10574,
+    "name": "KTM",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10575,
+    "name": "KTL",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Aztec Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10576,
+    "name": "Kontab",
+    "ingredient": "Bromelain + Trypsin",
+    "strength": "50 mg+1 mg",
+    "manufacturer": "Efroze Chemical Industries Ltd",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 10577,
+    "name": "Konakion",
+    "ingredient": "Phytomenadione (Injection)",
+    "strength": "10 mg/ml",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10578,
+    "name": "Konakion",
+    "ingredient": "Phytomenadione (Injection)",
+    "strength": "2 mg/0.2 ml",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10579,
+    "name": "Kolosal",
+    "ingredient": "Cholera Saline",
+    "strength": NaN,
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10580,
+    "name": "Koloride",
+    "ingredient": "Cholera Saline",
+    "strength": NaN,
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10581,
+    "name": "Kolchin",
+    "ingredient": "Colchicine",
+    "strength": "0.6 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 10582,
+    "name": "Kolchin",
+    "ingredient": "Colchicine",
+    "strength": "0.5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 10586,
+    "name": "Kynol TR",
+    "ingredient": "Ketoprofen (oral & injection)",
+    "strength": "200 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10587,
+    "name": "Kynol TR",
+    "ingredient": "Ketoprofen (oral & injection)",
+    "strength": "100 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 10588,
+    "name": "Kynol D",
+    "ingredient": "Dexketoprofen",
+    "strength": "25 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 10589,
+    "name": "kX-50",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 30.09
+  },
+  {
+    "id": 10590,
+    "name": "kX-100",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "100 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 50.14
+  },
+  {
+    "id": 10591,
+    "name": "Kvit-TH",
+    "ingredient": "Thiamine Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.74
+  },
+  {
+    "id": 10592,
+    "name": "Kvit-N",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10593,
+    "name": "Kvit-N",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10594,
+    "name": "Kvit-N",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "(100 mg+100 mg+1 mg)/3 ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10595,
+    "name": "Kvit-M",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 10596,
+    "name": "Kvit-I",
+    "ingredient": "Vitamin C, Vitamin E, Lutein, Copper & Zinc",
+    "strength": NaN,
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 10597,
+    "name": "Kvit-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "200000 IU/ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10598,
+    "name": "Kvit-C",
+    "ingredient": "Vitamin C [Ascorbic acid]",
+    "strength": "250 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 1.9
+  },
+  {
+    "id": 10600,
+    "name": "Kvit-B",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10601,
+    "name": "Kvit-B",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10602,
+    "name": "Kvit-B",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.51
+  },
+  {
+    "id": 10603,
+    "name": "Kvit Seas",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10604,
+    "name": "Kvit Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10605,
+    "name": "Kuracef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10606,
+    "name": "Kuracef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 55.0
+  },
+  {
+    "id": 10607,
+    "name": "Kuracef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 10608,
+    "name": "Kumumox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10609,
+    "name": "Kumumox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 5.5
+  },
+  {
+    "id": 10610,
+    "name": "Kumumox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 10611,
+    "name": "Kumucin",
+    "ingredient": "Erythromycin (Oral)",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  }
+]

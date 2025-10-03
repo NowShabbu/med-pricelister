@@ -1,0 +1,666 @@
+[
+  {
+    "id": 160,
+    "name": "JeeBee",
+    "ingredient": "Ginkgo Biloba",
+    "strength": "60 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 161,
+    "name": "Jarira",
+    "ingredient": "Chirata [Swertia Chirata]",
+    "strength": "250 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 214,
+    "name": "Joshina",
+    "ingredient": "Herbal cough syrup [Glycyrrhiza Glabra]",
+    "strength": "6 gm/sachet",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 215,
+    "name": "Jorvan",
+    "ingredient": "Jogaraj Guggulu",
+    "strength": "500 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 216,
+    "name": "Jonort",
+    "ingredient": "St. John\u2019s Wort",
+    "strength": "300 mg",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 217,
+    "name": "Jinsant",
+    "ingredient": "Jinsin",
+    "strength": NaN,
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 4106,
+    "name": "Jernide",
+    "ingredient": "Liquorice + Cascara Sagrada + Belladona",
+    "strength": "300 mg+100 mg+0.15 ml",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10168,
+    "name": "J-Mox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 5.71
+  },
+  {
+    "id": 10169,
+    "name": "J-Mox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 2.86
+  },
+  {
+    "id": 10194,
+    "name": "Jasocaine",
+    "ingredient": "Lidocaine Hydrochloride (Injection)",
+    "strength": "1%",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10195,
+    "name": "Jasocaine",
+    "ingredient": "Lidocaine Hydrochloride (Jelly)",
+    "strength": "2%",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10196,
+    "name": "Jasocaine",
+    "ingredient": "Lidocaine Hydrochloride (Injection)",
+    "strength": "4%",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10197,
+    "name": "Jardimet",
+    "ingredient": "Empagliflozin + Metformin Hydrochloride",
+    "strength": "5 mg+500 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 10198,
+    "name": "Jardiance",
+    "ingredient": "Empagliflozin",
+    "strength": "10 mg",
+    "manufacturer": "Boehringer Ingelheim",
+    "unitPrice": 60.0
+  },
+  {
+    "id": 10199,
+    "name": "Jasochlor",
+    "ingredient": "Chloroquine Phosphate",
+    "strength": "250 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 1.21
+  },
+  {
+    "id": 10200,
+    "name": "Jasocal",
+    "ingredient": "Calcium Carbonate",
+    "strength": "500 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 2.01
+  },
+  {
+    "id": 10201,
+    "name": "Jasocal",
+    "ingredient": "Calcium Carbonate",
+    "strength": "250 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 1.51
+  },
+  {
+    "id": 10202,
+    "name": "Jasocaine-A DC",
+    "ingredient": "Lidocaine + Epinephrine",
+    "strength": "2%+0.00125%",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10203,
+    "name": "Jasocaine-A",
+    "ingredient": "Lidocaine + Adrenaline",
+    "strength": "2%+0.0005%",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10204,
+    "name": "Jasocaine",
+    "ingredient": "Lidocaine Hydrochloride (Spray)",
+    "strength": "10 mg/spray",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10205,
+    "name": "Jasocaine",
+    "ingredient": "Lidocaine Hydrochloride (Injection)",
+    "strength": "2%",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10206,
+    "name": "Jardiance",
+    "ingredient": "Empagliflozin",
+    "strength": "25 mg",
+    "manufacturer": "Boehringer Ingelheim",
+    "unitPrice": 77.0
+  },
+  {
+    "id": 10207,
+    "name": "Jardian",
+    "ingredient": "Empagliflozin",
+    "strength": "10 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 10208,
+    "name": "Jardian",
+    "ingredient": "Empagliflozin",
+    "strength": "25 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 10209,
+    "name": "Japime",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "1 gm/vial",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10210,
+    "name": "Janvia",
+    "ingredient": "Sitagliptin",
+    "strength": "50 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 15.04
+  },
+  {
+    "id": 10211,
+    "name": "Janvia",
+    "ingredient": "Sitagliptin",
+    "strength": "100 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 28.08
+  },
+  {
+    "id": 10212,
+    "name": "Janmet",
+    "ingredient": "Sitagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+500 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 10213,
+    "name": "Janmet",
+    "ingredient": "Sitagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+1000 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 18.04
+  },
+  {
+    "id": 10214,
+    "name": "Jaktor XR",
+    "ingredient": "Tofacitinib",
+    "strength": "11 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 75.0
+  },
+  {
+    "id": 10215,
+    "name": "Jaktor",
+    "ingredient": "Tofacitinib",
+    "strength": "5 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 48.0
+  },
+  {
+    "id": 10216,
+    "name": "Jaknib",
+    "ingredient": "Tofacitinib",
+    "strength": "5 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 48.0
+  },
+  {
+    "id": 10217,
+    "name": "Jakloc XR",
+    "ingredient": "Tofacitinib",
+    "strength": "11 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 60.0
+  },
+  {
+    "id": 10218,
+    "name": "Jakloc",
+    "ingredient": "Tofacitinib",
+    "strength": "5 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 48.0
+  },
+  {
+    "id": 10219,
+    "name": "Jakavi",
+    "ingredient": "Ruxolitinib",
+    "strength": "5 mg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 3906.41
+  },
+  {
+    "id": 10220,
+    "name": "Jafa",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Doctor TIMS Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10221,
+    "name": "J-Zinc",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10222,
+    "name": "J-Mox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10223,
+    "name": "J-Mox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10224,
+    "name": "Joinix D",
+    "ingredient": "Glucosamine Sulfate + Diacerein",
+    "strength": "750 mg+50 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 10225,
+    "name": "Joinix",
+    "ingredient": "Glucosamine Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 10226,
+    "name": "Joingurd",
+    "ingredient": "Glucosamine Sulfate + Chondroitin",
+    "strength": "250 mg+200 mg",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 7.95
+  },
+  {
+    "id": 10227,
+    "name": "Joinflex",
+    "ingredient": "Undenatured Type II Collagen",
+    "strength": "40 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 10228,
+    "name": "Jmycin",
+    "ingredient": "Tetracycline Hydrochloride (Oral)",
+    "strength": "250 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 1.31
+  },
+  {
+    "id": 10229,
+    "name": "Jevtana",
+    "ingredient": "Cabazitaxel",
+    "strength": "60 mg/1.5 ml",
+    "manufacturer": "Genzyme Corporation",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10230,
+    "name": "Jovran",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Belsen Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 10231,
+    "name": "Jorix",
+    "ingredient": "Glucosamine Sulfate + Chondroitin",
+    "strength": "250 mg+200 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 10232,
+    "name": "Jointin",
+    "ingredient": "Glucosamine Sulfate + Chondroitin",
+    "strength": "250 mg+200 mg",
+    "manufacturer": "Globex Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10233,
+    "name": "Jointec Plus",
+    "ingredient": "Glucosamine Sulfate + Chondroitin",
+    "strength": "250 mg+200 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10234,
+    "name": "Jointec Max",
+    "ingredient": "Glucosamine Sulfate + Diacerein",
+    "strength": "750 mg+50 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 10235,
+    "name": "Jointcare Plus",
+    "ingredient": "Glucosamine Sulfate + Diacerein",
+    "strength": "750 mg+50 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 10236,
+    "name": "Joinix TS",
+    "ingredient": "Glucosamine Sulfate + Chondroitin",
+    "strength": "750 mg+600 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 10237,
+    "name": "Joinix Plus",
+    "ingredient": "Glucosamine Sulfate + Chondroitin",
+    "strength": "250 mg+200 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10238,
+    "name": "Jeuneau-B",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Arges Life Science Limited",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10239,
+    "name": "Jetrazole",
+    "ingredient": "Metronidazole",
+    "strength": "200 mg",
+    "manufacturer": "Biogen Pharmaceuticals Ltd.",
+    "unitPrice": 1.25
+  },
+  {
+    "id": 10240,
+    "name": "Jetrazole",
+    "ingredient": "Metronidazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Biogen Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10241,
+    "name": "Jefenac TR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 10242,
+    "name": "Jedine",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10243,
+    "name": "Jedine",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10244,
+    "name": "Jedine",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 12.5
+  },
+  {
+    "id": 10245,
+    "name": "Jasovit-M",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 10246,
+    "name": "Jasovit",
+    "ingredient": "Multivitamin [Adult preparation]",
+    "strength": NaN,
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10247,
+    "name": "Jasotrim",
+    "ingredient": "Sulphamethoxazole + Trimethoprim",
+    "strength": "(200 mg+40 mg)/5 ml",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10248,
+    "name": "Jasotrim",
+    "ingredient": "Sulphamethoxazole + Trimethoprim",
+    "strength": "400 mg+80 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 1.49
+  },
+  {
+    "id": 10249,
+    "name": "Jasoquin",
+    "ingredient": "Quinine Sulfate",
+    "strength": "300 mg/5 ml",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10250,
+    "name": "Jasoquin",
+    "ingredient": "Quinine Sulfate",
+    "strength": "300 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 6.44
+  },
+  {
+    "id": 10251,
+    "name": "Jasoprim",
+    "ingredient": "Primaquine Phosphate",
+    "strength": "15 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 10252,
+    "name": "Jasophylin",
+    "ingredient": "Theophylline",
+    "strength": "120 mg/5 ml",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10253,
+    "name": "Jasochlor",
+    "ingredient": "Chloroquine Phosphate",
+    "strength": "80 mg/5 ml",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10270,
+    "name": "Juvain",
+    "ingredient": "Piracetam",
+    "strength": "500 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10271,
+    "name": "Juvain",
+    "ingredient": "Piracetam",
+    "strength": "800 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 10272,
+    "name": "Jupitavir",
+    "ingredient": "Nirmatrelvir + Ritonavir",
+    "strength": "150 mg+100 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10273,
+    "name": "Juparib",
+    "ingredient": "Olaparib",
+    "strength": "100 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 1508.0
+  },
+  {
+    "id": 10274,
+    "name": "Juparib",
+    "ingredient": "Olaparib",
+    "strength": "150 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 2320.0
+  },
+  {
+    "id": 10275,
+    "name": "Junivit",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10276,
+    "name": "Juci Plus",
+    "ingredient": "Vitamin C [Ascorbic acid]",
+    "strength": "500 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 3.57
+  },
+  {
+    "id": 10277,
+    "name": "Juci",
+    "ingredient": "Vitamin C [Ascorbic acid]",
+    "strength": "250 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 1.89
+  },
+  {
+    "id": 10278,
+    "name": "Juci",
+    "ingredient": "Vitamin C [Ascorbic acid]",
+    "strength": "500 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10279,
+    "name": "Jpdrox-S",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide + Simethicone",
+    "strength": "400 mg+400 mg+30 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 10280,
+    "name": "Jpdrox",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide",
+    "strength": "250 mg+400 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.73
+  },
+  {
+    "id": 10281,
+    "name": "Jpdrox",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide",
+    "strength": "(200 mg+125 mg)/5 ml",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10282,
+    "name": "Joytrip",
+    "ingredient": "Hyoscine Hydrobromide",
+    "strength": "300 mcg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10283,
+    "name": "Joytrip",
+    "ingredient": "Hyoscine Hydrobromide",
+    "strength": "150 mcg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 5.02
+  }
+]

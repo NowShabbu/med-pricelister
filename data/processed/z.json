@@ -1,0 +1,3146 @@
+[
+  {
+    "id": 334,
+    "name": "Zerova",
+    "ingredient": "Steviol Glycoside",
+    "strength": NaN,
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 335,
+    "name": "ZeroCof",
+    "ingredient": "Herbal cough syrup [Adhatoda Vasica]",
+    "strength": NaN,
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21317,
+    "name": "Zara Extra",
+    "ingredient": "Paracetamol + Caffeine",
+    "strength": "500 mg+65 mg",
+    "manufacturer": "RN Pharmaceuticals",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 21318,
+    "name": "Zapitor",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 21319,
+    "name": "Zapitor",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21320,
+    "name": "Zapenia",
+    "ingredient": "Clozapine",
+    "strength": "100 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 21321,
+    "name": "Zapenia",
+    "ingredient": "Clozapine",
+    "strength": "25 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 21322,
+    "name": "Zanthin",
+    "ingredient": "Astaxanthin",
+    "strength": "4 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 21323,
+    "name": "Zanthin",
+    "ingredient": "Astaxanthin",
+    "strength": "2 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 21324,
+    "name": "Zantac",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 4.07
+  },
+  {
+    "id": 21325,
+    "name": "Zaltrap",
+    "ingredient": "Aflibercept",
+    "strength": "100 mg/4 ml",
+    "manufacturer": "Genzyme Corporation",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21326,
+    "name": "Zafir",
+    "ingredient": "Zafirlukast",
+    "strength": "20 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 20.07
+  },
+  {
+    "id": 21327,
+    "name": "Zadit",
+    "ingredient": "Ketotifen Fumarate (Ophthalmic)",
+    "strength": "0.03%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21328,
+    "name": "Zadit",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21329,
+    "name": "Zadifen",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21330,
+    "name": "Zadifen",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 21331,
+    "name": "Zactrol",
+    "ingredient": "Famotidine",
+    "strength": "40 mg",
+    "manufacturer": "Peoples Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 21332,
+    "name": "Z-sil",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21333,
+    "name": "Zbvit",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Peoples Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21334,
+    "name": "Zavicefta",
+    "ingredient": "Ceftazidime + Avibactam",
+    "strength": "(2 gm+0.5 gm)/vial",
+    "manufacturer": "Pfizer",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21335,
+    "name": "Zatral",
+    "ingredient": "Alfuzosin Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21336,
+    "name": "Z-Plex",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21337,
+    "name": "Z-Lidocaine Plus",
+    "ingredient": "Lidocaine + Epinephrine",
+    "strength": "2%+0.00125%",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21338,
+    "name": "Z-Lidocaine",
+    "ingredient": "Lidocaine Hydrochloride (Jelly)",
+    "strength": "2%",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21339,
+    "name": "Z-Lidocaine",
+    "ingredient": "Lidocaine Hydrochloride (Injection)",
+    "strength": "2%",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21340,
+    "name": "Z Fol",
+    "ingredient": "Ferrous Sulfate + Folic Acid + Zinc Sulfate",
+    "strength": "150 mg+0.5 mg+61.8 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 2.93
+  },
+  {
+    "id": 21347,
+    "name": "Zelanex",
+    "ingredient": "Azelastine Hydrochloride (Nasal Spray)",
+    "strength": "137 mcg/spray",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21348,
+    "name": "Zeffix",
+    "ingredient": "Lamivudine [For Chronic Hepatitis B]",
+    "strength": "100 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 90.3
+  },
+  {
+    "id": 21349,
+    "name": "Zeeplex",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21350,
+    "name": "Zeenk",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21351,
+    "name": "Zeenee",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21352,
+    "name": "Zeefol-CI",
+    "ingredient": "Carbonyl Iron + Folic Acid + Zinc Sulfate",
+    "strength": "50 mg+0.50 mg+61.80 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 21353,
+    "name": "Zeefol TR",
+    "ingredient": "Ferrous Sulfate + Folic Acid + Zinc Sulfate",
+    "strength": "150 mg+0.5 mg+61.8 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 21354,
+    "name": "Zeefol M",
+    "ingredient": "Iron Polymaltose Complex + Folic Acid + Zinc Sulfate",
+    "strength": "47 mg+0.5 mg+22.5 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 21355,
+    "name": "Zeefol AZ",
+    "ingredient": "Iron Polymaltose Complex + Folic Acid + Zinc + Vitamin B-Complex",
+    "strength": NaN,
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 21356,
+    "name": "Zee-2",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21357,
+    "name": "Zee-1",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "4.05 mg/5 ml",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21358,
+    "name": "Zedoxim",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "20 mg/ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21359,
+    "name": "Zedoxim",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "200 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 21360,
+    "name": "Zedoxim",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "100 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 21361,
+    "name": "Zedoxim",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "40 mg/5 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21362,
+    "name": "Zedex Max",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg/5 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21363,
+    "name": "Zemicef DS",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21364,
+    "name": "Zemicef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21365,
+    "name": "Zemicef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 50.19
+  },
+  {
+    "id": 21366,
+    "name": "Zemicef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 21367,
+    "name": "Zemalog",
+    "ingredient": "Halcinonide",
+    "strength": "0.10%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21368,
+    "name": "Zeltas",
+    "ingredient": "Azelastine Hydrochloride + Fluticasone Propionate",
+    "strength": "(137 mcg+50 mcg)/spray",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21369,
+    "name": "Zelanex",
+    "ingredient": "Azelastine Hydrochloride (Eye drop)",
+    "strength": "0.05%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21370,
+    "name": "Zedex DS",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21371,
+    "name": "Zedex",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 1.51
+  },
+  {
+    "id": 21372,
+    "name": "Zecef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21373,
+    "name": "Zecef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21374,
+    "name": "Zecef",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 12.54
+  },
+  {
+    "id": 21375,
+    "name": "Zeal",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21376,
+    "name": "Zdiplex ZI",
+    "ingredient": "Vitamin B12 + Elemental Iron + Folic Acid",
+    "strength": "(25 mcg+100 mg+1 mg)/5 ml",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21377,
+    "name": "Zenilon",
+    "ingredient": "Prednisolone",
+    "strength": "5 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 1.14
+  },
+  {
+    "id": 21378,
+    "name": "Zenilac",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21379,
+    "name": "Zenil",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 2.25
+  },
+  {
+    "id": 21380,
+    "name": "Zenifor DS",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21381,
+    "name": "Zenifor",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 21382,
+    "name": "Zenifol Plus",
+    "ingredient": "Ferrous Fumarate + Folic acid",
+    "strength": "200 mg+400 mcg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.39
+  },
+  {
+    "id": 21383,
+    "name": "Zenifol",
+    "ingredient": "Ferrous Fumarate + Folic acid",
+    "strength": "200 mg+200 mcg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.3
+  },
+  {
+    "id": 21384,
+    "name": "Zenidine",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 21385,
+    "name": "Zenicin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21386,
+    "name": "Zenicin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 21387,
+    "name": "Zenicef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21388,
+    "name": "Zenicef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 21389,
+    "name": "Zencal-D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Biogen Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 21390,
+    "name": "Zenbion",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 21391,
+    "name": "Zenaf",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21392,
+    "name": "Zenaf",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21393,
+    "name": "Zenosyn",
+    "ingredient": "Naproxen Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 21394,
+    "name": "Zenoquine",
+    "ingredient": "Chloroquine Phosphate",
+    "strength": "80 mg/5 ml",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21395,
+    "name": "Zenoquine",
+    "ingredient": "Chloroquine Phosphate",
+    "strength": "250 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 1.3
+  },
+  {
+    "id": 21396,
+    "name": "Zenopan",
+    "ingredient": "Pantoprazole Sodium Sesquihydrate",
+    "strength": "20 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 21397,
+    "name": "Zenocin",
+    "ingredient": "Ozenoxacin",
+    "strength": "1% w/w",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21398,
+    "name": "Zenith Milk Of Magnesia",
+    "ingredient": "Magnesium Hydroxide",
+    "strength": "400 mg/5 ml",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21399,
+    "name": "Zenistin",
+    "ingredient": "Nystatin (Oral)",
+    "strength": "100000 unit/ml",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21400,
+    "name": "Zenaf",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 13.38
+  },
+  {
+    "id": 21401,
+    "name": "Zemycin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21402,
+    "name": "Zemycin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 30.09
+  },
+  {
+    "id": 21403,
+    "name": "Zemin DS",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg/5 ml",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21404,
+    "name": "Zemin",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 2.7
+  },
+  {
+    "id": 21405,
+    "name": "Zemin",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21406,
+    "name": "Zemicef Max",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21407,
+    "name": "Zerocal",
+    "ingredient": "Sucralose",
+    "strength": "12 mg/sachet",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21408,
+    "name": "Zerocal",
+    "ingredient": "Sucralose",
+    "strength": "6.5 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 1.3
+  },
+  {
+    "id": 21409,
+    "name": "Zerobac",
+    "ingredient": "Erythromycin (Oral)",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21410,
+    "name": "Zero",
+    "ingredient": "Sucralose",
+    "strength": "12 mg/sachet",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21411,
+    "name": "Zero",
+    "ingredient": "Sucralose",
+    "strength": "8 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 21412,
+    "name": "Zerlinda",
+    "ingredient": "Zoledronic Acid [For hypercalcemia]",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "BOTS Pvt. Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21413,
+    "name": "Zerin-XP",
+    "ingredient": "Paracetamol + Caffeine",
+    "strength": "500 mg+65 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 1.9
+  },
+  {
+    "id": 21414,
+    "name": "Zerin",
+    "ingredient": "Paracetamol",
+    "strength": "80 mg/ml",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21415,
+    "name": "Zerin",
+    "ingredient": "Paracetamol",
+    "strength": "120 mg/5 ml",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21416,
+    "name": "Zerin",
+    "ingredient": "Paracetamol",
+    "strength": "500 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.8
+  },
+  {
+    "id": 21417,
+    "name": "Zeptol CR",
+    "ingredient": "Carbamazepine",
+    "strength": "400 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 8.52
+  },
+  {
+    "id": 21418,
+    "name": "Zeptol CR",
+    "ingredient": "Carbamazepine",
+    "strength": "200 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 21419,
+    "name": "Zeptol",
+    "ingredient": "Carbamazepine",
+    "strength": "200 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 5.52
+  },
+  {
+    "id": 21420,
+    "name": "Zepiron Plus",
+    "ingredient": "Iron Polymaltose Complex + Folic Acid + Zinc + Vitamin B-Complex",
+    "strength": NaN,
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 21421,
+    "name": "Zepiron",
+    "ingredient": "Iron Polymaltose Complex + Folic Acid + Zinc Sulfate",
+    "strength": "47 mg+0.5 mg+22.5 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 21422,
+    "name": "Zepam",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 21423,
+    "name": "Zeroflux",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+267 mg+160 mg)/10 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21424,
+    "name": "Zerofen",
+    "ingredient": "Ketoprofen (oral & injection)",
+    "strength": "100 mg",
+    "manufacturer": "Al-Madina Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 21425,
+    "name": "Zerofen",
+    "ingredient": "Ketoprofen (oral & injection)",
+    "strength": "50 mg",
+    "manufacturer": "Al-Madina Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 21426,
+    "name": "Zerodol",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 21427,
+    "name": "Zepac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21428,
+    "name": "Zep Junior",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21429,
+    "name": "Zep",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg/5 ml",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21430,
+    "name": "Zeosaline",
+    "ingredient": "Oral Rehydration Salt [Powder]",
+    "strength": "13.95 gm",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 4.58
+  },
+  {
+    "id": 21431,
+    "name": "Zeofit",
+    "ingredient": "Carbonyl Iron + Folic Acid + Zinc Sulfate",
+    "strength": "50 mg+0.50 mg+61.80 mg",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 21432,
+    "name": "Zenzide",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 21433,
+    "name": "Zenxit",
+    "ingredient": "Flupentixol + Melitracen",
+    "strength": "0.5 mg+10 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 3.25
+  },
+  {
+    "id": 21434,
+    "name": "Zentolin",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "4 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.45
+  },
+  {
+    "id": 21435,
+    "name": "Zentolin",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21436,
+    "name": "Zenoxy",
+    "ingredient": "Oxytetracycline",
+    "strength": "250 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 1.2
+  },
+  {
+    "id": 21437,
+    "name": "Zicolin",
+    "ingredient": "Vitamin C, Vitamin E, Lutein, Copper & Zinc",
+    "strength": NaN,
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21438,
+    "name": "Zico Plus",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21439,
+    "name": "Zico",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21440,
+    "name": "Zibac",
+    "ingredient": "Azithromycin Dihydrate (Ophthalmic)",
+    "strength": "1%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21441,
+    "name": "Zibac",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg/ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21442,
+    "name": "Zibac",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21443,
+    "name": "Zibac",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 21444,
+    "name": "Zibac",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 21445,
+    "name": "ZFC",
+    "ingredient": "Carbonyl Iron + Folic Acid + Zinc Sulfate",
+    "strength": "50 mg+0.50 mg+61.80 mg",
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 21446,
+    "name": "Zesup",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21447,
+    "name": "Zest",
+    "ingredient": "Betacarotene + Vitamin C + Vitamin E",
+    "strength": "6 mg+200 mg+50 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 21448,
+    "name": "Zesprin",
+    "ingredient": "Clopidogrel + Aspirin",
+    "strength": "75 mg+75 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 21449,
+    "name": "Zervin",
+    "ingredient": "Cetirizine Hydrochloride (Ophthalmic)",
+    "strength": "0.24%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21450,
+    "name": "Zerotil Plus",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "500 mg+125 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 60.0
+  },
+  {
+    "id": 21451,
+    "name": "Zerotil Plus",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "250 mg+62.5 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 21452,
+    "name": "Zerotil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "1.5 gm/vial",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21453,
+    "name": "Zidicef",
+    "ingredient": "Ceftazidime Pentahydrate",
+    "strength": "250 mg/vial",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21454,
+    "name": "Zide",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 21455,
+    "name": "Zicovit-B",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Globex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21456,
+    "name": "Zerotil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "750 mg/vial",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21457,
+    "name": "Zerotil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21458,
+    "name": "Zerotil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 21459,
+    "name": "Zerotil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 21460,
+    "name": "Zerotens",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 21461,
+    "name": "Zeropain",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "60 mg/2 ml",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21462,
+    "name": "Zeropain",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21463,
+    "name": "Zeropain",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 21464,
+    "name": "Zeromig",
+    "ingredient": "Pizotifen",
+    "strength": "1.5 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 21465,
+    "name": "Zeromig",
+    "ingredient": "Pizotifen",
+    "strength": "0.5 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 21466,
+    "name": "Zerolent",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Al-Madina Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 21467,
+    "name": "Zifov",
+    "ingredient": "Iron + Folic Acid + Vitamin B Complex + Vitamine C + Zinc Sulfate",
+    "strength": NaN,
+    "manufacturer": "Amulet Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 21468,
+    "name": "Zifort",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21469,
+    "name": "Zifonyl",
+    "ingredient": "Carbonyl Iron + Folic Acid + Zinc Sulfate",
+    "strength": "50 mg+0.50 mg+61.80 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 21470,
+    "name": "Zifolet",
+    "ingredient": "Folic Acid + Zinc Sulfate Monohydrate",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 1.51
+  },
+  {
+    "id": 21471,
+    "name": "Zifocap",
+    "ingredient": "Carbonyl Iron + Folic Acid + Zinc Sulfate",
+    "strength": "50 mg+0.50 mg+61.80 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 5.4
+  },
+  {
+    "id": 21472,
+    "name": "Ziflu",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21473,
+    "name": "Ziflu",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 21474,
+    "name": "Zifex SR",
+    "ingredient": "Ferrous Sulfate + Folic Acid + Zinc Sulfate",
+    "strength": "150 mg+0.5 mg+61.8 mg",
+    "manufacturer": "Salton Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 21475,
+    "name": "Zifef TR",
+    "ingredient": "Ferrous Sulfate + Folic Acid + Zinc Sulfate",
+    "strength": "150 mg+0.5 mg+61.8 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 2.85
+  },
+  {
+    "id": 21476,
+    "name": "Zifa TR",
+    "ingredient": "Ferrous Sulfate + Folic Acid + Zinc Sulfate",
+    "strength": "150 mg+0.5 mg+61.8 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 2.9
+  },
+  {
+    "id": 21477,
+    "name": "Zif-CI",
+    "ingredient": "Carbonyl Iron + Folic Acid + Zinc Sulfate",
+    "strength": "50 mg+0.50 mg+61.80 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 21478,
+    "name": "Zif Forte",
+    "ingredient": "Carbonyl Iron + Folic Acid + Zinc Sulfate + Vitamin B Complex + Vitamin C",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 3.52
+  },
+  {
+    "id": 21479,
+    "name": "Zif",
+    "ingredient": "Ferrous Sulfate + Folic Acid + Zinc Sulfate",
+    "strength": "150 mg+0.5 mg+61.8 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 21480,
+    "name": "Zido-B",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21481,
+    "name": "Zido",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21482,
+    "name": "Zidimax",
+    "ingredient": "Ceftazidime Pentahydrate",
+    "strength": "1 gm/vial",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21483,
+    "name": "Ziliron B",
+    "ingredient": "Iron Polymaltose Complex + Folic Acid + Zinc + Vitamin B-Complex",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 4.54
+  },
+  {
+    "id": 21484,
+    "name": "Zilic-TR",
+    "ingredient": "Ferrous Sulfate + Folic Acid + Zinc Sulfate",
+    "strength": "150 mg+0.5 mg+61.8 mg",
+    "manufacturer": "Decent Pharma Laboratories Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 21485,
+    "name": "Zilas",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 21486,
+    "name": "Zilapro",
+    "ingredient": "Cefprozil",
+    "strength": "500 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 55.0
+  },
+  {
+    "id": 21487,
+    "name": "Zilapro",
+    "ingredient": "Cefprozil",
+    "strength": "250 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 21488,
+    "name": "Zilapro",
+    "ingredient": "Cefprozil",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21489,
+    "name": "Zikid",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21490,
+    "name": "Zidimax",
+    "ingredient": "Ceftazidime Pentahydrate",
+    "strength": "500 mg/vial",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21491,
+    "name": "Zidimax",
+    "ingredient": "Ceftazidime Pentahydrate",
+    "strength": "250 mg/vial",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21492,
+    "name": "Zidim",
+    "ingredient": "Ceftazidime Pentahydrate",
+    "strength": "1 gm/vial",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21493,
+    "name": "Zidim",
+    "ingredient": "Ceftazidime Pentahydrate",
+    "strength": "500 mg/vial",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21494,
+    "name": "Zidim",
+    "ingredient": "Ceftazidime Pentahydrate",
+    "strength": "250 mg/vial",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21495,
+    "name": "Zidicef",
+    "ingredient": "Ceftazidime Pentahydrate",
+    "strength": "1 gm/vial",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21496,
+    "name": "Zidicef",
+    "ingredient": "Ceftazidime Pentahydrate",
+    "strength": "500 mg/vial",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21497,
+    "name": "Zincare",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 21498,
+    "name": "Zinca Plex",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Apollo Pharmaceutical Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21499,
+    "name": "Zinca",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Apollo Pharmaceutical Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21500,
+    "name": "Zinc-S",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21501,
+    "name": "Zinc-R",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 2.75
+  },
+  {
+    "id": 21502,
+    "name": "Zinc-Ag",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21503,
+    "name": "Zinc Sulphate",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "APC Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21504,
+    "name": "Zinc Plus",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21505,
+    "name": "Zinc Kid",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "Al-Madina Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 21506,
+    "name": "Zinal",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21507,
+    "name": "Zimon Plus",
+    "ingredient": "Vitamin B12 + Elemental Iron + Folic Acid",
+    "strength": "(25 mcg+100 mg+1 mg)/5 ml",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21508,
+    "name": "Zimon",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21509,
+    "name": "Zimon",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 1.75
+  },
+  {
+    "id": 21510,
+    "name": "Zimobin TR",
+    "ingredient": "Ferrous Sulfate + Folic Acid + Zinc Sulfate",
+    "strength": "150 mg+0.5 mg+61.8 mg",
+    "manufacturer": "Apollo Pharmaceutical Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 21511,
+    "name": "Zimax",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 35.11
+  },
+  {
+    "id": 21512,
+    "name": "Zimax",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg/vial",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21513,
+    "name": "Zinex",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 20.06
+  },
+  {
+    "id": 21514,
+    "name": "ZincTab",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 2.75
+  },
+  {
+    "id": 21515,
+    "name": "Zincoral DT",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 21516,
+    "name": "Zincoral",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21517,
+    "name": "Zincin",
+    "ingredient": "Cinnarizine",
+    "strength": "15 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 21518,
+    "name": "ZincFast",
+    "ingredient": "Zinc Orotate",
+    "strength": "60 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 21519,
+    "name": "Zincep",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21520,
+    "name": "Zincase",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Reliance Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21521,
+    "name": "Zimax",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21522,
+    "name": "Zimax",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 25.08
+  },
+  {
+    "id": 21523,
+    "name": "Zilvit",
+    "ingredient": "Carbonyl Iron + Folic Acid + Zinc Sulfate + Vitamin B Complex + Vitamin C",
+    "strength": NaN,
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 21524,
+    "name": "Zilsart",
+    "ingredient": "Azilsartan Medoxomil",
+    "strength": "40 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 21525,
+    "name": "Zilon",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 7.52
+  },
+  {
+    "id": 21526,
+    "name": "Zilon",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 21527,
+    "name": "Ziron-F",
+    "ingredient": "Ferrous Sulfate + Folic Acid + Zinc Sulfate",
+    "strength": "150 mg+0.5 mg+61.8 mg",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 21528,
+    "name": "Zirgan",
+    "ingredient": "Ganciclovir (Ophthalmic)",
+    "strength": "0.15%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21529,
+    "name": "Ziqui",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21530,
+    "name": "Zipradon",
+    "ingredient": "Ziprasidone",
+    "strength": "40 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21531,
+    "name": "Zipradon",
+    "ingredient": "Ziprasidone",
+    "strength": "20 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 21532,
+    "name": "Zipol Plus",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21533,
+    "name": "Zipol",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21534,
+    "name": "Zinton",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21535,
+    "name": "Zinta-20",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg/5 ml",
+    "manufacturer": "MST Pharma",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21536,
+    "name": "Zinsul",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "4.05 mg/5 ml",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21537,
+    "name": "Zins",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21538,
+    "name": "Zinpro",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21539,
+    "name": "Zinoret",
+    "ingredient": "Zinc Orotate",
+    "strength": "60 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 21540,
+    "name": "Zinon",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21541,
+    "name": "Zinon",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 1.48
+  },
+  {
+    "id": 21542,
+    "name": "Zinofa-B",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Modern Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21543,
+    "name": "Ziskavit-M",
+    "ingredient": "Multivitamin [Adult preparation]",
+    "strength": NaN,
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 21544,
+    "name": "Ziskavit",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.55
+  },
+  {
+    "id": 21545,
+    "name": "Ziska Oral Saline",
+    "ingredient": "Oral Rehydration Salt [Powder]",
+    "strength": "13.95 gm",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 21546,
+    "name": "Zis-DS",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21547,
+    "name": "Zinofa",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Modern Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21548,
+    "name": "Zinnat",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21549,
+    "name": "Zinnat",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 48.0
+  },
+  {
+    "id": 21550,
+    "name": "Zinnat",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 27.0
+  },
+  {
+    "id": 21551,
+    "name": "Zinnat",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 21552,
+    "name": "Zinga",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 21553,
+    "name": "Zinga",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21554,
+    "name": "Zinfo",
+    "ingredient": "Folic Acid + Zinc Sulfate Monohydrate",
+    "strength": "500 mg+22.5 mg",
+    "manufacturer": "Marker Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 21555,
+    "name": "Zinex",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21556,
+    "name": "Zinex",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 21557,
+    "name": "Ziton",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21558,
+    "name": "Zithrox",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21559,
+    "name": "Zithrox",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 21560,
+    "name": "Zithrox",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 21561,
+    "name": "Zithrolex",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Mystic Pharmaceuticals Ltd.",
+    "unitPrice": 28.0
+  },
+  {
+    "id": 21562,
+    "name": "Zithro",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21563,
+    "name": "Zithro",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 30.11
+  },
+  {
+    "id": 21564,
+    "name": "Zithro",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 20.06
+  },
+  {
+    "id": 21565,
+    "name": "Zithrin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg/vial",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21566,
+    "name": "Zithrin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21567,
+    "name": "Zithrin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 21568,
+    "name": "Zithrin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 21569,
+    "name": "Zithrin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 21570,
+    "name": "Zithracin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Supreme Pharmaceutical Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21571,
+    "name": "Zithracin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Supreme Pharmaceutical Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 21572,
+    "name": "Ziten",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21573,
+    "name": "Zitum",
+    "ingredient": "Ceftazidime Pentahydrate",
+    "strength": "250 mg/vial",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21574,
+    "name": "Zitrex",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21575,
+    "name": "Zitrex",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 32.95
+  },
+  {
+    "id": 21576,
+    "name": "Ziten",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 21577,
+    "name": "Zita",
+    "ingredient": "Azithromycin Dihydrate (Ophthalmic)",
+    "strength": "1%",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21578,
+    "name": "Zita",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21579,
+    "name": "Zita",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 21580,
+    "name": "Zisulmet",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21581,
+    "name": "Zisul",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Marksman Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21582,
+    "name": "Zistacin",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "4 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.28
+  },
+  {
+    "id": 21583,
+    "name": "Zistacin",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21584,
+    "name": "Zispin",
+    "ingredient": "Mirtazapine",
+    "strength": "15 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 21585,
+    "name": "Zismo-B",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21586,
+    "name": "Zismo",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21587,
+    "name": "Zofra",
+    "ingredient": "Ondansetron",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21588,
+    "name": "Zofen TS",
+    "ingredient": "Pizotifen",
+    "strength": "1.5 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 7.2
+  },
+  {
+    "id": 21589,
+    "name": "Zofen",
+    "ingredient": "Pizotifen",
+    "strength": "0.5 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 3.1
+  },
+  {
+    "id": 21590,
+    "name": "Zodin",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "75 mg/5 ml",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21591,
+    "name": "Zodin",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 2.01
+  },
+  {
+    "id": 21592,
+    "name": "Zodef",
+    "ingredient": "Deflazacort",
+    "strength": "24 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 21593,
+    "name": "Zodef",
+    "ingredient": "Deflazacort",
+    "strength": "6 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 21594,
+    "name": "Zocort",
+    "ingredient": "Hydrocortisone Acetate",
+    "strength": "1%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21595,
+    "name": "Zoclast",
+    "ingredient": "Zoledronic Acid [For hypercalcemia]",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21596,
+    "name": "Zocil",
+    "ingredient": "Cilostazol",
+    "strength": "100 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 21597,
+    "name": "Zocil",
+    "ingredient": "Cilostazol",
+    "strength": "50 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 21598,
+    "name": "Zocare",
+    "ingredient": "Antazoline + Tetryzoline",
+    "strength": "0.05%+0.04%",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21599,
+    "name": "Zoben",
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 21600,
+    "name": "Zoben",
+    "ingredient": "Albendazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21601,
+    "name": "Zoana",
+    "ingredient": "Nitazoxanide",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21602,
+    "name": "Zoana",
+    "ingredient": "Nitazoxanide",
+    "strength": "500 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 10.07
+  },
+  {
+    "id": 21603,
+    "name": "Zo-MUPS",
+    "ingredient": "Esomeprazole (MUPS tablet)",
+    "strength": "40 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 21604,
+    "name": "Zo-MUPS",
+    "ingredient": "Esomeprazole (MUPS tablet)",
+    "strength": "20 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21605,
+    "name": "ZnF",
+    "ingredient": "Folic Acid + Zinc Sulfate Monohydrate",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 21606,
+    "name": "Zn-B",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21607,
+    "name": "Zn",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21608,
+    "name": "ZMS",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Seema Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21609,
+    "name": "Zixol",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 21610,
+    "name": "Zixol",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21611,
+    "name": "Zixin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21612,
+    "name": "Zixin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 21613,
+    "name": "Zivit-I",
+    "ingredient": "Iron Polymaltose Complex + Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21614,
+    "name": "Zivit",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21615,
+    "name": "Zitum",
+    "ingredient": "Ceftazidime Pentahydrate",
+    "strength": "1 gm/vial",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21616,
+    "name": "Zitum",
+    "ingredient": "Ceftazidime Pentahydrate",
+    "strength": "500 mg/vial",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21617,
+    "name": "Zolium XR",
+    "ingredient": "Alprazolam",
+    "strength": "2 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 21618,
+    "name": "Zolium XR",
+    "ingredient": "Alprazolam",
+    "strength": "1 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 21619,
+    "name": "Zolium",
+    "ingredient": "Alprazolam",
+    "strength": "0.5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 21620,
+    "name": "Zolium",
+    "ingredient": "Alprazolam",
+    "strength": "0.25 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 21621,
+    "name": "Zolibac",
+    "ingredient": "Cefazolin Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21622,
+    "name": "Zolibac",
+    "ingredient": "Cefazolin Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21623,
+    "name": "Zolfin",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 21624,
+    "name": "Zoleta",
+    "ingredient": "Letrozole",
+    "strength": "2.5 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 40.12
+  },
+  {
+    "id": 21625,
+    "name": "Zolenic",
+    "ingredient": "Zoledronic Acid [For osteoporosis]",
+    "strength": "5 mg/100 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21626,
+    "name": "Zolen",
+    "ingredient": "Fluconazole",
+    "strength": "150 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 21627,
+    "name": "Zolen",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 21628,
+    "name": "Zoledron",
+    "ingredient": "Zoledronic Acid [For osteoporosis]",
+    "strength": "5 mg/100 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21629,
+    "name": "Zolecon",
+    "ingredient": "Econazole Nitrate",
+    "strength": "1%",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21630,
+    "name": "Zolax",
+    "ingredient": "Alprazolam",
+    "strength": "0.5 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 21631,
+    "name": "Zolax",
+    "ingredient": "Alprazolam",
+    "strength": "0.25 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 21632,
+    "name": "Zolat",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Al-Madina Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 21633,
+    "name": "Zolopt",
+    "ingredient": "Brinzolamide",
+    "strength": "1%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21634,
+    "name": "Zolonac",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 4.01
+  },
+  {
+    "id": 21635,
+    "name": "Zolomide",
+    "ingredient": "Temozolomide",
+    "strength": "250 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 1300.0
+  },
+  {
+    "id": 21636,
+    "name": "Zolomide",
+    "ingredient": "Temozolomide",
+    "strength": "100 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 650.0
+  },
+  {
+    "id": 21637,
+    "name": "Zolmit",
+    "ingredient": "Zolmitriptan",
+    "strength": "2.5 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 21638,
+    "name": "Zolivox",
+    "ingredient": "Linezolid",
+    "strength": "600 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 85.0
+  },
+  {
+    "id": 21639,
+    "name": "Zolivox",
+    "ingredient": "Linezolid",
+    "strength": "400 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 60.0
+  },
+  {
+    "id": 21640,
+    "name": "Zolat",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Al-Madina Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 21641,
+    "name": "Zolamid Plus",
+    "ingredient": "Brinzolamide + Brimonidine Tartrate",
+    "strength": "1%+0.2%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21642,
+    "name": "Zolamid",
+    "ingredient": "Brinzolamide",
+    "strength": "1%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21643,
+    "name": "Zoladin",
+    "ingredient": "Brinzolamide + Brimonidine Tartrate",
+    "strength": "1%+0.2%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21644,
+    "name": "Zofra ODT",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21645,
+    "name": "Zofra ODT",
+    "ingredient": "Ondansetron",
+    "strength": "4 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 21646,
+    "name": "Zofra",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg/4 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21647,
+    "name": "Zoventa",
+    "ingredient": "Ceftibuten Dihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 120.0
+  },
+  {
+    "id": 21648,
+    "name": "Zoventa",
+    "ingredient": "Ceftibuten Dihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 70.0
+  },
+  {
+    "id": 21649,
+    "name": "Zoton",
+    "ingredient": "Lansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 6.04
+  },
+  {
+    "id": 21650,
+    "name": "Zoton",
+    "ingredient": "Lansoprazole",
+    "strength": "15 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 3.52
+  },
+  {
+    "id": 21651,
+    "name": "Zostiva",
+    "ingredient": "Valacyclovir",
+    "strength": "1 gm",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 75.0
+  },
+  {
+    "id": 21652,
+    "name": "Zostiva",
+    "ingredient": "Valacyclovir",
+    "strength": "500 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 21653,
+    "name": "Zosert",
+    "ingredient": "Sertraline Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 21654,
+    "name": "Zosert",
+    "ingredient": "Sertraline Hydrochloride",
+    "strength": "25 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 3.02
+  },
+  {
+    "id": 21655,
+    "name": "Zosert",
+    "ingredient": "Sertraline Hydrochloride",
+    "strength": "50 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 21656,
+    "name": "Zorep",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 21657,
+    "name": "Zorate",
+    "ingredient": "Zinc Orotate",
+    "strength": "60 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 21658,
+    "name": "Zopime",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "1 gm/vial",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21659,
+    "name": "Zopime",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "500 mg/vial",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21660,
+    "name": "Zopilone",
+    "ingredient": "Eszopiclone",
+    "strength": "2 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 21661,
+    "name": "Zopanib",
+    "ingredient": "Pazopanib Hydrochloride",
+    "strength": "400 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 1044.0
+  },
+  {
+    "id": 21662,
+    "name": "Zopanib",
+    "ingredient": "Pazopanib Hydrochloride",
+    "strength": "200 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 580.0
+  },
+  {
+    "id": 21663,
+    "name": "Zovia Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z syrup preparation]",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21664,
+    "name": "Zovia Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 9.5
+  },
+  {
+    "id": 21665,
+    "name": "Zoventa DS",
+    "ingredient": "Ceftibuten Dihydrate",
+    "strength": "180 mg/5 ml",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21666,
+    "name": "Zoventa",
+    "ingredient": "Ceftibuten Dihydrate",
+    "strength": "90 mg/5 ml",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21667,
+    "name": "Zopan",
+    "ingredient": "Pantoprazole Sodium Sesquihydrate",
+    "strength": "40 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 21668,
+    "name": "Zopan",
+    "ingredient": "Pantoprazole Sodium Sesquihydrate",
+    "strength": "20 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 21669,
+    "name": "Zonyra",
+    "ingredient": "Trifarotene",
+    "strength": "0.01%",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21670,
+    "name": "Zomitan",
+    "ingredient": "Zolmitriptan",
+    "strength": "2.5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 21671,
+    "name": "Zometa",
+    "ingredient": "Zoledronic Acid [For hypercalcemia]",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21672,
+    "name": "Zolvo",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21673,
+    "name": "Zolvo",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 120.0
+  },
+  {
+    "id": 21674,
+    "name": "Zolvo",
+    "ingredient": "Voriconazole",
+    "strength": "50 mg",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 21675,
+    "name": "Zoltero",
+    "ingredient": "Zoledronic Acid [For osteoporosis]",
+    "strength": "5 mg/100 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21676,
+    "name": "Zolopt BR",
+    "ingredient": "Brinzolamide + Brimonidine Tartrate",
+    "strength": "1%+0.2%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21677,
+    "name": "Zydol",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "50 mg",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 7.52
+  },
+  {
+    "id": 21678,
+    "name": "Zycin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21679,
+    "name": "Zycin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 21680,
+    "name": "Zybex SR",
+    "ingredient": "Bupropion Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21681,
+    "name": "Zuvas",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 21682,
+    "name": "Zuvas",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21683,
+    "name": "Zuracin",
+    "ingredient": "Erythromycin (Oral)",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21684,
+    "name": "Zunex",
+    "ingredient": "Permethrin",
+    "strength": "5% w/w",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21685,
+    "name": "Zunami",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 21686,
+    "name": "Zulfidin",
+    "ingredient": "Sulfasalazine",
+    "strength": "500 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 21687,
+    "name": "Zukast",
+    "ingredient": "Zafirlukast",
+    "strength": "20 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 26.0
+  },
+  {
+    "id": 21688,
+    "name": "ZT",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 1.51
+  },
+  {
+    "id": 21689,
+    "name": "ZS",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Decent Pharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21690,
+    "name": "Zoxanid",
+    "ingredient": "Nitazoxanide",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21691,
+    "name": "Zoxanid",
+    "ingredient": "Nitazoxanide",
+    "strength": "500 mg",
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 21692,
+    "name": "Zoxan",
+    "ingredient": "Nitazoxanide",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21693,
+    "name": "Zymar",
+    "ingredient": "Gatifloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Allergan, Inc.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21694,
+    "name": "Zym DS",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Hallmark Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21695,
+    "name": "Zym",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "4.05 mg/5 ml",
+    "manufacturer": "Hallmark Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21696,
+    "name": "Zylomax",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Alkad Laboratories",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 21697,
+    "name": "Zydus",
+    "ingredient": "Moxifloxacin Hydrochloride (Tablet)",
+    "strength": "400 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 21698,
+    "name": "Zydol SR",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 21699,
+    "name": "Zydol",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "100 mg/2 ml",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21700,
+    "name": "Zoxan",
+    "ingredient": "Nitazoxanide",
+    "strength": "500 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 10.07
+  },
+  {
+    "id": 21701,
+    "name": "Zox",
+    "ingredient": "Nitazoxanide",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21702,
+    "name": "Zox",
+    "ingredient": "Nitazoxanide",
+    "strength": "500 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 10.07
+  },
+  {
+    "id": 21703,
+    "name": "Zovia Teen G",
+    "ingredient": "Multivitamin & Multimineral [A-Z teen girls preparation]",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 21704,
+    "name": "Zovia Teen B",
+    "ingredient": "Multivitamin & Multimineral [A-Z teen boys preparation]",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 21705,
+    "name": "Zovia Silver",
+    "ingredient": "Multivitamin & Multimineral [A-Z silver preparation]",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 9.5
+  },
+  {
+    "id": 21706,
+    "name": "Zovia Kids",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21707,
+    "name": "Zytix",
+    "ingredient": "Abiraterone Acetate",
+    "strength": "250 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 580.0
+  },
+  {
+    "id": 21708,
+    "name": "Zytiga",
+    "ingredient": "Abiraterone Acetate",
+    "strength": "250 mg",
+    "manufacturer": "Janssen-Cilag",
+    "unitPrice": 1665.82
+  },
+  {
+    "id": 21709,
+    "name": "Zytec",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 21710,
+    "name": "Zypred",
+    "ingredient": "Loteprednol Etabonate + Gatifloxacin",
+    "strength": "0.5%+0.3%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21711,
+    "name": "Zymet Pro",
+    "ingredient": "Pancreatin",
+    "strength": "325 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21712,
+    "name": "Zymet",
+    "ingredient": "Pancreatin",
+    "strength": "325 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 21713,
+    "name": "Zymarin",
+    "ingredient": "Gatifloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  }
+]

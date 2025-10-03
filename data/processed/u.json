@@ -1,0 +1,1882 @@
+[
+  {
+    "id": 347,
+    "name": "Uripam",
+    "ingredient": "Saw Palmetto (160 mg)",
+    "strength": "160 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 348,
+    "name": "Uricool",
+    "ingredient": "Fennel [Mouri, Gohkshura, Kasni]",
+    "strength": NaN,
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 349,
+    "name": "Urican",
+    "ingredient": "Cranberry [Vaccinium macrocarpon]",
+    "strength": "400 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 350,
+    "name": "Ulpep",
+    "ingredient": "Hingastak Churna",
+    "strength": "500 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 351,
+    "name": "UbiCare",
+    "ingredient": "Coenzyme Q10 [Ubidecarenone]",
+    "strength": "100 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 352,
+    "name": "UbiCare",
+    "ingredient": "Coenzyme Q10 [Ubidecarenone]",
+    "strength": "60 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 19.0
+  },
+  {
+    "id": 353,
+    "name": "Ubi-Q",
+    "ingredient": "Coenzyme Q10 [Ubidecarenone]",
+    "strength": "200 mg",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 75.0
+  },
+  {
+    "id": 354,
+    "name": "Ubi-Q",
+    "ingredient": "Coenzyme Q10 [Ubidecarenone]",
+    "strength": "100 mg",
+    "manufacturer": "Radiant Nutraceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 19983,
+    "name": "Ubilon",
+    "ingredient": "Tibolone",
+    "strength": "2.5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 19984,
+    "name": "U4",
+    "ingredient": "Flupentixol + Melitracen",
+    "strength": "0.5 mg+10 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 5.01
+  },
+  {
+    "id": 19997,
+    "name": "Ultac",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Aexim Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 19998,
+    "name": "Ulsec",
+    "ingredient": "Sucralfate",
+    "strength": "1000 mg",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 5.5
+  },
+  {
+    "id": 19999,
+    "name": "Ulrif",
+    "ingredient": "Sucralfate",
+    "strength": "1 gm/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20000,
+    "name": "Ulnid",
+    "ingredient": "Ornidazole",
+    "strength": "500 mg",
+    "manufacturer": "Ultra Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 20001,
+    "name": "Uliv",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "300 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 20.13
+  },
+  {
+    "id": 20002,
+    "name": "Uliv",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "150 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 12.09
+  },
+  {
+    "id": 20003,
+    "name": "Uliroid",
+    "ingredient": "Ulipristal Acetate [For uterine fibroids]",
+    "strength": "5 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 20004,
+    "name": "Ulicon",
+    "ingredient": "Ulipristal Acetate [For emergency contraception]",
+    "strength": "30 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 195.0
+  },
+  {
+    "id": 20005,
+    "name": "Ulfate",
+    "ingredient": "Sucralfate",
+    "strength": "1 gm/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20006,
+    "name": "Ulcar",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "300 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 4.05
+  },
+  {
+    "id": 20007,
+    "name": "Ulcar",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 2.55
+  },
+  {
+    "id": 20008,
+    "name": "Ufol",
+    "ingredient": "Propofol",
+    "strength": "200 mg/20 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20009,
+    "name": "Udca",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "300 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 23.0
+  },
+  {
+    "id": 20010,
+    "name": "Ucrafate",
+    "ingredient": "Sucralfate",
+    "strength": "1000 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20011,
+    "name": "Ucrafate",
+    "ingredient": "Sucralfate",
+    "strength": "1 gm/5 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20012,
+    "name": "Ucorex",
+    "ingredient": "Allopurinol",
+    "strength": "100 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 4.54
+  },
+  {
+    "id": 20013,
+    "name": "Ultracaine Heavy",
+    "ingredient": "Bupivacaine Hydrochloride + Dextrose",
+    "strength": "0.5%+8%",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20014,
+    "name": "Ultracaine",
+    "ingredient": "Bupivacaine Hydrochloride",
+    "strength": "0.25%",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20015,
+    "name": "Ultracaine",
+    "ingredient": "Bupivacaine Hydrochloride",
+    "strength": "0.50%",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20016,
+    "name": "Ultra D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "1000 IU",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20017,
+    "name": "Ultivent",
+    "ingredient": "Indacaterol + Glycopyrronium",
+    "strength": "110 mcg+50 mcg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 70.0
+  },
+  {
+    "id": 20018,
+    "name": "Ulticort",
+    "ingredient": "Halobetasol Propionate",
+    "strength": "0.05%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20019,
+    "name": "Ulticort",
+    "ingredient": "Halobetasol Propionate",
+    "strength": "0.05%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20020,
+    "name": "Ultibro",
+    "ingredient": "Indacaterol + Glycopyrronium",
+    "strength": "110 mcg+50 mcg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 145.8
+  },
+  {
+    "id": 20021,
+    "name": "Ucol",
+    "ingredient": "Tolterodine Tartrate",
+    "strength": "2 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 20022,
+    "name": "Ucet Extra",
+    "ingredient": "Paracetamol + Caffeine",
+    "strength": "500 mg+65 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 20023,
+    "name": "Ucet Extend",
+    "ingredient": "Paracetamol",
+    "strength": "665 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 20024,
+    "name": "Ucardol",
+    "ingredient": "Carvedilol",
+    "strength": "25 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 20025,
+    "name": "Ucardol",
+    "ingredient": "Carvedilol",
+    "strength": "12.5 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20026,
+    "name": "Ucardol",
+    "ingredient": "Carvedilol",
+    "strength": "6.25 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20027,
+    "name": "Ultrasef",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 12.58
+  },
+  {
+    "id": 20028,
+    "name": "Ultrasef",
+    "ingredient": "Cephradine",
+    "strength": "250 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 6.87
+  },
+  {
+    "id": 20029,
+    "name": "Ultrapime",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "2 gm/vial",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20030,
+    "name": "Ultrapime",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "1 gm/vial",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20031,
+    "name": "Ultrapime",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "500 mg/vial",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20032,
+    "name": "Ultranax",
+    "ingredient": "Naproxen Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20033,
+    "name": "Ultramox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20034,
+    "name": "Ultramox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 6.07
+  },
+  {
+    "id": 20035,
+    "name": "Ultramox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 20036,
+    "name": "Ultramet",
+    "ingredient": "Metoclopramide Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Ultra Pharma Ltd.",
+    "unitPrice": 0.34
+  },
+  {
+    "id": 20037,
+    "name": "Ultrafen SR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20038,
+    "name": "Ultrafen Plus",
+    "ingredient": "Diclofenac Sodium + Misoprostol",
+    "strength": "75 mg+200 mcg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 20039,
+    "name": "Ultrafen Plus",
+    "ingredient": "Diclofenac Sodium + Misoprostol",
+    "strength": "50 mg+200 mcg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20040,
+    "name": "Ultrafen Extra",
+    "ingredient": "Diclofenac Sodium + Lidocaine Hydrochloride",
+    "strength": "(75 mg+20 mg)/2 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20041,
+    "name": "Ultrafen",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "75 mg/3 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20042,
+    "name": "Umactin",
+    "ingredient": "Nitrofurantoin",
+    "strength": "100 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20043,
+    "name": "Umactin",
+    "ingredient": "Nitrofurantoin",
+    "strength": "50 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 20044,
+    "name": "Ultrasef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20045,
+    "name": "Ultrasef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20046,
+    "name": "Ultrafen",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "50 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 20047,
+    "name": "Ultrafen",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "12.5 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 20048,
+    "name": "Ultrafen",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "50 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.83
+  },
+  {
+    "id": 20049,
+    "name": "Ultrafen",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "25 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.53
+  },
+  {
+    "id": 20050,
+    "name": "Ultradin",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "75 mg/5 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20051,
+    "name": "Ultradol",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "50 mg",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 7.5
+  },
+  {
+    "id": 20052,
+    "name": "Ultradin",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 20053,
+    "name": "Ultraclav",
+    "ingredient": "Amoxicillin + Clavulanic Acid",
+    "strength": "500 mg+125 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 20054,
+    "name": "Ultracarbon",
+    "ingredient": "Activated Charcoal",
+    "strength": "250 mg",
+    "manufacturer": "Merck",
+    "unitPrice": 9.89
+  },
+  {
+    "id": 20055,
+    "name": "Ultracal-D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 20056,
+    "name": "Ultracal-C",
+    "ingredient": "Calcium Lactate Gluconate + Calcium Carbonate + Vitamin C",
+    "strength": "1000 mg+327 mg+500 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 10.54
+  },
+  {
+    "id": 20057,
+    "name": "Unifix",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "MST Pharma",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20058,
+    "name": "Unifix",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "MST Pharma",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 20059,
+    "name": "Unifer",
+    "ingredient": "Iron Sucrose Injection [Elemental Iron]",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20060,
+    "name": "Unifav",
+    "ingredient": "Favipiravir",
+    "strength": "200 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 200.0
+  },
+  {
+    "id": 20061,
+    "name": "Unifarin",
+    "ingredient": "Warfarin Sodium",
+    "strength": "5 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20062,
+    "name": "Unifarin",
+    "ingredient": "Warfarin Sodium",
+    "strength": "2.5 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 20063,
+    "name": "Unifarin",
+    "ingredient": "Warfarin Sodium",
+    "strength": "2 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20064,
+    "name": "Unifarin",
+    "ingredient": "Warfarin Sodium",
+    "strength": "1 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 20065,
+    "name": "Unidox",
+    "ingredient": "Doxycycline Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 20066,
+    "name": "Unicus",
+    "ingredient": "Esomeprazole (MUPS tablet)",
+    "strength": "40 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 20067,
+    "name": "Unicus",
+    "ingredient": "Esomeprazole (MUPS tablet)",
+    "strength": "20 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20068,
+    "name": "Unicort N",
+    "ingredient": "Hydrocortisone Acetate + Neomycin Sulphate",
+    "strength": "0.5%+0.5%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20069,
+    "name": "Unicort",
+    "ingredient": "Hydrocortisone Acetate",
+    "strength": "1%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20070,
+    "name": "Unicontin",
+    "ingredient": "Theophylline",
+    "strength": "400 mg",
+    "manufacturer": "Mundipharma (BD) Pvt. Ltd.",
+    "unitPrice": 6.3
+  },
+  {
+    "id": 20071,
+    "name": "Unicontin",
+    "ingredient": "Theophylline",
+    "strength": "200 mg",
+    "manufacturer": "Mundipharma (BD) Pvt. Ltd.",
+    "unitPrice": 3.31
+  },
+  {
+    "id": 20072,
+    "name": "Uniclor",
+    "ingredient": "Cefaclor Monohydrate",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20073,
+    "name": "Unigal",
+    "ingredient": "Miconazole Nitrate (Topical)",
+    "strength": "2%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20074,
+    "name": "Unigal",
+    "ingredient": "Miconazole Nitrate (Oral Gel)",
+    "strength": "2% w/w",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20075,
+    "name": "Unifylin",
+    "ingredient": "Doxophylline",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20076,
+    "name": "Unifylin",
+    "ingredient": "Doxophylline",
+    "strength": "400 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20077,
+    "name": "Unifylin",
+    "ingredient": "Doxophylline",
+    "strength": "200 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20078,
+    "name": "Uniflox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Aexim Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20079,
+    "name": "Uniflam 400",
+    "ingredient": "Ibuprofen",
+    "strength": "400 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 20080,
+    "name": "Unibion",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20081,
+    "name": "Uni-Medrol",
+    "ingredient": "Methylprednisolone Acetate",
+    "strength": "80 mg/2 ml",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20082,
+    "name": "Uneed",
+    "ingredient": "Iron + Folic acid + Vitamin B complex + Vitamin C",
+    "strength": NaN,
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20083,
+    "name": "Umactin BD",
+    "ingredient": "Nitrofurantoin + Nitrofurantoin Microcrystals",
+    "strength": "37.5 mg + 12.5 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20084,
+    "name": "Uman Albumin",
+    "ingredient": "Albumin (Human)",
+    "strength": "20%",
+    "manufacturer": "Kedrion Biopharma, Italy",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20085,
+    "name": "Umactin BD",
+    "ingredient": "Nitrofurantoin + Nitrofurantoin Microcrystals",
+    "strength": "75 mg+25 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20086,
+    "name": "Umactin",
+    "ingredient": "Nitrofurantoin",
+    "strength": "25 mg/5 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20087,
+    "name": "Unisef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 20088,
+    "name": "Unisef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 50.35
+  },
+  {
+    "id": 20089,
+    "name": "Unisef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20090,
+    "name": "Unisaline Fruity",
+    "ingredient": "Oral Rehydration Salt [Flavored]",
+    "strength": NaN,
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20091,
+    "name": "Unisaline",
+    "ingredient": "Oral Rehydration Salt [Powder]",
+    "strength": "10.25 gm",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20092,
+    "name": "Unirab",
+    "ingredient": "Rabeprazole Sodium",
+    "strength": "20 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20093,
+    "name": "Uniquin",
+    "ingredient": "Chloroquine Phosphate",
+    "strength": "250 mg",
+    "manufacturer": "Aexim Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 20094,
+    "name": "Unipril",
+    "ingredient": "Ramipril",
+    "strength": "1.25 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 2.51
+  },
+  {
+    "id": 20095,
+    "name": "Unipril",
+    "ingredient": "Ramipril",
+    "strength": "5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 8.07
+  },
+  {
+    "id": 20096,
+    "name": "Unipril",
+    "ingredient": "Ramipril",
+    "strength": "2.5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 5.03
+  },
+  {
+    "id": 20097,
+    "name": "Uniplex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20098,
+    "name": "Uniplar",
+    "ingredient": "Paricalcitol",
+    "strength": "1 mcg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20099,
+    "name": "Unipim",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "1 gm/vial",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20100,
+    "name": "Unipim",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "500 mg/vial",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20101,
+    "name": "Unimox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20102,
+    "name": "Unimox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20103,
+    "name": "Univit-B",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.62
+  },
+  {
+    "id": 20104,
+    "name": "Univer",
+    "ingredient": "Ivermectin (Tablet)",
+    "strength": "6 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 20105,
+    "name": "Unitac",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 1.81
+  },
+  {
+    "id": 20106,
+    "name": "Unimox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 6.73
+  },
+  {
+    "id": 20107,
+    "name": "Unimox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 3.6
+  },
+  {
+    "id": 20108,
+    "name": "Unilor",
+    "ingredient": "Desloratadine",
+    "strength": "2.5 mg/5 ml",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20109,
+    "name": "Unilor",
+    "ingredient": "Desloratadine",
+    "strength": "5 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 20110,
+    "name": "Unilin CR",
+    "ingredient": "Theophylline",
+    "strength": "400 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 2.99
+  },
+  {
+    "id": 20111,
+    "name": "Unilin CR",
+    "ingredient": "Theophylline",
+    "strength": "300 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 2.35
+  },
+  {
+    "id": 20112,
+    "name": "Unilin CR",
+    "ingredient": "Theophylline",
+    "strength": "200 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 1.6
+  },
+  {
+    "id": 20113,
+    "name": "Unilin",
+    "ingredient": "Theophylline",
+    "strength": "120 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20114,
+    "name": "Unikon SR",
+    "ingredient": "Theophylline",
+    "strength": "400 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 2.98
+  },
+  {
+    "id": 20115,
+    "name": "Unikon",
+    "ingredient": "Theophylline",
+    "strength": "120 mg/5 ml",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20116,
+    "name": "Unigal HC",
+    "ingredient": "Miconazole Nitrate + Hydrocortisone",
+    "strength": "2%+1%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20117,
+    "name": "Urinide",
+    "ingredient": "Bumetanide",
+    "strength": "1 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 10.05
+  },
+  {
+    "id": 20118,
+    "name": "Urilizer",
+    "ingredient": "Potassium Citrate + Citric Acid",
+    "strength": "(1500 mg+250 mg)/5 ml",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20119,
+    "name": "Urilit",
+    "ingredient": "Potassium Citrate",
+    "strength": "1080 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 20120,
+    "name": "Urilev",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg/100 ml",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20121,
+    "name": "Urilev",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 14.93
+  },
+  {
+    "id": 20122,
+    "name": "Urilax",
+    "ingredient": "Flavoxate Hydrochloride",
+    "strength": "200 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 20123,
+    "name": "Urilax",
+    "ingredient": "Flavoxate Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20124,
+    "name": "Urikal",
+    "ingredient": "Potassium Citrate + Citric Acid",
+    "strength": "(1500 mg+250 mg)/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20125,
+    "name": "Uricare SR",
+    "ingredient": "Tamsulosin  Hydrochloride",
+    "strength": "0.4 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20126,
+    "name": "Urgotin",
+    "ingredient": "Ergometrine Maleate",
+    "strength": "0.2 mg/ml",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20127,
+    "name": "Urbifen",
+    "ingredient": "Flurbiprofen",
+    "strength": "50 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20128,
+    "name": "Ural-K",
+    "ingredient": "Potassium Citrate + Citric Acid",
+    "strength": "(1500 mg+250 mg)/5 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20129,
+    "name": "Uptiva",
+    "ingredient": "Armodafinil",
+    "strength": "150 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 20130,
+    "name": "Upanib",
+    "ingredient": "Upadacitinib",
+    "strength": "15 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 280.0
+  },
+  {
+    "id": 20131,
+    "name": "Upacit XR",
+    "ingredient": "Upadacitinib",
+    "strength": "15 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 200.0
+  },
+  {
+    "id": 20132,
+    "name": "Unix-C",
+    "ingredient": "Permethrin + Crotamiton",
+    "strength": "5%+10%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20133,
+    "name": "Uritol",
+    "ingredient": "Tolterodine Tartrate",
+    "strength": "1 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20134,
+    "name": "Uriten",
+    "ingredient": "Alfuzosin Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 10.07
+  },
+  {
+    "id": 20135,
+    "name": "Uristat",
+    "ingredient": "Febuxostat",
+    "strength": "80 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 20136,
+    "name": "Uristat",
+    "ingredient": "Febuxostat",
+    "strength": "40 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 20137,
+    "name": "Uriset",
+    "ingredient": "Potassium Citrate + Citric Acid",
+    "strength": "(1500 mg+250 mg)/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20138,
+    "name": "Uripay",
+    "ingredient": "Flavoxate Hydrochloride",
+    "strength": "200 mg",
+    "manufacturer": "Al-Madina Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 20139,
+    "name": "Uripay",
+    "ingredient": "Flavoxate Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Al-Madina Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 20140,
+    "name": "Urinor",
+    "ingredient": "Potassium Citrate + Citric Acid",
+    "strength": "(1500 mg+250 mg)/5 ml",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20141,
+    "name": "Urinom MR",
+    "ingredient": "Tamsulosin  Hydrochloride",
+    "strength": "0.4 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20142,
+    "name": "Urinom D",
+    "ingredient": "Tamsulosin Hydrochloride + Dutasteride",
+    "strength": "0.4 mg+0.5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20143,
+    "name": "Urinom",
+    "ingredient": "Tamsulosin  Hydrochloride",
+    "strength": "0.4 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 10.04
+  },
+  {
+    "id": 20144,
+    "name": "Urinide",
+    "ingredient": "Bumetanide",
+    "strength": "5 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 20145,
+    "name": "Unix",
+    "ingredient": "Permethrin",
+    "strength": "5% w/w",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20146,
+    "name": "Univit-Plus",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20147,
+    "name": "Uromax-D",
+    "ingredient": "Tamsulosin Hydrochloride + Dutasteride",
+    "strength": "0.4 mg+0.5 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20148,
+    "name": "Uromax",
+    "ingredient": "Tamsulosin  Hydrochloride",
+    "strength": "0.4 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20149,
+    "name": "Urolosin-D",
+    "ingredient": "Tamsulosin Hydrochloride + Dutasteride",
+    "strength": "0.4 mg+0.5 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20150,
+    "name": "Urolosin",
+    "ingredient": "Tamsulosin  Hydrochloride",
+    "strength": "0.4 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 10.07
+  },
+  {
+    "id": 20151,
+    "name": "Urokool",
+    "ingredient": "Potassium Citrate + Citric Acid",
+    "strength": "(1500 mg+250 mg)/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20152,
+    "name": "Urokit Plus",
+    "ingredient": "Potassium Citrate + Citric Acid",
+    "strength": "(1500 mg+250 mg)/5 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20153,
+    "name": "Urokit",
+    "ingredient": "Potassium Citrate",
+    "strength": "1080 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20154,
+    "name": "Uroflo Plus",
+    "ingredient": "Tamsulosin Hydrochloride + Dutasteride",
+    "strength": "0.4 mg+0.5 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20155,
+    "name": "Uroflo",
+    "ingredient": "Tamsulosin  Hydrochloride",
+    "strength": "0.4 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20156,
+    "name": "Urodel-K",
+    "ingredient": "Potassium Citrate + Citric Acid",
+    "strength": "(1500 mg+250 mg)/5 ml",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20157,
+    "name": "Urodart",
+    "ingredient": "Dutasteride",
+    "strength": "0.5 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20158,
+    "name": "Urocure SR",
+    "ingredient": "Nitrofurantoin",
+    "strength": "100 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 20.06
+  },
+  {
+    "id": 20159,
+    "name": "Urocure",
+    "ingredient": "Nitrofurantoin",
+    "strength": "25 mg/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20160,
+    "name": "Urocid-N",
+    "ingredient": "Potassium Citrate + Citric Acid",
+    "strength": "(1500 mg+250 mg)/5 ml",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20161,
+    "name": "Urocare",
+    "ingredient": "Tamsulosin  Hydrochloride",
+    "strength": "0.4 mg",
+    "manufacturer": "Doctor TIMS Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20162,
+    "name": "Urocap-D",
+    "ingredient": "Tamsulosin Hydrochloride + Dutasteride",
+    "strength": "0.4 mg+0.5 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20163,
+    "name": "Urocap",
+    "ingredient": "Tamsulosin  Hydrochloride",
+    "strength": "0.4 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20164,
+    "name": "Uroblock",
+    "ingredient": "Mirabegron",
+    "strength": "50 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20165,
+    "name": "Uroblock",
+    "ingredient": "Mirabegron",
+    "strength": "25 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20166,
+    "name": "Uroben XR",
+    "ingredient": "Mirabegron",
+    "strength": "50 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 55.0
+  },
+  {
+    "id": 20167,
+    "name": "Urobak SR",
+    "ingredient": "Nitrofurantoin",
+    "strength": "100 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20168,
+    "name": "Uroben XR",
+    "ingredient": "Mirabegron",
+    "strength": "25 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 20169,
+    "name": "Urobak",
+    "ingredient": "Nitrofurantoin",
+    "strength": "25 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20170,
+    "name": "Urobak",
+    "ingredient": "Nitrofurantoin",
+    "strength": "100 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20171,
+    "name": "Urivent",
+    "ingredient": "Tamsulosin  Hydrochloride",
+    "strength": "0.4 mg",
+    "manufacturer": "Al-Madina Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 20172,
+    "name": "Uritro",
+    "ingredient": "Nitrofurantoin",
+    "strength": "100 mg",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20173,
+    "name": "Uritro",
+    "ingredient": "Nitrofurantoin",
+    "strength": "50 mg",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 20174,
+    "name": "Uritone",
+    "ingredient": "Furosemide + Spironolactone",
+    "strength": "40 mg+50 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20175,
+    "name": "Uritone",
+    "ingredient": "Furosemide + Spironolactone",
+    "strength": "20 mg+50 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20176,
+    "name": "Uritol",
+    "ingredient": "Tolterodine Tartrate",
+    "strength": "2 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20177,
+    "name": "Ursolic",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 20178,
+    "name": "Urtizin",
+    "ingredient": "Hydroxyzine  Hydrochloride",
+    "strength": "25 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20179,
+    "name": "Urtizin",
+    "ingredient": "Hydroxyzine  Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 1.25
+  },
+  {
+    "id": 20180,
+    "name": "Urtinex",
+    "ingredient": "Rupatadine Fumarate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20181,
+    "name": "Urtinex",
+    "ingredient": "Rupatadine Fumarate",
+    "strength": "10 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 20182,
+    "name": "Ursoton",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "300 mg",
+    "manufacturer": "Centeon Pharma Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 20183,
+    "name": "Ursolic",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20184,
+    "name": "Ursolic",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "300 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 21.0
+  },
+  {
+    "id": 20185,
+    "name": "Ursodil",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "150 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 20186,
+    "name": "Ursodil",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "300 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 20187,
+    "name": "Ursodex",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 20188,
+    "name": "Ursodex",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "300 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20189,
+    "name": "Ursocol",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "300 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 20190,
+    "name": "Ursocol",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 20191,
+    "name": "Urso",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "300 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 20192,
+    "name": "Urso",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 20193,
+    "name": "Uroxime",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 20194,
+    "name": "Uroxime",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20195,
+    "name": "Uroxime",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 20196,
+    "name": "Urotrate",
+    "ingredient": "Potassium Citrate + Citric Acid",
+    "strength": "(1500 mg+250 mg)/5 ml",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20197,
+    "name": "Urotam",
+    "ingredient": "Tamsulosin  Hydrochloride",
+    "strength": "0.4 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 20198,
+    "name": "Urostat",
+    "ingredient": "Febuxostat",
+    "strength": "40 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 12.04
+  },
+  {
+    "id": 20199,
+    "name": "Urospin",
+    "ingredient": "Furosemide + Spironolactone",
+    "strength": "20 mg+50 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 20200,
+    "name": "Urosolv",
+    "ingredient": "Potassium Citrate + Citric Acid",
+    "strength": "(1500 mg+250 mg)/5 ml",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20201,
+    "name": "Urosin",
+    "ingredient": "Tamsulosin  Hydrochloride",
+    "strength": "0.4 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20202,
+    "name": "Uropro",
+    "ingredient": "Tamsulosin  Hydrochloride",
+    "strength": "0.4 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 20203,
+    "name": "Uropass-D",
+    "ingredient": "Tamsulosin Hydrochloride + Dutasteride",
+    "strength": "0.4 mg+0.5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20204,
+    "name": "Uropass",
+    "ingredient": "Tamsulosin  Hydrochloride",
+    "strength": "0.4 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 10.07
+  },
+  {
+    "id": 20205,
+    "name": "Uronase",
+    "ingredient": "Urokinase",
+    "strength": "500000 IU/10 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20206,
+    "name": "Uromitexan",
+    "ingredient": "Mesna",
+    "strength": "400 mg/4 ml",
+    "manufacturer": "Baxter",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20222,
+    "name": "Utromeg",
+    "ingredient": "Mirabegron",
+    "strength": "25 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 20223,
+    "name": "Utromeg",
+    "ingredient": "Mirabegron",
+    "strength": "50 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 55.0
+  },
+  {
+    "id": 20224,
+    "name": "Utrogestan",
+    "ingredient": "Progesterone (Capsule)",
+    "strength": "200 mg",
+    "manufacturer": "ZAS Corporation",
+    "unitPrice": 72.0
+  },
+  {
+    "id": 20225,
+    "name": "Utrogestan",
+    "ingredient": "Progesterone (Capsule)",
+    "strength": "100 mg",
+    "manufacturer": "ZAS Corporation",
+    "unitPrice": 36.0
+  },
+  {
+    "id": 20226,
+    "name": "Utrobin",
+    "ingredient": "Solifenacin Succinate",
+    "strength": "10 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 20227,
+    "name": "Utrobin",
+    "ingredient": "Solifenacin Succinate",
+    "strength": "5 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 20228,
+    "name": "Utramal Retard",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "50 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20229,
+    "name": "Utramal Retard",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20230,
+    "name": "Utramal",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "50 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 8.5
+  },
+  {
+    "id": 20231,
+    "name": "Utramal",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "100 mg/2 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20232,
+    "name": "Utramal",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 20233,
+    "name": "Utracet",
+    "ingredient": "Paracetamol\u00a0+\u00a0Tramadol\u00a0Hydrochloride",
+    "strength": "325 mg+37.5 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20234,
+    "name": "Utifos",
+    "ingredient": "Fosfomycin Trometamol",
+    "strength": "3 gm/sachet",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20235,
+    "name": "Uteric",
+    "ingredient": "Furosemide",
+    "strength": "40 mg",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 0.52
+  },
+  {
+    "id": 20236,
+    "name": "Utal",
+    "ingredient": "Ulipristal Acetate [For uterine fibroids]",
+    "strength": "5 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 54.5
+  }
+]

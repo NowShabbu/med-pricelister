@@ -1,0 +1,3642 @@
+[
+  {
+    "id": 162,
+    "name": "Ispahusk",
+    "ingredient": "Psyllium [Ispaghula Husk] + Senna Extract",
+    "strength": "(3.5 gm+7.5 mg)/5.38 gm",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 163,
+    "name": "Isabgul Plus",
+    "ingredient": "Ispaghula Husk + Sonapata",
+    "strength": "(3 gm+1 gm)/4 gm",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 164,
+    "name": "Isabgul Plus",
+    "ingredient": "Ispaghula Husk + Sonapata",
+    "strength": "(3 gm+1 gm)/4 gm",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 165,
+    "name": "Iripum",
+    "ingredient": "Pumpkin [Cucurbita pepo]",
+    "strength": "500 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 166,
+    "name": "Intellon",
+    "ingredient": "Ginkgo Biloba",
+    "strength": "120 mg",
+    "manufacturer": "Total Natural Company",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 167,
+    "name": "Insperm",
+    "ingredient": "Espand",
+    "strength": NaN,
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 168,
+    "name": "Inovit E",
+    "ingredient": "Vitamin E [Alpha Tocopherol Acetate]",
+    "strength": "400 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 169,
+    "name": "Inovit E",
+    "ingredient": "Vitamin E [Alpha Tocopherol Acetate]",
+    "strength": "200 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 170,
+    "name": "Improliv",
+    "ingredient": "Silymarin [Milk thistle]",
+    "strength": "140 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 171,
+    "name": "Immuna",
+    "ingredient": "Spirulina",
+    "strength": "450 mg",
+    "manufacturer": "Alien Pharma",
+    "unitPrice": 15.5
+  },
+  {
+    "id": 172,
+    "name": "Icturn",
+    "ingredient": "Dinar",
+    "strength": NaN,
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9736,
+    "name": "I-Aqua",
+    "ingredient": "Carboxymethylcellulose Sodium",
+    "strength": "1%",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9737,
+    "name": "I Care",
+    "ingredient": "Vitamin C, Vitamin E, Lutein, Copper & Zinc",
+    "strength": NaN,
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9750,
+    "name": "Ibida",
+    "ingredient": "Rifaximin",
+    "strength": "550 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 9751,
+    "name": "Ibida",
+    "ingredient": "Rifaximin",
+    "strength": "200 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 9752,
+    "name": "IBF",
+    "ingredient": "Ibuprofen",
+    "strength": "400 mg",
+    "manufacturer": "Decent Pharma Laboratories Ltd.",
+    "unitPrice": 1.25
+  },
+  {
+    "id": 9753,
+    "name": "Iben",
+    "ingredient": "Ibuprofen",
+    "strength": "400 mg",
+    "manufacturer": "Central Pharmaceuticals Ltd.",
+    "unitPrice": 1.3
+  },
+  {
+    "id": 9754,
+    "name": "Iben",
+    "ingredient": "Ibuprofen",
+    "strength": "400 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 1.3
+  },
+  {
+    "id": 9755,
+    "name": "Ibandron",
+    "ingredient": "Ibandronic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9756,
+    "name": "Ibancal kit",
+    "ingredient": "Ibandronic Acid & Calcium Orotate",
+    "strength": "150 mg & 400 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9757,
+    "name": "Ibakin",
+    "ingredient": "Imatinib Mesylate",
+    "strength": "400 mg",
+    "manufacturer": "Genvio Pharma Ltd.",
+    "unitPrice": 350.0
+  },
+  {
+    "id": 9758,
+    "name": "Ibakin",
+    "ingredient": "Imatinib Mesylate",
+    "strength": "100 mg",
+    "manufacturer": "Genvio Pharma Ltd.",
+    "unitPrice": 100.0
+  },
+  {
+    "id": 9759,
+    "name": "I-Zol",
+    "ingredient": "Itraconazole",
+    "strength": "100 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 9760,
+    "name": "I-Vita",
+    "ingredient": "Vitamin C, Vitamin E, Lutein, Copper & Zinc",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9761,
+    "name": "I-Ver",
+    "ingredient": "Ivermectin (Tablet)",
+    "strength": "6 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9762,
+    "name": "I-Sol",
+    "ingredient": "Sodium Chloride (Ophthalmic Solution)",
+    "strength": "5%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9763,
+    "name": "I-Proton",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Doctor TIMS Pharmaceuticals Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 9764,
+    "name": "I-POP",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Doctor TIMS Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 9765,
+    "name": "I-Pill DS",
+    "ingredient": "Levonorgestrel",
+    "strength": "1.5 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9766,
+    "name": "Ibsan",
+    "ingredient": "Irbesartan",
+    "strength": "75 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9767,
+    "name": "Ibruxen",
+    "ingredient": "Ibrutinib",
+    "strength": "140 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 1320.0
+  },
+  {
+    "id": 9768,
+    "name": "Ibrutix",
+    "ingredient": "Ibrutinib",
+    "strength": "140 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 1326.0
+  },
+  {
+    "id": 9769,
+    "name": "Ibrutab",
+    "ingredient": "Ibrutinib",
+    "strength": "140 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 600.0
+  },
+  {
+    "id": 9770,
+    "name": "Ibrunib",
+    "ingredient": "Ibrutinib",
+    "strength": "140 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 550.0
+  },
+  {
+    "id": 9771,
+    "name": "Ibrucent",
+    "ingredient": "Ibrutinib",
+    "strength": "140 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 500.0
+  },
+  {
+    "id": 9772,
+    "name": "I-Penam",
+    "ingredient": "Meropenem Trihydrate",
+    "strength": "250 mg/vial",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9773,
+    "name": "I-Penam",
+    "ingredient": "Meropenem Trihydrate",
+    "strength": "1 gm/vial",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9774,
+    "name": "I-Penam",
+    "ingredient": "Meropenem Trihydrate",
+    "strength": "500 mg/vial",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9775,
+    "name": "I-Guard",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9776,
+    "name": "I-Gold",
+    "ingredient": "Vitamin C, Vitamin E, Lutein, Copper & Zinc",
+    "strength": NaN,
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9777,
+    "name": "I-Fort",
+    "ingredient": "Polyethylene Glycol + Propylene Glycol",
+    "strength": "0.4%+0.3%",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9778,
+    "name": "I-Fol",
+    "ingredient": "Ferrous Fumarate + Folic acid",
+    "strength": "200 mg+200 mcg",
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 0.3
+  },
+  {
+    "id": 9779,
+    "name": "I-Cin",
+    "ingredient": "Indomethacin (Oral)",
+    "strength": "25 mg",
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 0.6
+  },
+  {
+    "id": 9780,
+    "name": "IG VENA",
+    "ingredient": "Human Immunoglobulin-G [IgG]",
+    "strength": "5 gm/100 ml",
+    "manufacturer": "Kedrion Biopharma, Italy",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9781,
+    "name": "IG VENA",
+    "ingredient": "Human Immunoglobulin-G [IgG]",
+    "strength": "2.5 gm/50 ml",
+    "manufacturer": "Kedrion Biopharma, Italy",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9782,
+    "name": "Ifozin-SR",
+    "ingredient": "Ferrous Sulfate + Folic Acid + Zinc Sulfate",
+    "strength": "150 mg+0.5 mg+61.8 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 3.05
+  },
+  {
+    "id": 9783,
+    "name": "Ifomes",
+    "ingredient": "Mesna",
+    "strength": "400 mg/4 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9784,
+    "name": "Ifel-TR",
+    "ingredient": "Ferrous Sulfate + Folic Acid + Zinc Sulfate",
+    "strength": "150 mg+0.5 mg+61.8 mg",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 2.9
+  },
+  {
+    "id": 9785,
+    "name": "Ifamide & Mesna",
+    "ingredient": "Ifosfamide",
+    "strength": "2 gm & 1600 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9786,
+    "name": "Ifamide & Mesna",
+    "ingredient": "Ifosfamide",
+    "strength": "1 gm & 800 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9787,
+    "name": "Idrofos Kit",
+    "ingredient": "Ibandronic Acid + Calcium Carbonate + Vitamin D3",
+    "strength": "150 mg+500 mg+200 IU",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9788,
+    "name": "Idiopag",
+    "ingredient": "Eltrombopag Olamine",
+    "strength": "50 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 1000.0
+  },
+  {
+    "id": 9789,
+    "name": "Idiopag",
+    "ingredient": "Eltrombopag Olamine",
+    "strength": "25 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 600.0
+  },
+  {
+    "id": 9790,
+    "name": "Idatix SR",
+    "ingredient": "Indapamide",
+    "strength": "1.5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9791,
+    "name": "Icykool Max",
+    "ingredient": "Methyl Salicylate + Menthol",
+    "strength": "30%+8%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9792,
+    "name": "Icykool",
+    "ingredient": "Methyl Salicylate + Menthol",
+    "strength": "15%+10%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9793,
+    "name": "Iconal",
+    "ingredient": "Itraconazole",
+    "strength": "100 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 15.04
+  },
+  {
+    "id": 9794,
+    "name": "Icol",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9795,
+    "name": "Iclear",
+    "ingredient": "Hypromellose",
+    "strength": "0.30%",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9796,
+    "name": "Ilodon",
+    "ingredient": "Iloperidone",
+    "strength": "6 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 4.01
+  },
+  {
+    "id": 9797,
+    "name": "Ilodon",
+    "ingredient": "Iloperidone",
+    "strength": "2 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 2.01
+  },
+  {
+    "id": 9798,
+    "name": "Ilocin",
+    "ingredient": "Erythromycin (Oral)",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9799,
+    "name": "Ilocin",
+    "ingredient": "Erythromycin (Oral)",
+    "strength": "500 mg",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 9800,
+    "name": "Icid",
+    "ingredient": "Sulfacetamide sodium",
+    "strength": "20%",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9801,
+    "name": "Icid",
+    "ingredient": "Sulfacetamide sodium",
+    "strength": "10%",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9802,
+    "name": "Icefil",
+    "ingredient": "Polyethylene Glycol + Propylene Glycol",
+    "strength": "0.4%+0.3%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9803,
+    "name": "Icaft",
+    "ingredient": "Alcaftadine",
+    "strength": "0.25%",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9804,
+    "name": "Ibutigen",
+    "ingredient": "Ibrutinib",
+    "strength": "140 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 600.0
+  },
+  {
+    "id": 9805,
+    "name": "Iburex",
+    "ingredient": "Ibuprofen",
+    "strength": "200 mg",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 0.8
+  },
+  {
+    "id": 9806,
+    "name": "Iburex",
+    "ingredient": "Ibuprofen",
+    "strength": "400 mg",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 1.2
+  },
+  {
+    "id": 9807,
+    "name": "Ibspa",
+    "ingredient": "Dicycloverine Hydrochloride",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9808,
+    "name": "Ibspa",
+    "ingredient": "Dicycloverine Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 9809,
+    "name": "Imaxen",
+    "ingredient": "Imatinib Mesylate",
+    "strength": "100 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 100.0
+  },
+  {
+    "id": 9810,
+    "name": "Imaxen",
+    "ingredient": "Imatinib Mesylate",
+    "strength": "400 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 350.0
+  },
+  {
+    "id": 9811,
+    "name": "iMAX",
+    "ingredient": "Esomeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 9812,
+    "name": "iMAX",
+    "ingredient": "Esomeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9813,
+    "name": "Imatin",
+    "ingredient": "Imatinib Mesylate",
+    "strength": "100 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 100.0
+  },
+  {
+    "id": 9814,
+    "name": "Imatin",
+    "ingredient": "Imatinib Mesylate",
+    "strength": "400 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 400.0
+  },
+  {
+    "id": 9815,
+    "name": "Imanix",
+    "ingredient": "Imatinib Mesylate",
+    "strength": "400 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 320.0
+  },
+  {
+    "id": 9816,
+    "name": "Imanix",
+    "ingredient": "Imatinib Mesylate",
+    "strength": "100 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 100.0
+  },
+  {
+    "id": 9817,
+    "name": "Imaceva",
+    "ingredient": "Imatinib Mesylate",
+    "strength": "400 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 300.0
+  },
+  {
+    "id": 9818,
+    "name": "Imaceva",
+    "ingredient": "Imatinib Mesylate",
+    "strength": "100 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 100.0
+  },
+  {
+    "id": 9819,
+    "name": "Imacent",
+    "ingredient": "Imatinib Mesylate",
+    "strength": "100 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 100.0
+  },
+  {
+    "id": 9820,
+    "name": "Imacent",
+    "ingredient": "Imatinib Mesylate",
+    "strength": "400 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 300.0
+  },
+  {
+    "id": 9821,
+    "name": "Imacef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "250 mg/vial",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9822,
+    "name": "Imacef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "2 gm/vial",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9823,
+    "name": "Imacef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9824,
+    "name": "Imacef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "250 mg/vial",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9825,
+    "name": "Imigra",
+    "ingredient": "Flunarizine",
+    "strength": "5 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 4.02
+  },
+  {
+    "id": 9826,
+    "name": "Imiclara",
+    "ingredient": "Imiquimod",
+    "strength": "5%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9827,
+    "name": "Imet SR",
+    "ingredient": "Indomethacin (Oral)",
+    "strength": "75 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 9828,
+    "name": "Imet",
+    "ingredient": "Indomethacin (Oral)",
+    "strength": "25 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 9829,
+    "name": "Imecta",
+    "ingredient": "Ivermectin (Tablet)",
+    "strength": "6 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 9830,
+    "name": "Imec",
+    "ingredient": "Ivermectin (Tablet)",
+    "strength": "6 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 9831,
+    "name": "Imbac",
+    "ingredient": "Imipenem + Cilastatin",
+    "strength": "(500 mg+500 mg)/vial",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9832,
+    "name": "Imacef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9833,
+    "name": "Imacef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9834,
+    "name": "Iluca",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg/5 ml",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9835,
+    "name": "Iluca",
+    "ingredient": "Fluconazole",
+    "strength": "150 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 23.0
+  },
+  {
+    "id": 9836,
+    "name": "Iluca",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 9837,
+    "name": "Ilozin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9838,
+    "name": "Ilozin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 9839,
+    "name": "Imunofen",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9840,
+    "name": "Imucort",
+    "ingredient": "Deflazacort",
+    "strength": "6 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 9841,
+    "name": "Imucort",
+    "ingredient": "Deflazacort",
+    "strength": "24 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 9842,
+    "name": "Imucort",
+    "ingredient": "Deflazacort",
+    "strength": "6 mg/5 ml",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9843,
+    "name": "Improcal",
+    "ingredient": "Calcitriol",
+    "strength": "0.25 mcg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 7.03
+  },
+  {
+    "id": 9844,
+    "name": "Impreja",
+    "ingredient": "Dapoxetine Hydrochloride",
+    "strength": "30 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 9845,
+    "name": "Impedox",
+    "ingredient": "Doxycycline Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 2.17
+  },
+  {
+    "id": 9846,
+    "name": "Imped Plus",
+    "ingredient": "Amlodipine Besilate + Atenolol",
+    "strength": "5 mg+50 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9847,
+    "name": "Imped Plus",
+    "ingredient": "Amlodipine Besilate + Atenolol",
+    "strength": "5 mg+25 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 9848,
+    "name": "Imped",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "5 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 9849,
+    "name": "Imovane",
+    "ingredient": "Zopiclone",
+    "strength": "7.5 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 9850,
+    "name": "Imotil",
+    "ingredient": "Loperamide Hydrochloride",
+    "strength": "2 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 9851,
+    "name": "Imojev",
+    "ingredient": "Encephalitis Vaccine",
+    "strength": "0.5 ml/vial",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9852,
+    "name": "Imnoc",
+    "ingredient": "Imipramine Hydrochloride",
+    "strength": "25 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 9853,
+    "name": "IMMUNOHBs",
+    "ingredient": "Hepatitis b immune globulin",
+    "strength": "180 IU/ml",
+    "manufacturer": "ZAS Corporation",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9854,
+    "name": "Immense",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 9855,
+    "name": "Inarom",
+    "ingredient": "Bromfenac Sodium",
+    "strength": "0.09%",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9856,
+    "name": "Imuzin-B",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 9857,
+    "name": "Imuzin-B",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9858,
+    "name": "Imuran",
+    "ingredient": "Azathioprine",
+    "strength": "50 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 9859,
+    "name": "Imitab",
+    "ingredient": "Imatinib Mesylate",
+    "strength": "100 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 100.0
+  },
+  {
+    "id": 9860,
+    "name": "Imitab",
+    "ingredient": "Imatinib Mesylate",
+    "strength": "400 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 350.0
+  },
+  {
+    "id": 9861,
+    "name": "Imiro",
+    "ingredient": "Iohexol",
+    "strength": "350 mg/ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9862,
+    "name": "Imipen",
+    "ingredient": "Imipenem + Cilastatin",
+    "strength": "(500 mg+500 mg)/vial",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9863,
+    "name": "Iminod",
+    "ingredient": "Imiquimod",
+    "strength": "5%",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9864,
+    "name": "Iminem",
+    "ingredient": "Imipenem + Cilastatin",
+    "strength": "(250 mg+250 mg)/vial",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9865,
+    "name": "Iminem",
+    "ingredient": "Imipenem + Cilastatin",
+    "strength": "(500 mg+500 mg)/vial",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9866,
+    "name": "Imigra",
+    "ingredient": "Flunarizine",
+    "strength": "10 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9867,
+    "name": "Imigra",
+    "ingredient": "Flunarizine",
+    "strength": "5 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 9868,
+    "name": "Indever",
+    "ingredient": "Propranolol Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.51
+  },
+  {
+    "id": 9869,
+    "name": "Indever",
+    "ingredient": "Propranolol Hydrochloride",
+    "strength": "40 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 9870,
+    "name": "Indelix SR",
+    "ingredient": "Indapamide",
+    "strength": "1.5 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9871,
+    "name": "Indarol Easycap",
+    "ingredient": "Indacaterol Maleate",
+    "strength": "150 mcg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 9872,
+    "name": "Indarol Easycap",
+    "ingredient": "Indacaterol Maleate",
+    "strength": "300 mcg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 65.0
+  },
+  {
+    "id": 9873,
+    "name": "Indapril",
+    "ingredient": "Indapamide + Perindopril Arginine",
+    "strength": "0.625 mg+2 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9874,
+    "name": "Indapril",
+    "ingredient": "Indapamide + Perindopril Arginine",
+    "strength": "1.25 mg+4 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9875,
+    "name": "Indapa-SR",
+    "ingredient": "Indapamide",
+    "strength": "1.5 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 5.05
+  },
+  {
+    "id": 9876,
+    "name": "Indapa-Plus",
+    "ingredient": "Indapamide + Perindopril Arginine",
+    "strength": "1.25 mg+2 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 6.05
+  },
+  {
+    "id": 9877,
+    "name": "Indapa-Plus",
+    "ingredient": "Indapamide + Perindopril Arginine",
+    "strength": "1.25 mg+4 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 12.05
+  },
+  {
+    "id": 9878,
+    "name": "Indamid SR",
+    "ingredient": "Indapamide",
+    "strength": "1.5 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 5.01
+  },
+  {
+    "id": 9879,
+    "name": "Indag-Met",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+850 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 9880,
+    "name": "Indag-Met",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+500 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 21.0
+  },
+  {
+    "id": 9881,
+    "name": "Incrit-M",
+    "ingredient": "Sitagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+1000 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 22.07
+  },
+  {
+    "id": 9882,
+    "name": "Incrit-M",
+    "ingredient": "Sitagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+500 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 20.06
+  },
+  {
+    "id": 9883,
+    "name": "Incrit",
+    "ingredient": "Sitagliptin",
+    "strength": "50 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 18.05
+  },
+  {
+    "id": 9884,
+    "name": "Indoflam",
+    "ingredient": "Ibuprofen",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9885,
+    "name": "Indocef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9886,
+    "name": "Indocal",
+    "ingredient": "Calcium Carbonate",
+    "strength": "500 mg",
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 9887,
+    "name": "Indo-A",
+    "ingredient": "Indomethacin (Rectal)",
+    "strength": "100 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 7.04
+  },
+  {
+    "id": 9888,
+    "name": "Indimide SR",
+    "ingredient": "Indapamide",
+    "strength": "1.5 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 6.5
+  },
+  {
+    "id": 9889,
+    "name": "Indicontin",
+    "ingredient": "Indapamide",
+    "strength": "1.5 mg",
+    "manufacturer": "Mundipharma (BD) Pvt. Ltd.",
+    "unitPrice": 8.5
+  },
+  {
+    "id": 9890,
+    "name": "Indica-G",
+    "ingredient": "Indacaterol + Glycopyrronium",
+    "strength": "110 mcg+50 mcg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 9891,
+    "name": "Incrit",
+    "ingredient": "Sitagliptin",
+    "strength": "100 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 30.09
+  },
+  {
+    "id": 9892,
+    "name": "Inco SR",
+    "ingredient": "Indapamide",
+    "strength": "1.5 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 10.4
+  },
+  {
+    "id": 9893,
+    "name": "Inclox",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9894,
+    "name": "Inclox",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "250 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 5.5
+  },
+  {
+    "id": 9895,
+    "name": "Inclaud",
+    "ingredient": "Cilostazol",
+    "strength": "100 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9896,
+    "name": "Inbuten",
+    "ingredient": "Ceftibuten Dihydrate",
+    "strength": "90 mg/5 ml",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9897,
+    "name": "Inbuten",
+    "ingredient": "Ceftibuten Dihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 120.0
+  },
+  {
+    "id": 9898,
+    "name": "Indula",
+    "ingredient": "Misoprostol",
+    "strength": "200 mcg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 9899,
+    "name": "Inducin",
+    "ingredient": "Oxytocin",
+    "strength": "10 IU/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9900,
+    "name": "Indozith",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 9901,
+    "name": "Indozith",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 9902,
+    "name": "Indozith",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9903,
+    "name": "Indoxyl",
+    "ingredient": "Indomethacin (Oral)",
+    "strength": "25 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.63
+  },
+  {
+    "id": 9904,
+    "name": "Indox",
+    "ingredient": "Doxycycline Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 9905,
+    "name": "Indotetra",
+    "ingredient": "Tetracycline Hydrochloride (Oral)",
+    "strength": "500 mg",
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 9906,
+    "name": "Indotetra",
+    "ingredient": "Tetracycline Hydrochloride (Oral)",
+    "strength": "250 mg",
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 0.8
+  },
+  {
+    "id": 9907,
+    "name": "Indoseem",
+    "ingredient": "Indomethacin (Oral)",
+    "strength": "25 mg",
+    "manufacturer": "Seema Pharmaceuticals Ltd.",
+    "unitPrice": 0.7
+  },
+  {
+    "id": 9908,
+    "name": "Indorex",
+    "ingredient": "Indomethacin (Oral)",
+    "strength": "25 mg",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 9909,
+    "name": "Indoprox",
+    "ingredient": "Naproxen Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9910,
+    "name": "Indoprox",
+    "ingredient": "Naproxen Sodium",
+    "strength": "250 mg",
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 5.33
+  },
+  {
+    "id": 9911,
+    "name": "Indoplex B",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 0.4
+  },
+  {
+    "id": 9912,
+    "name": "Indoplex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9913,
+    "name": "Indophyllin",
+    "ingredient": "Aminophylline",
+    "strength": "100 mg",
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 0.42
+  },
+  {
+    "id": 9914,
+    "name": "Infecef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9915,
+    "name": "Infecef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9916,
+    "name": "Infecef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "2 gm/vial",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9917,
+    "name": "Infanil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 25.08
+  },
+  {
+    "id": 9918,
+    "name": "Infanil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 9919,
+    "name": "Infanil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9920,
+    "name": "Infa-3",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 50.15
+  },
+  {
+    "id": 9921,
+    "name": "Infa-3",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9922,
+    "name": "Infa-3",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 35.11
+  },
+  {
+    "id": 9923,
+    "name": "Indomin",
+    "ingredient": "Indomethacin (Oral)",
+    "strength": "25 mg",
+    "manufacturer": "Reliance Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 9924,
+    "name": "Indomethacin",
+    "ingredient": "Indomethacin (Oral)",
+    "strength": "25 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 0.6
+  },
+  {
+    "id": 9925,
+    "name": "Indomet SR",
+    "ingredient": "Indomethacin (Oral)",
+    "strength": "75 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 4.02
+  },
+  {
+    "id": 9926,
+    "name": "Indomet",
+    "ingredient": "Indomethacin (Oral)",
+    "strength": "25 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 9927,
+    "name": "Indomet",
+    "ingredient": "Indomethacin (Rectal)",
+    "strength": "100 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 7.06
+  },
+  {
+    "id": 9928,
+    "name": "Informet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 9929,
+    "name": "Informet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 4.45
+  },
+  {
+    "id": 9930,
+    "name": "Info-850",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 9931,
+    "name": "Info-500",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 9932,
+    "name": "Influvax Tetra",
+    "ingredient": "Inactivated Influenza Vaccine",
+    "strength": "0.5 ml/prefilled syringe",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9933,
+    "name": "Influ",
+    "ingredient": "Amantadine Hydrochloride",
+    "strength": "50 mg/5 ml",
+    "manufacturer": "Peoples Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9934,
+    "name": "Influ",
+    "ingredient": "Amantadine Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Peoples Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 9935,
+    "name": "Inflect",
+    "ingredient": "Naproxen Sodium + Esomeprazole Magnesium",
+    "strength": "375 mg+20 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 8.02
+  },
+  {
+    "id": 9936,
+    "name": "Inflect",
+    "ingredient": "Naproxen Sodium + Esomeprazole Magnesium",
+    "strength": "500 mg+20 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 9937,
+    "name": "Inflavis",
+    "ingredient": "Dexamethasone (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9938,
+    "name": "Inflam-D",
+    "ingredient": "Dexibuprofen",
+    "strength": "200 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 3.02
+  },
+  {
+    "id": 9939,
+    "name": "Inflam-D",
+    "ingredient": "Dexibuprofen",
+    "strength": "300 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 4.03
+  },
+  {
+    "id": 9940,
+    "name": "Inflam-D",
+    "ingredient": "Dexibuprofen",
+    "strength": "400 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 5.04
+  },
+  {
+    "id": 9941,
+    "name": "Inflam",
+    "ingredient": "Ibuprofen",
+    "strength": "200 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.88
+  },
+  {
+    "id": 9942,
+    "name": "Inflam",
+    "ingredient": "Ibuprofen",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9943,
+    "name": "Inflam",
+    "ingredient": "Ibuprofen",
+    "strength": "400 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 1.43
+  },
+  {
+    "id": 9944,
+    "name": "Infud",
+    "ingredient": "Terbinafine Hydrochloride",
+    "strength": "250 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 40.25
+  },
+  {
+    "id": 9945,
+    "name": "Infovir",
+    "ingredient": "Adefovir Dipivoxil",
+    "strength": "10 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 9946,
+    "name": "Informet XR",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9947,
+    "name": "Informet XR",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "750 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 9948,
+    "name": "Informet LA",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "750 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9949,
+    "name": "Informet LA",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9950,
+    "name": "Informet LA",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "1000 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 9951,
+    "name": "Inflagic",
+    "ingredient": "Prednisolone",
+    "strength": "20 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 6.27
+  },
+  {
+    "id": 9952,
+    "name": "Inflagen",
+    "ingredient": "Fluorometholone + Gentamicin",
+    "strength": "0.1%+0.3%",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9953,
+    "name": "Infladex-TN",
+    "ingredient": "Dexamethasone + Tobramycin",
+    "strength": "0.1%+0.3%",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9954,
+    "name": "Infladex",
+    "ingredient": "Dexamethasone (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9955,
+    "name": "Inflacin",
+    "ingredient": "Indomethacin (Oral)",
+    "strength": "25 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.6
+  },
+  {
+    "id": 9956,
+    "name": "Infecef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "250 mg/vial",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9957,
+    "name": "Inomet",
+    "ingredient": "Fluorometholone Acetate",
+    "strength": "0.10%",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9958,
+    "name": "Inolac",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9959,
+    "name": "Inofar",
+    "ingredient": "Iron Sucrose Injection [Elemental Iron]",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9960,
+    "name": "Innocan",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg",
+    "manufacturer": "Pharmacil Limited",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 9961,
+    "name": "Innocan",
+    "ingredient": "Fluconazole",
+    "strength": "150 mg",
+    "manufacturer": "Pharmacil Limited",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 9962,
+    "name": "Inket",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Indo Bangla Pharmaceutical",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9963,
+    "name": "Injefer",
+    "ingredient": "Ferric Carboxymaltose",
+    "strength": "1 gm/20 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9964,
+    "name": "Injefer",
+    "ingredient": "Ferric Carboxymaltose",
+    "strength": "100 mg/2 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9965,
+    "name": "Injefer",
+    "ingredient": "Ferric Carboxymaltose",
+    "strength": "500 mg/10 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9966,
+    "name": "Inj. K MM",
+    "ingredient": "Phytomenadione (Injection)",
+    "strength": "2 mg/0.2 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9967,
+    "name": "Inj. K MM",
+    "ingredient": "Phytomenadione (Injection)",
+    "strength": "10 mg/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9968,
+    "name": "Initer",
+    "ingredient": "Erythropoietin Alfa",
+    "strength": "10000 IU",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9969,
+    "name": "Initer",
+    "ingredient": "Erythropoietin Alfa",
+    "strength": "5000 IU",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9970,
+    "name": "Initer",
+    "ingredient": "Erythropoietin Alfa",
+    "strength": "3000 IU",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9971,
+    "name": "Initer",
+    "ingredient": "Erythropoietin Alfa",
+    "strength": "2000 IU",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9972,
+    "name": "Inhibita",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9973,
+    "name": "Inoxon",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "250 mg/vial",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9974,
+    "name": "Inoxon",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "2 gm/vial",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9975,
+    "name": "Inoxon",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "250 mg/vial",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9976,
+    "name": "Inoten",
+    "ingredient": "Tenoxicam",
+    "strength": "20 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 9977,
+    "name": "Inospiron",
+    "ingredient": "Spironolactone",
+    "strength": "25 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9978,
+    "name": "Inospiron",
+    "ingredient": "Spironolactone",
+    "strength": "100 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 9979,
+    "name": "Inophos",
+    "ingredient": "Sevelamer Hydrochloride",
+    "strength": "400 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 9980,
+    "name": "Inhibita",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 9981,
+    "name": "Ingovax ACWY",
+    "ingredient": "Meningococcal Polysaccharide Vaccine",
+    "strength": "50 mcg/0.5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9982,
+    "name": "Infusol Plus",
+    "ingredient": "Sodium Chloride + Dextrose",
+    "strength": "0.9%+5%",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9983,
+    "name": "Infusol",
+    "ingredient": "Dextrose",
+    "strength": "5%",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9984,
+    "name": "Infudex",
+    "ingredient": "Dextrose",
+    "strength": "10%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9985,
+    "name": "Infudex",
+    "ingredient": "Dextrose",
+    "strength": "5%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9986,
+    "name": "Infud",
+    "ingredient": "Terbinafine Hydrochloride",
+    "strength": "1%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9987,
+    "name": "Insul N",
+    "ingredient": "Insulin Human [Long-Acting]",
+    "strength": "40 IU/ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9988,
+    "name": "Insul N",
+    "ingredient": "Insulin Human [Long-Acting]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9989,
+    "name": "Insul Glargine",
+    "ingredient": "Insulin Glargine [rDNA]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9990,
+    "name": "Insul",
+    "ingredient": "Insulin Human [rDNA] + Isophane Insulin Human",
+    "strength": "30%+70% in 40 IU/ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9991,
+    "name": "Insul",
+    "ingredient": "Insulin Human [rDNA] + Isophane Insulin Human",
+    "strength": "30%+70% in 100 IU/ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9992,
+    "name": "Insul",
+    "ingredient": "Insulin Human [rDNA] + Isophane Insulin Human",
+    "strength": "30%+70% in 100 IU/ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9993,
+    "name": "Insul",
+    "ingredient": "Insulin Human [rDNA] + Isophane Insulin Human",
+    "strength": "50%+50% in 100 IU/ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9994,
+    "name": "Instasia",
+    "ingredient": "Benzocaine + Butamben + Tetracaine Hydrochloride",
+    "strength": "14%+2%+2%",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9995,
+    "name": "Instacool Plus",
+    "ingredient": "Methyl Salicylate + Menthol + Camphor",
+    "strength": "30%+10%+4%",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9996,
+    "name": "Instacool",
+    "ingredient": "Methyl Salicylate + Menthol",
+    "strength": "30%+8%",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9997,
+    "name": "Insta",
+    "ingredient": "Dextrose",
+    "strength": "100%",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9998,
+    "name": "Inspra",
+    "ingredient": "Flupentixol + Melitracen",
+    "strength": "0.5 mg+10 mg",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 9999,
+    "name": "Insimet XR",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 10000,
+    "name": "Insimet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 10001,
+    "name": "Insimet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 10002,
+    "name": "Inseac",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 2.49
+  },
+  {
+    "id": 10003,
+    "name": "Insul R",
+    "ingredient": "Insulin Human [Fast-Acting]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10004,
+    "name": "Insaid",
+    "ingredient": "Indomethacin (Oral)",
+    "strength": "25 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 10005,
+    "name": "Inran",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 10006,
+    "name": "Inpro",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 10007,
+    "name": "Inpro",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10008,
+    "name": "Inpro",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10009,
+    "name": "Inpoza",
+    "ingredient": "Olaparib",
+    "strength": "50 mg",
+    "manufacturer": "Genvio Pharma Ltd.",
+    "unitPrice": 800.0
+  },
+  {
+    "id": 10010,
+    "name": "Inpoza",
+    "ingredient": "Olaparib",
+    "strength": "150 mg",
+    "manufacturer": "Genvio Pharma Ltd.",
+    "unitPrice": 2000.0
+  },
+  {
+    "id": 10011,
+    "name": "Inpen",
+    "ingredient": "Meropenem Trihydrate",
+    "strength": "1 gm/vial",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10012,
+    "name": "Inpen",
+    "ingredient": "Meropenem Trihydrate",
+    "strength": "500 mg/vial",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10013,
+    "name": "Inoxon",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10014,
+    "name": "Inoxon",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10015,
+    "name": "Integril",
+    "ingredient": "Eptifibatide",
+    "strength": "2 mg/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10016,
+    "name": "Intasone",
+    "ingredient": "Hydrocortisone Acetate",
+    "strength": "1%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10017,
+    "name": "Intasone",
+    "ingredient": "Hydrocortisone",
+    "strength": "100 mg/2 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10018,
+    "name": "Intasone",
+    "ingredient": "Hydrocortisone",
+    "strength": "10 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 10019,
+    "name": "Intasone",
+    "ingredient": "Hydrocortisone",
+    "strength": "20 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 10020,
+    "name": "Intas",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 10021,
+    "name": "Intamycin",
+    "ingredient": "Gentamicin Sulfate (Injection)",
+    "strength": "80 mg/2 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10022,
+    "name": "Intamycin",
+    "ingredient": "Gentamicin Sulfate (Injection)",
+    "strength": "20 mg/2 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10023,
+    "name": "Intaflam",
+    "ingredient": "Ibuprofen",
+    "strength": "400 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 10024,
+    "name": "Intafenac Plus",
+    "ingredient": "Diclofenac Sodium + Lidocaine Hydrochloride",
+    "strength": "(75 mg+20 mg)/2 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10025,
+    "name": "Intafenac K",
+    "ingredient": "Diclofenac Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 10026,
+    "name": "Intafenac",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "50 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.75
+  },
+  {
+    "id": 10027,
+    "name": "Intafenac",
+    "ingredient": "Diclofenac Sodium (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10028,
+    "name": "Insuman Comb",
+    "ingredient": "Insulin Human [rDNA] + Isophane Insulin Human",
+    "strength": "25%+75% in 100 IU/ml",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10029,
+    "name": "Insuman Comb",
+    "ingredient": "Insulin Human [rDNA] + Isophane Insulin Human",
+    "strength": "25%+75% in 100 IU/ml",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10030,
+    "name": "Insulet R",
+    "ingredient": "Insulin Human [Fast-Acting]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10031,
+    "name": "Intez",
+    "ingredient": "Letrozole",
+    "strength": "2.5 mg",
+    "manufacturer": "Genvio Pharma Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 10032,
+    "name": "Inteum",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "50 mg",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 10033,
+    "name": "Interon",
+    "ingredient": "Interferon Alfa-2a [Recombinant]",
+    "strength": "4.5 MIU/0.5 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10034,
+    "name": "Integril",
+    "ingredient": "Eptifibatide",
+    "strength": "0.75 mg/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10035,
+    "name": "Insulet N",
+    "ingredient": "Insulin Human [Long-Acting]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10036,
+    "name": "Insulet GN",
+    "ingredient": "Insulin Glargine [rDNA]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10037,
+    "name": "Insulet ASP",
+    "ingredient": "Protamine Crystallised Insulin Aspart",
+    "strength": "100 IU/ml",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10038,
+    "name": "Insulet",
+    "ingredient": "Insulin Human [rDNA] + Isophane Insulin Human",
+    "strength": "50%+50% in 100 IU/ml",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10039,
+    "name": "Insulet",
+    "ingredient": "Insulin Human [rDNA] + Isophane Insulin Human",
+    "strength": "30%+70% in 100 IU/ml",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10040,
+    "name": "Insulatard Penfill",
+    "ingredient": "Insulin Human [Long-Acting]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Novo Nordisk Pharma (Pvt.) Ltd",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10041,
+    "name": "Insulatard HM",
+    "ingredient": "Insulin Human [Long-Acting]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10042,
+    "name": "Insulatard HM",
+    "ingredient": "Insulin Human [Long-Acting]",
+    "strength": "40 IU/ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10043,
+    "name": "Insulatard Flexpen",
+    "ingredient": "Insulin Human [Long-Acting]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Novo Nordisk Pharma (Pvt.) Ltd",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10044,
+    "name": "Ipec-Super",
+    "ingredient": "Iron Polymaltose Complex + Folic Acid + Zinc + Vitamin B-Complex",
+    "strength": NaN,
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 10045,
+    "name": "Ipec-Plus",
+    "ingredient": "Iron Polymaltose Complex + Folic Acid + Zinc Sulfate",
+    "strength": "47 mg+0.5 mg+22.5 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 10046,
+    "name": "Ipadox",
+    "ingredient": "Doxycycline Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 2.15
+  },
+  {
+    "id": 10047,
+    "name": "IPAclean Hand Sanitizer",
+    "ingredient": "Isopropyl Alcohol + Hydrogen Peroxide + Glycerol",
+    "strength": "75%+0.125%+1.45%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10048,
+    "name": "IPAclean Hand Rub",
+    "ingredient": "Isopropyl Alcohol + Hydrogen Peroxide + Glycerol",
+    "strength": "75%+0.125%+1.45%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10049,
+    "name": "Invokana",
+    "ingredient": "Canagliflozin Hemihydrate",
+    "strength": "100 mg",
+    "manufacturer": "Fresenius Kabi",
+    "unitPrice": 75.66
+  },
+  {
+    "id": 10050,
+    "name": "Invega Sustenna",
+    "ingredient": "Paliperidone Palmitate",
+    "strength": "150 mg/prefilled syringe",
+    "manufacturer": "Janssen-Cilag",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10051,
+    "name": "Invega Sustenna",
+    "ingredient": "Paliperidone Palmitate",
+    "strength": "100 mg/prefilled syringe",
+    "manufacturer": "Janssen-Cilag",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10052,
+    "name": "Invega Sustenna",
+    "ingredient": "Paliperidone Palmitate",
+    "strength": "75 mg/prefilled syringe",
+    "manufacturer": "Janssen-Cilag",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10053,
+    "name": "Intrax",
+    "ingredient": "Tranexamic Acid",
+    "strength": "500 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10054,
+    "name": "Intrax",
+    "ingredient": "Tranexamic Acid",
+    "strength": "500 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 10055,
+    "name": "Intravas",
+    "ingredient": "Enoxaparin Sodium",
+    "strength": "4000 Anti-Xa IU/0.4 ml",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10056,
+    "name": "Intravas",
+    "ingredient": "Enoxaparin Sodium",
+    "strength": "6000 Anti-Xa IU/0.6 ml",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10057,
+    "name": "Intravas",
+    "ingredient": "Enoxaparin Sodium",
+    "strength": "8000 Anti-Xa IU/0.8 ml",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10058,
+    "name": "Intrapen",
+    "ingredient": "Meropenem Trihydrate",
+    "strength": "1 gm/vial",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10059,
+    "name": "Intrapen",
+    "ingredient": "Meropenem Trihydrate",
+    "strength": "500 mg/vial",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10060,
+    "name": "Intramol",
+    "ingredient": "Timolol Maleate",
+    "strength": "0.50%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10061,
+    "name": "Intralipid",
+    "ingredient": "Intravenous Fat Emulsion",
+    "strength": "10%",
+    "manufacturer": "Orion Infusion Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10062,
+    "name": "Intracef DS",
+    "ingredient": "Cephradine",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10063,
+    "name": "Intracef",
+    "ingredient": "Cephradine",
+    "strength": "250 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 6.5
+  },
+  {
+    "id": 10064,
+    "name": "Intracef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10065,
+    "name": "Intracef",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 12.5
+  },
+  {
+    "id": 10066,
+    "name": "Intracef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10067,
+    "name": "IntraCal",
+    "ingredient": "Calcium Orotate",
+    "strength": "400 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10068,
+    "name": "IntraCal",
+    "ingredient": "Calcium Orotate",
+    "strength": "740 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10069,
+    "name": "Intobac",
+    "ingredient": "Tobramycin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10070,
+    "name": "Intobac",
+    "ingredient": "Tobramycin (Nebuliser Solution)",
+    "strength": "300 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10071,
+    "name": "Intimate",
+    "ingredient": "Tadalafil",
+    "strength": "20 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 60.18
+  },
+  {
+    "id": 10072,
+    "name": "Intimate",
+    "ingredient": "Tadalafil",
+    "strength": "5 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 18.05
+  },
+  {
+    "id": 10073,
+    "name": "Intimate",
+    "ingredient": "Tadalafil",
+    "strength": "10 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 35.11
+  },
+  {
+    "id": 10074,
+    "name": "Iracet XR",
+    "ingredient": "Levetiracetam",
+    "strength": "500 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 10075,
+    "name": "Irigate",
+    "ingredient": "Glycine",
+    "strength": "1.50%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10076,
+    "name": "Iriban SR",
+    "ingredient": "Mebeverine Hydrochloride",
+    "strength": "200 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10077,
+    "name": "Iriban",
+    "ingredient": "Mebeverine Hydrochloride",
+    "strength": "135 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 10078,
+    "name": "Iretavir",
+    "ingredient": "Entecavir",
+    "strength": "0.5 mg",
+    "manufacturer": "Genvio Pharma Ltd.",
+    "unitPrice": 48.0
+  },
+  {
+    "id": 10079,
+    "name": "Iretavir",
+    "ingredient": "Entecavir",
+    "strength": "1 mg",
+    "manufacturer": "Genvio Pharma Ltd.",
+    "unitPrice": 90.0
+  },
+  {
+    "id": 10080,
+    "name": "Irbes",
+    "ingredient": "Irbesartan",
+    "strength": "150 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 10081,
+    "name": "Irbes",
+    "ingredient": "Irbesartan",
+    "strength": "75 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 10082,
+    "name": "Iragon",
+    "ingredient": "Mirabegron",
+    "strength": "25 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 10083,
+    "name": "Iracet",
+    "ingredient": "Levetiracetam",
+    "strength": "500 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 10084,
+    "name": "Iracet",
+    "ingredient": "Levetiracetam",
+    "strength": "500 mg/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10085,
+    "name": "Iracet",
+    "ingredient": "Levetiracetam",
+    "strength": "500 mg/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10086,
+    "name": "Iracet",
+    "ingredient": "Levetiracetam",
+    "strength": "250 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 10087,
+    "name": "IQ-Vit",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Reliance Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10088,
+    "name": "Ipsavent",
+    "ingredient": "Salbutamol + Ipratropium (Solution for inhalation)",
+    "strength": "(2.5 mg+500 mcg)/3 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10089,
+    "name": "Iprex",
+    "ingredient": "Ipratropium Bromide (Inhaler)",
+    "strength": "20 mcg/puff",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10090,
+    "name": "Iprex",
+    "ingredient": "Ipratropium Bromide (Nebuliser Solution)",
+    "strength": "250 mcg/ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10091,
+    "name": "Ipratop",
+    "ingredient": "Ipratropium Bromide (Nebuliser Solution)",
+    "strength": "250 mcg/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10092,
+    "name": "Iprasol",
+    "ingredient": "Salbutamol + Ipratropium (Inhaler)",
+    "strength": "(100 mcg+20 mcg)/puff",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10093,
+    "name": "Iprasol",
+    "ingredient": "Salbutamol + Ipratropium (Solution for inhalation)",
+    "strength": "(2.5 mg+500 mcg)/ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10094,
+    "name": "Iprasol",
+    "ingredient": "Salbutamol + Ipratropium (Solution for inhalation)",
+    "strength": "(2.5 mg+500 mcg)/3 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10095,
+    "name": "Ipramid",
+    "ingredient": "Ipratropium Bromide (Nebuliser Solution)",
+    "strength": "250 mcg/ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10096,
+    "name": "Ipramid",
+    "ingredient": "Ipratropium Bromide (Inhaler)",
+    "strength": "20 mcg/puff",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10097,
+    "name": "Ipralin",
+    "ingredient": "Salbutamol + Ipratropium (Inhaler)",
+    "strength": "(100 mcg+20 mcg)/puff",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10098,
+    "name": "Ipin Plus",
+    "ingredient": "Amlodipine Besilate + Atenolol",
+    "strength": "5 mg+50 mg",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 10099,
+    "name": "Ipin",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "5 mg",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 10100,
+    "name": "Ipical-M",
+    "ingredient": "Calcium Carbonate + Vitamin D3 + Multimineral",
+    "strength": NaN,
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 10101,
+    "name": "Ipical-D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 10102,
+    "name": "Ipical DX",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "600 mg+400 IU",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10103,
+    "name": "Ipical",
+    "ingredient": "Calcium Carbonate",
+    "strength": "500 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 10104,
+    "name": "Ismigen",
+    "ingredient": "Lyophilized Bacterial Lysate",
+    "strength": "7 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 10105,
+    "name": "Isentin M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 10106,
+    "name": "Isodex",
+    "ingredient": "Sodium Chloride + Dextrose",
+    "strength": "0.18%+4.3%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10107,
+    "name": "Isoclox",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10108,
+    "name": "Isoclox",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "250 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 5.5
+  },
+  {
+    "id": 10109,
+    "name": "Isoclox",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10110,
+    "name": "Isocal-D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 10111,
+    "name": "Isocal",
+    "ingredient": "Calcium Carbonate",
+    "strength": "500 mg",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 1.86
+  },
+  {
+    "id": 10112,
+    "name": "Isobgul",
+    "ingredient": "Ispaghula [Psyllium] Husk",
+    "strength": "3.5 gm/sachet",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10113,
+    "name": "Isobgul",
+    "ingredient": "Ispaghula [Psyllium] Husk",
+    "strength": "3.5 gm/5.4 gm",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10114,
+    "name": "Isentin M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+1000 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 10115,
+    "name": "Isentin M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 10116,
+    "name": "Isentin",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10117,
+    "name": "Irovit-Z",
+    "ingredient": "Iron Polymaltose Complex + Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10118,
+    "name": "Irovit",
+    "ingredient": "Iron + Folic acid + Vitamin B complex + Vitamin C",
+    "strength": NaN,
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 2.75
+  },
+  {
+    "id": 10119,
+    "name": "Irotin",
+    "ingredient": "Irinotecan Hydrochloride",
+    "strength": "20 mg/ml",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10120,
+    "name": "Irosuc",
+    "ingredient": "Iron Sucrose Injection [Elemental Iron]",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10121,
+    "name": "Iropen",
+    "ingredient": "Imipenem + Cilastatin",
+    "strength": "(500 mg+500 mg)/vial",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10122,
+    "name": "Iron Z TR",
+    "ingredient": "Ferrous Sulfate + Folic Acid + Zinc Sulfate",
+    "strength": "150 mg+0.5 mg+61.8 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 10123,
+    "name": "Iromia",
+    "ingredient": "Iron Polymaltose Complex",
+    "strength": "50 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10124,
+    "name": "Irolic",
+    "ingredient": "Ferrous Fumarate + Folic acid",
+    "strength": "200 mg+200 mcg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.39
+  },
+  {
+    "id": 10125,
+    "name": "Iroject",
+    "ingredient": "Ferric Carboxymaltose",
+    "strength": "500 mg/10 ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10126,
+    "name": "Irobest",
+    "ingredient": "Iron Polymaltose Complex + Folic Acid + Zinc Sulfate",
+    "strength": "47 mg+0.5 mg+22.5 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 10127,
+    "name": "Irmukin",
+    "ingredient": "Osimertinib",
+    "strength": "80 mg",
+    "manufacturer": "Genvio Pharma Ltd.",
+    "unitPrice": 425.0
+  },
+  {
+    "id": 10128,
+    "name": "Irita",
+    "ingredient": "Irinotecan Hydrochloride",
+    "strength": "20 mg/ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10129,
+    "name": "Irisyn",
+    "ingredient": "Mebeverine Hydrochloride",
+    "strength": "135 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 10130,
+    "name": "Irinox",
+    "ingredient": "Irinotecan Hydrochloride",
+    "strength": "20 mg/ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10131,
+    "name": "Irinotesin",
+    "ingredient": "Irinotecan Hydrochloride",
+    "strength": "20 mg/ml",
+    "manufacturer": "BOTS Pvt. Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10132,
+    "name": "Irinotecan PhaRes",
+    "ingredient": "Irinotecan Hydrochloride",
+    "strength": "20 mg/ml",
+    "manufacturer": "Pharma Resources",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10133,
+    "name": "Irigon",
+    "ingredient": "Glycine",
+    "strength": "1.50%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10134,
+    "name": "Itchlor",
+    "ingredient": "Loratadine",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10135,
+    "name": "Itchin DS",
+    "ingredient": "Sodium Cromoglicate [4%]",
+    "strength": "4%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10136,
+    "name": "Itchin",
+    "ingredient": "Sodium Cromoglicate [2%]",
+    "strength": "2%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10137,
+    "name": "Itracon",
+    "ingredient": "Itraconazole",
+    "strength": "100 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 15.06
+  },
+  {
+    "id": 10138,
+    "name": "Itracon",
+    "ingredient": "Itraconazole",
+    "strength": "200 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 28.0
+  },
+  {
+    "id": 10139,
+    "name": "Itracap",
+    "ingredient": "Itraconazole",
+    "strength": "100 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10140,
+    "name": "Itra",
+    "ingredient": "Itraconazole",
+    "strength": "100 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 15.1
+  },
+  {
+    "id": 10141,
+    "name": "Itop CI",
+    "ingredient": "Carbonyl Iron + Folic Acid + Zinc Sulfate",
+    "strength": "50 mg+0.50 mg+61.80 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 10142,
+    "name": "Itchsol",
+    "ingredient": "Pramoxine Hydrochloride + Calamine",
+    "strength": "1%+3%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10143,
+    "name": "Itchnil",
+    "ingredient": "Pramoxine Hydrochloride + Calamine",
+    "strength": "1%+3%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10144,
+    "name": "Itchlor",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 3.03
+  },
+  {
+    "id": 10145,
+    "name": "ItchCare",
+    "ingredient": "Diphenhydramine Hydrochloride + Zinc Acetate",
+    "strength": "2%+0.1%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10146,
+    "name": "Ispergul",
+    "ingredient": "Ispaghula [Psyllium] Husk",
+    "strength": "3.5 gm/5.4 gm",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10147,
+    "name": "Ispergul",
+    "ingredient": "Ispaghula [Psyllium] Husk",
+    "strength": "3.5 gm/sachet",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10148,
+    "name": "Ispaghol",
+    "ingredient": "Ispaghula [Psyllium] Husk",
+    "strength": "3.5 gm/sachet",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10149,
+    "name": "Isovox",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Al-Madina Pharmaceuticals Ltd.",
+    "unitPrice": 13.0
+  },
+  {
+    "id": 10150,
+    "name": "Isovent",
+    "ingredient": "Misoprostol",
+    "strength": "600 mcg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 40.13
+  },
+  {
+    "id": 10151,
+    "name": "Isovent",
+    "ingredient": "Misoprostol",
+    "strength": "200 mcg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 15.1
+  },
+  {
+    "id": 10152,
+    "name": "Isotrex",
+    "ingredient": "Tretinoin (Topical)",
+    "strength": "0.05%",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10153,
+    "name": "Isotear",
+    "ingredient": "Carboxymethylcellulose Sodium + Hypromellose",
+    "strength": "0.25%+0.3%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10154,
+    "name": "Isorifam",
+    "ingredient": "Rifampicin + Isoniazid",
+    "strength": "300 mg+150 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 6.65
+  },
+  {
+    "id": 10155,
+    "name": "Isorifam",
+    "ingredient": "Rifampicin + Isoniazid",
+    "strength": "150 mg+100 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 3.97
+  },
+  {
+    "id": 10156,
+    "name": "Isoride",
+    "ingredient": "Sodium Chloride + Dextrose",
+    "strength": "0.18%+4.3%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10157,
+    "name": "Isonil",
+    "ingredient": "Oxyphenonium Bromide",
+    "strength": "5 mg",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 1.41
+  },
+  {
+    "id": 10158,
+    "name": "Isolon",
+    "ingredient": "Prednisolone Acetate",
+    "strength": "1%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10159,
+    "name": "Isolol",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "5 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 11.81
+  },
+  {
+    "id": 10160,
+    "name": "Isolol",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "2.5 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 7.08
+  },
+  {
+    "id": 10161,
+    "name": "Isolac",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10162,
+    "name": "Isoflu",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Central Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10163,
+    "name": "Isoflu",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Central Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10164,
+    "name": "Ivertin",
+    "ingredient": "Ivermectin (Tablet)",
+    "strength": "6 mg",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10165,
+    "name": "Ivera",
+    "ingredient": "Ivermectin (Tablet)",
+    "strength": "6 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10166,
+    "name": "Ivera",
+    "ingredient": "Ivermectin (Tablet)",
+    "strength": "12 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 10167,
+    "name": "Iventi-D",
+    "ingredient": "Moxifloxacin Hydrochloride + Dexamethasone",
+    "strength": "0.5%+0.1%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10170,
+    "name": "Izic",
+    "ingredient": "Carbonyl Iron + Folic Acid + Zinc Sulfate",
+    "strength": "50 mg+0.50 mg+61.80 mg",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 10171,
+    "name": "Ivrenas",
+    "ingredient": "Favipiravir",
+    "strength": "200 mg",
+    "manufacturer": "Genvio Pharma Ltd.",
+    "unitPrice": 200.0
+  },
+  {
+    "id": 10172,
+    "name": "Ivolol",
+    "ingredient": "Nebivolol Hydrochloride",
+    "strength": "2.5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 10173,
+    "name": "Ivolol",
+    "ingredient": "Nebivolol Hydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10174,
+    "name": "Iverum",
+    "ingredient": "Ivermectin (Tablet)",
+    "strength": "6 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10175,
+    "name": "Iventi",
+    "ingredient": "Moxifloxacin Hydrochloride (Injection)",
+    "strength": "400 mg/250 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10176,
+    "name": "Iventi",
+    "ingredient": "Moxifloxacin Hydrochloride (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10177,
+    "name": "Iventi",
+    "ingredient": "Moxifloxacin Hydrochloride (Tablet)",
+    "strength": "400 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 10178,
+    "name": "Ivaten",
+    "ingredient": "Ivabradine",
+    "strength": "7.5 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 35.15
+  },
+  {
+    "id": 10179,
+    "name": "Ivaten",
+    "ingredient": "Ivabradine",
+    "strength": "5 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 25.1
+  },
+  {
+    "id": 10180,
+    "name": "Ivaprex",
+    "ingredient": "Ivabradine",
+    "strength": "5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 23.0
+  },
+  {
+    "id": 10181,
+    "name": "Ivaprex",
+    "ingredient": "Ivabradine",
+    "strength": "7.5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 28.75
+  },
+  {
+    "id": 10182,
+    "name": "Ivanor",
+    "ingredient": "Ivabradine",
+    "strength": "7.5 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 35.11
+  },
+  {
+    "id": 10183,
+    "name": "Ivanor",
+    "ingredient": "Ivabradine",
+    "strength": "5 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 25.08
+  },
+  {
+    "id": 10184,
+    "name": "Ivana",
+    "ingredient": "Ibandronic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10185,
+    "name": "Ivacure",
+    "ingredient": "Ivermectin (Tablet)",
+    "strength": "6 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10186,
+    "name": "Ivacure",
+    "ingredient": "Ivermectin (Tablet)",
+    "strength": "3 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 10187,
+    "name": "Ivactin",
+    "ingredient": "Ivermectin (Tablet)",
+    "strength": "12 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 10188,
+    "name": "Ivactin",
+    "ingredient": "Ivermectin (Tablet)",
+    "strength": "6 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10189,
+    "name": "Itropin",
+    "ingredient": "Atropine Sulfate",
+    "strength": "1%",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10190,
+    "name": "Itrazen",
+    "ingredient": "Itraconazole",
+    "strength": "100 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10191,
+    "name": "Itranox",
+    "ingredient": "Itraconazole",
+    "strength": "100 mg",
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10192,
+    "name": "Itrafun",
+    "ingredient": "Itraconazole",
+    "strength": "100 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 10193,
+    "name": "Itrader",
+    "ingredient": "Itraconazole",
+    "strength": "100 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 15.0
+  }
+]

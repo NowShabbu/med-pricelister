@@ -1,0 +1,5554 @@
+[
+  {
+    "id": 132,
+    "name": "Gynolac",
+    "ingredient": "Probiotic Combination [2.3 Billion]",
+    "strength": "2.3 billion",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 133,
+    "name": "GoodGut",
+    "ingredient": "Probiotic Combination [4 Billion]",
+    "strength": "4 billion",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 134,
+    "name": "Goodbac-3S",
+    "ingredient": "Probiotic Combination [4 Billion]",
+    "strength": "4 billion",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 135,
+    "name": "Gobison",
+    "ingredient": "Ginkgo Biloba",
+    "strength": "120 mg",
+    "manufacturer": "Bronson  Laboratories (BD) Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 136,
+    "name": "Gintonic",
+    "ingredient": "Panax Ginseng",
+    "strength": "300 mg/5 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 137,
+    "name": "Ginton",
+    "ingredient": "Panax Ginseng",
+    "strength": "500 mg",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 138,
+    "name": "Gintex",
+    "ingredient": "Panax Ginseng",
+    "strength": "500 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 139,
+    "name": "Ginsina",
+    "ingredient": "Panax Ginseng",
+    "strength": "500 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 140,
+    "name": "Ginoba",
+    "ingredient": "Ginkgo Biloba",
+    "strength": "60 mg",
+    "manufacturer": "Radiant Nutraceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 141,
+    "name": "Ginkgo-B",
+    "ingredient": "Ginkgo Biloba",
+    "strength": "60 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 142,
+    "name": "Gingoba",
+    "ingredient": "Ginkgo Biloba",
+    "strength": "120 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 143,
+    "name": "Gingoba",
+    "ingredient": "Ginkgo Biloba",
+    "strength": "40 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 144,
+    "name": "Gingo",
+    "ingredient": "Ginkgo Biloba",
+    "strength": "60 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 145,
+    "name": "Ginera",
+    "ingredient": "Panax Ginseng",
+    "strength": "500 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 146,
+    "name": "Ginax",
+    "ingredient": "Panax Ginseng",
+    "strength": "500 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 147,
+    "name": "Giloba",
+    "ingredient": "Ginkgo Biloba",
+    "strength": "60 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 148,
+    "name": "Giloba",
+    "ingredient": "Ginkgo Biloba",
+    "strength": "120 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 149,
+    "name": "Gelaseed",
+    "ingredient": "Flaxseed oil [Linum Usitatissimum]",
+    "strength": "1000 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 150,
+    "name": "Gastroaid",
+    "ingredient": "Fermented soy [Lactobacillus Delbrueckii]",
+    "strength": "500 mg",
+    "manufacturer": "Radiant Nutraceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 151,
+    "name": "Garllium",
+    "ingredient": "Garlic Oil",
+    "strength": "385 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 152,
+    "name": "Garlin",
+    "ingredient": "Garlic Oil",
+    "strength": "10 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 153,
+    "name": "Garlicap",
+    "ingredient": "Garlic Oil",
+    "strength": "10 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 8692,
+    "name": "G Cephalexin",
+    "ingredient": "Cephalexin",
+    "strength": "250 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 8693,
+    "name": "G Cephalexin",
+    "ingredient": "Cephalexin",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8694,
+    "name": "G Benzathine Penicil",
+    "ingredient": "Benzathine Penicillin",
+    "strength": "6 lac units/vial",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8695,
+    "name": "G Benzathine Penicil",
+    "ingredient": "Benzathine Penicillin",
+    "strength": "12 lac units/vial",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8723,
+    "name": "G-Cefixime",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Goodman Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 8724,
+    "name": "G-Cefixime",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 20.06
+  },
+  {
+    "id": 8725,
+    "name": "G-Calcium Lactate",
+    "ingredient": "Calcium Lactate",
+    "strength": "300 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8726,
+    "name": "G-Calcium Gluconate",
+    "ingredient": "Calcium Gluconate",
+    "strength": "500 mg/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8727,
+    "name": "G-Calbo",
+    "ingredient": "Calcium Carbonate [Algae source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 8728,
+    "name": "G-Cal D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8729,
+    "name": "G-Bupivacaine Heavy",
+    "ingredient": "Bupivacaine Hydrochloride + Dextrose",
+    "strength": "0.5%+8%",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8730,
+    "name": "G-Benzosal",
+    "ingredient": "Benzoic Acid + Salicylic Acid",
+    "strength": "6%+3%",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8731,
+    "name": "G-B-Benzoate",
+    "ingredient": "Benzyl Benzoate",
+    "strength": "1.25 gm/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8732,
+    "name": "G-Atropine",
+    "ingredient": "Atropine Sulfate",
+    "strength": "0.6 mg/ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8733,
+    "name": "G-Atropine",
+    "ingredient": "Atropine Sulfate",
+    "strength": "1%",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8734,
+    "name": "G-Atorvast",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 8735,
+    "name": "G-Atorvast",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 12.5
+  },
+  {
+    "id": 8736,
+    "name": "G-Aspirin",
+    "ingredient": "Aspirin",
+    "strength": "300 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8737,
+    "name": "G-Aspirin",
+    "ingredient": "Aspirin",
+    "strength": "100 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.3
+  },
+  {
+    "id": 8738,
+    "name": "G-Antiseptic",
+    "ingredient": "Chlorhexidine Gluconate + Cetrimide",
+    "strength": "0.3%+3%",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8739,
+    "name": "G-Antihistamine",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "4 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8740,
+    "name": "G-Antihistamine",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8741,
+    "name": "G-Antacid MH",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide + Simethicone",
+    "strength": "400 mg+400 mg+30 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.99
+  },
+  {
+    "id": 8742,
+    "name": "G-Antacid",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide",
+    "strength": "250 mg+500 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8743,
+    "name": "G-Antacid",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide",
+    "strength": "(200 mg+125 mg)/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8744,
+    "name": "G-Amoxicillin",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8745,
+    "name": "G-Amoxicillin",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 8746,
+    "name": "G-Amoxicillin",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 8747,
+    "name": "G-Amoxicillin",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8748,
+    "name": "G-Amoxicillin",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "500 mg/vial",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8749,
+    "name": "G-Amlo",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "5 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 2.49
+  },
+  {
+    "id": 8750,
+    "name": "G-Amlo",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "10 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 8751,
+    "name": "G-Albendazole",
+    "ingredient": "Albendazole",
+    "strength": "200 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 2.2
+  },
+  {
+    "id": 8752,
+    "name": "G-Albendazole",
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 8754,
+    "name": "G-Cotrimoxazole",
+    "ingredient": "Sulphamethoxazole + Trimethoprim",
+    "strength": "(200 mg+40 mg)/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8755,
+    "name": "G-Con",
+    "ingredient": "Oxymetazoline Hydrochloride (Nasal Preparation)",
+    "strength": "0.03%",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8756,
+    "name": "G-Con",
+    "ingredient": "Oxymetazoline Hydrochloride (Nasal Preparation)",
+    "strength": "0.05%",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8757,
+    "name": "G-Co-Aspirin",
+    "ingredient": "Clopidogrel + Aspirin",
+    "strength": "75 mg+75 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 8758,
+    "name": "G-Cloxacillin",
+    "ingredient": "Cloxacillin Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 4.62
+  },
+  {
+    "id": 8759,
+    "name": "G-Cloxacillin",
+    "ingredient": "Cloxacillin Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8760,
+    "name": "G-Cloxacillin",
+    "ingredient": "Cloxacillin Sodium",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8761,
+    "name": "G-Cipro",
+    "ingredient": "Ciprofloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8762,
+    "name": "G-Cipro",
+    "ingredient": "Ciprofloxacin",
+    "strength": "200 mg/100 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8763,
+    "name": "G-Cipro",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 8764,
+    "name": "G-Chloroquine",
+    "ingredient": "Chloroquine Phosphate",
+    "strength": "250 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8765,
+    "name": "G-Chloroquine",
+    "ingredient": "Chloroquine Phosphate",
+    "strength": "80 mg/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8766,
+    "name": "G-Chloramphenicol",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "1%",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8767,
+    "name": "G-Chloramphenicol",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8768,
+    "name": "G-Cetirizine",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 8769,
+    "name": "G-Cetirizine",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8770,
+    "name": "G-Ceftriax",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "2 gm/vial",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8771,
+    "name": "G-Ceftriax",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8772,
+    "name": "G-Ceftriax",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8773,
+    "name": "G-Ceftriax",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "250 mg/vial",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8774,
+    "name": "G-Ceftriax",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8775,
+    "name": "G-Ceftriax",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8776,
+    "name": "G-Ceftriax",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "250 mg/vial",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8777,
+    "name": "G-Ceftriax",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "2 gm/vial",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8778,
+    "name": "G-Cefradine",
+    "ingredient": "Cephradine",
+    "strength": "500 mg/vial",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8779,
+    "name": "G-Cefradine",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8780,
+    "name": "G-Cefradine",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8781,
+    "name": "G-Cefradine",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 8782,
+    "name": "G-Cefixime",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Goodman Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8785,
+    "name": "G-Hyoscine",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "20 mg/ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8786,
+    "name": "G-Hyoscine",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "10 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 8787,
+    "name": "G-Heparin",
+    "ingredient": "Heparin Sodium",
+    "strength": "25000 IU/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8788,
+    "name": "G-Hemodialysis B",
+    "ingredient": "Bicarbonate Component [HCO3 Hemodialysis Solution]",
+    "strength": NaN,
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8789,
+    "name": "G-Haloperidol",
+    "ingredient": "Haloperidol",
+    "strength": "5 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.5
+  },
+  {
+    "id": 8790,
+    "name": "G-Gliclazide",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 8791,
+    "name": "G-Gentamicin",
+    "ingredient": "Gentamicin Sulfate (Injection)",
+    "strength": "40 mg/2 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8792,
+    "name": "G-Gentamicin",
+    "ingredient": "Gentamicin Sulfate (Injection)",
+    "strength": "80 mg/2 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8793,
+    "name": "G-Gentamicin",
+    "ingredient": "Gentamicin Sulfate (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8794,
+    "name": "G-G Vin",
+    "ingredient": "Griseofulvin [Microsize]",
+    "strength": "500 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 8795,
+    "name": "G-Frusemide",
+    "ingredient": "Furosemide",
+    "strength": "20 mg/2 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8796,
+    "name": "G-Frusemide",
+    "ingredient": "Furosemide",
+    "strength": "40 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.5
+  },
+  {
+    "id": 8797,
+    "name": "G-Fresh",
+    "ingredient": "Carboxymethylcellulose Sodium + Glycerin",
+    "strength": "0.5%+0.9%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8798,
+    "name": "G-Flucloxacillin",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8799,
+    "name": "G-Flucloxacillin",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 8800,
+    "name": "G-Flucloxacillin",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8801,
+    "name": "G-Fix",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8802,
+    "name": "G-Fix",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 35.11
+  },
+  {
+    "id": 8803,
+    "name": "G-Fix",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 48.0
+  },
+  {
+    "id": 8804,
+    "name": "G-Ferric",
+    "ingredient": "Ferric Carboxymaltose",
+    "strength": "500 mg/10 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8805,
+    "name": "G-Ergometrine",
+    "ingredient": "Ergometrine Maleate",
+    "strength": "0.125 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.6
+  },
+  {
+    "id": 8806,
+    "name": "G-Ergometrine",
+    "ingredient": "Ergometrine Maleate",
+    "strength": "0.2 mg/ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8807,
+    "name": "G-Ephedrine",
+    "ingredient": "Ephedrine Hydrochloride",
+    "strength": "25 mg/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8808,
+    "name": "G-Diclofenac",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "75 mg/3 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8809,
+    "name": "G-Diclofenac",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "50 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.59
+  },
+  {
+    "id": 8810,
+    "name": "G-Diazepam",
+    "ingredient": "Diazepam",
+    "strength": "10 mg/2 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8811,
+    "name": "G-Diazepam",
+    "ingredient": "Diazepam",
+    "strength": "5 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.5
+  },
+  {
+    "id": 8812,
+    "name": "G-Dexamethasone",
+    "ingredient": "Dexamethasone",
+    "strength": "4 mg/ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8813,
+    "name": "G-Cromo",
+    "ingredient": "Sodium Cromoglicate [2%]",
+    "strength": "2%",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8814,
+    "name": "G-Cotrimoxazole",
+    "ingredient": "Sulphamethoxazole + Trimethoprim",
+    "strength": "400 mg+80 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8816,
+    "name": "G-Penicillin V",
+    "ingredient": "Phenoxymethyl Penicillin [Penicillin V]",
+    "strength": "250 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 2.28
+  },
+  {
+    "id": 8817,
+    "name": "G-Penicillin V",
+    "ingredient": "Phenoxymethyl Penicillin [Penicillin V]",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8818,
+    "name": "G-Paracetamol",
+    "ingredient": "Paracetamol",
+    "strength": "500 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8819,
+    "name": "G-Paracetamol",
+    "ingredient": "Paracetamol",
+    "strength": "120 mg/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8820,
+    "name": "G-Paracetamol",
+    "ingredient": "Paracetamol",
+    "strength": "120 mg/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8821,
+    "name": "G-ORS",
+    "ingredient": "Oral Rehydration Salt [Powder]",
+    "strength": "13.95 gm",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 8822,
+    "name": "G-Omeprazole",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8823,
+    "name": "G-Omeprazole",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 8824,
+    "name": "G-Neostigmine",
+    "ingredient": "Neostigmine Methyl Sulphate",
+    "strength": "0.5 mg/ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8825,
+    "name": "G-Multivitamin",
+    "ingredient": "Multivitamin [Pediatric preparation]",
+    "strength": NaN,
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8826,
+    "name": "G-Misoprostol",
+    "ingredient": "Misoprostol",
+    "strength": "200 mcg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 12.01
+  },
+  {
+    "id": 8827,
+    "name": "G-Miconazole",
+    "ingredient": "Miconazole Nitrate (Topical)",
+    "strength": "2%",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8828,
+    "name": "G-Metronidazole",
+    "ingredient": "Metronidazole",
+    "strength": "400 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8829,
+    "name": "G-Metronidazole",
+    "ingredient": "Metronidazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8830,
+    "name": "G-Metronidazole",
+    "ingredient": "Metronidazole",
+    "strength": "500 mg/100 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8831,
+    "name": "G-Metronidazole",
+    "ingredient": "Metronidazole",
+    "strength": "200 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.45
+  },
+  {
+    "id": 8832,
+    "name": "G-Metformin",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 8833,
+    "name": "G-Metformin",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 8834,
+    "name": "G-Magsulph",
+    "ingredient": "Magnesium Sulfate",
+    "strength": "2.5 gm/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8835,
+    "name": "G-Magsulph",
+    "ingredient": "Magnesium Sulfate Heptahydrate",
+    "strength": "4 gm/100 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8836,
+    "name": "G-Losartan",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 8837,
+    "name": "G-Losartan",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 8838,
+    "name": "G-Lidocaine with Adrenaline",
+    "ingredient": "Lidocaine + Adrenaline",
+    "strength": "2%+0.0005%",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8839,
+    "name": "G-Lidocaine",
+    "ingredient": "Lidocaine Hydrochloride (Injection)",
+    "strength": "2%",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8840,
+    "name": "G-Ketamine",
+    "ingredient": "Ketamine",
+    "strength": "50 mg/ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8841,
+    "name": "G-Iron Folic acid",
+    "ingredient": "Ferrous Fumarate + Folic acid",
+    "strength": "308 mg+350 mcg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8842,
+    "name": "G-Iron",
+    "ingredient": "Ferrous Sulfate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8843,
+    "name": "G-Ipra",
+    "ingredient": "Ipratropium Bromide (Nebuliser Solution)",
+    "strength": "250 mcg/ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8844,
+    "name": "G-Ibuprofen",
+    "ingredient": "Ibuprofen",
+    "strength": "400 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 1.2
+  },
+  {
+    "id": 8845,
+    "name": "G-Hypophos",
+    "ingredient": "Calcium Acetate",
+    "strength": "667 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 8847,
+    "name": "G-Vitamin C",
+    "ingredient": "Vitamin C [Ascorbic acid]",
+    "strength": "250 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 1.29
+  },
+  {
+    "id": 8848,
+    "name": "G-Vitamin B6",
+    "ingredient": "Pyridoxine Hydrochloride",
+    "strength": "25 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8849,
+    "name": "G-Vitamin B2",
+    "ingredient": "Riboflavin",
+    "strength": "5 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8850,
+    "name": "G-Vitamin B12",
+    "ingredient": "Cyanocobalamin",
+    "strength": "1 mg/ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8851,
+    "name": "G-Vitamin B1",
+    "ingredient": "Thiamine Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8852,
+    "name": "G-Vitamin B Complex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.5
+  },
+  {
+    "id": 8853,
+    "name": "G-Vitamin B Complex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8854,
+    "name": "G-Vitamin B Complex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8855,
+    "name": "G-Thiopentone",
+    "ingredient": "Thiopental Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8856,
+    "name": "G-Thiopentone",
+    "ingredient": "Thiopental Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8857,
+    "name": "G-Thiazide T",
+    "ingredient": "Hydrochlorothiazide + Triamterene",
+    "strength": "25 mg+50 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.52
+  },
+  {
+    "id": 8858,
+    "name": "G-Theophylline",
+    "ingredient": "Theophylline",
+    "strength": "300 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8859,
+    "name": "G-Theophylline",
+    "ingredient": "Theophylline",
+    "strength": "120 mg/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8860,
+    "name": "G-Tetracycline",
+    "ingredient": "Tetracycline Hydrochloride (Topical)",
+    "strength": "3%",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8861,
+    "name": "G-Tetracycline",
+    "ingredient": "Tetracycline Hydrochloride (Ophthalmic)",
+    "strength": "1%",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8862,
+    "name": "G-Tetracycline",
+    "ingredient": "Tetracycline Hydrochloride (Oral)",
+    "strength": "250 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 8863,
+    "name": "G-Salbutamol",
+    "ingredient": "Salbutamol",
+    "strength": "5 mg/ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8864,
+    "name": "G-Salbutamol",
+    "ingredient": "Salbutamol",
+    "strength": "4 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.47
+  },
+  {
+    "id": 8865,
+    "name": "G-Salbutamol",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8866,
+    "name": "G-Ranitidin",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 8867,
+    "name": "G-Ramipril",
+    "ingredient": "Ramipril",
+    "strength": "2.5 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 8868,
+    "name": "G-Ramipril",
+    "ingredient": "Ramipril",
+    "strength": "5 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 8869,
+    "name": "G-Prednisolone",
+    "ingredient": "Prednisolone",
+    "strength": "5 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 1.72
+  },
+  {
+    "id": 8870,
+    "name": "G-Prazosin",
+    "ingredient": "Prazosin Hydrochloride",
+    "strength": "1 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 8871,
+    "name": "G-Prazosin",
+    "ingredient": "Prazosin Hydrochloride",
+    "strength": "2 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 8872,
+    "name": "G-Prazosin",
+    "ingredient": "Prazosin Hydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 8873,
+    "name": "G-Phenobarbitone",
+    "ingredient": "Phenobarbital",
+    "strength": "200 mg/ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8874,
+    "name": "G-Phenobarbitone",
+    "ingredient": "Phenobarbital",
+    "strength": "30 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.77
+  },
+  {
+    "id": 8875,
+    "name": "G-Phase",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 8876,
+    "name": "G-Phase",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 8878,
+    "name": "Gabarol",
+    "ingredient": "Pregabalin",
+    "strength": "25 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 8.02
+  },
+  {
+    "id": 8879,
+    "name": "Gabarol",
+    "ingredient": "Pregabalin",
+    "strength": "50 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 13.5
+  },
+  {
+    "id": 8880,
+    "name": "Gabarol",
+    "ingredient": "Pregabalin",
+    "strength": "150 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 30.2
+  },
+  {
+    "id": 8881,
+    "name": "Gabapre",
+    "ingredient": "Pregabalin",
+    "strength": "25 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 8882,
+    "name": "Gabapre",
+    "ingredient": "Pregabalin",
+    "strength": "50 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 7.8
+  },
+  {
+    "id": 8883,
+    "name": "Gabapen",
+    "ingredient": "Gabapentin",
+    "strength": "300 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 8884,
+    "name": "Gabapen",
+    "ingredient": "Gabapentin",
+    "strength": "100 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 8885,
+    "name": "Gabantin",
+    "ingredient": "Gabapentin",
+    "strength": "100 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 8886,
+    "name": "Gabantin",
+    "ingredient": "Gabapentin",
+    "strength": "300 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 16.15
+  },
+  {
+    "id": 8887,
+    "name": "Gabamet",
+    "ingredient": "Pregabalin",
+    "strength": "25 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 8888,
+    "name": "Gabamet",
+    "ingredient": "Pregabalin",
+    "strength": "50 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 8889,
+    "name": "Gabamet",
+    "ingredient": "Pregabalin",
+    "strength": "75 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 8890,
+    "name": "Gabamax",
+    "ingredient": "Gabapentin",
+    "strength": "300 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 16.11
+  },
+  {
+    "id": 8891,
+    "name": "Gabalon",
+    "ingredient": "Pregabalin",
+    "strength": "50 mg",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 11.36
+  },
+  {
+    "id": 8892,
+    "name": "Gabahil",
+    "ingredient": "Gabapentin",
+    "strength": "100 mg",
+    "manufacturer": "Goodman Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 8893,
+    "name": "Gabahil",
+    "ingredient": "Gabapentin",
+    "strength": "300 mg",
+    "manufacturer": "Goodman Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 8894,
+    "name": "Gaba-P CR",
+    "ingredient": "Pregabalin",
+    "strength": "82.5 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 8895,
+    "name": "Gaba-P CR",
+    "ingredient": "Pregabalin",
+    "strength": "165 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 8896,
+    "name": "Gaba-P CR",
+    "ingredient": "Pregabalin",
+    "strength": "330 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 8897,
+    "name": "GABA-P",
+    "ingredient": "Pregabalin",
+    "strength": "75 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 16.07
+  },
+  {
+    "id": 8898,
+    "name": "GABA-P",
+    "ingredient": "Pregabalin",
+    "strength": "50 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 8899,
+    "name": "GABA-P",
+    "ingredient": "Pregabalin",
+    "strength": "25 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 8900,
+    "name": "Gaba-Aid",
+    "ingredient": "Pregabalin",
+    "strength": "25 mg",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 8901,
+    "name": "Gaba-Aid",
+    "ingredient": "Pregabalin",
+    "strength": "50 mg",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 14.53
+  },
+  {
+    "id": 8902,
+    "name": "Gaba-Aid",
+    "ingredient": "Pregabalin",
+    "strength": "75 mg",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 19.07
+  },
+  {
+    "id": 8903,
+    "name": "Gaba",
+    "ingredient": "Gabapentin",
+    "strength": "300 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 16.07
+  },
+  {
+    "id": 8904,
+    "name": "G-Zinc",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 8905,
+    "name": "G-Zinc",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8906,
+    "name": "G-Xylometazoline",
+    "ingredient": "Xylometazoline Hydrochloride",
+    "strength": "0.10%",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8907,
+    "name": "G-Water for injection",
+    "ingredient": "Water for injection",
+    "strength": "5 ml/ampoule",
+    "manufacturer": "Gonoshasthaya Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8909,
+    "name": "Gardi",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Arges Life Science Limited",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 8910,
+    "name": "Gardasil",
+    "ingredient": "Human Papillomavirus Quadrivalent (Types 6, 11, 16, and 18)",
+    "strength": "0.5 ml",
+    "manufacturer": "MSD",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8911,
+    "name": "Gap",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 8912,
+    "name": "Gap",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8913,
+    "name": "Gap",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 8914,
+    "name": "Gansovir",
+    "ingredient": "Ganciclovir (Ophthalmic)",
+    "strength": "0.15%",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8915,
+    "name": "Galvus Met",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+850 mg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 31.5
+  },
+  {
+    "id": 8916,
+    "name": "Galvus Met",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+500 mg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 31.5
+  },
+  {
+    "id": 8917,
+    "name": "Galvus",
+    "ingredient": "Vildagliptin",
+    "strength": "50 mg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 31.5
+  },
+  {
+    "id": 8918,
+    "name": "Galfin",
+    "ingredient": "Fluconazole",
+    "strength": "150 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 22.15
+  },
+  {
+    "id": 8919,
+    "name": "Galfin",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 8.05
+  },
+  {
+    "id": 8920,
+    "name": "Galet M",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+850 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 8921,
+    "name": "Galet M",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+500 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 19.0
+  },
+  {
+    "id": 8922,
+    "name": "Galet",
+    "ingredient": "Vildagliptin",
+    "strength": "50 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 8923,
+    "name": "Gadoscan",
+    "ingredient": "Gadodiamide",
+    "strength": "287 mg/ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8924,
+    "name": "Gacozema",
+    "ingredient": "Dithranol + Boric Acid + Salicylic Acid",
+    "strength": "0.1%+1%+2%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8925,
+    "name": "Gaco water for Inj.",
+    "ingredient": "Water for injection",
+    "strength": "5 ml/ampoule",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8926,
+    "name": "Gabon",
+    "ingredient": "Gabapentin",
+    "strength": "300 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 14.44
+  },
+  {
+    "id": 8927,
+    "name": "Gabatin",
+    "ingredient": "Gabapentin",
+    "strength": "300 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 8928,
+    "name": "Gabatec",
+    "ingredient": "Pregabalin",
+    "strength": "25 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 8929,
+    "name": "Gabatec",
+    "ingredient": "Pregabalin",
+    "strength": "50 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 13.0
+  },
+  {
+    "id": 8930,
+    "name": "Gabatec",
+    "ingredient": "Pregabalin",
+    "strength": "75 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 8931,
+    "name": "Gabatec",
+    "ingredient": "Pregabalin",
+    "strength": "100 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 8932,
+    "name": "Gabatec",
+    "ingredient": "Pregabalin",
+    "strength": "150 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 8933,
+    "name": "Gabastar",
+    "ingredient": "Gabapentin",
+    "strength": "300 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 16.11
+  },
+  {
+    "id": 8934,
+    "name": "Gabastar",
+    "ingredient": "Gabapentin",
+    "strength": "100 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 6.04
+  },
+  {
+    "id": 8935,
+    "name": "Gabarol CR",
+    "ingredient": "Pregabalin",
+    "strength": "165 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 8936,
+    "name": "Gabarol CR",
+    "ingredient": "Pregabalin",
+    "strength": "82.5 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 8937,
+    "name": "Gabarol",
+    "ingredient": "Pregabalin",
+    "strength": "100 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 22.15
+  },
+  {
+    "id": 8940,
+    "name": "Gaticin",
+    "ingredient": "Gatifloxacin (Oral)",
+    "strength": "400 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 8941,
+    "name": "Gatibac",
+    "ingredient": "Gatifloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8942,
+    "name": "Gastroloc",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 8943,
+    "name": "GastroLax",
+    "ingredient": "Ispaghula Husk + Ispaghula Seed + Tinnevelly Senna Pods",
+    "strength": NaN,
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 8944,
+    "name": "Gastrocon-R",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+267 mg+160 mg)/10 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8945,
+    "name": "Gastrocon-DA",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+213 mg+325 mg)/10 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8946,
+    "name": "Gastrocon-A",
+    "ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "strength": "500 mg+100 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 8947,
+    "name": "Gastrocon-A",
+    "ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "strength": "(500 mg+100 mg)/5 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8948,
+    "name": "Gastrocon",
+    "ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "strength": "500 mg+100 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 8949,
+    "name": "Gastrocon",
+    "ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "strength": "(500 mg+100 mg)/5 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8950,
+    "name": "Gastril",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8951,
+    "name": "Gastril",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 8952,
+    "name": "Gastrazole",
+    "ingredient": "Rabeprazole Sodium",
+    "strength": "20 mg",
+    "manufacturer": "Al-Madina Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 8953,
+    "name": "Gastolin",
+    "ingredient": "Aluminium Oxide + Magnesium Trisilicate",
+    "strength": "(200 mg+250 mg)/5 ml",
+    "manufacturer": "Belsen Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8954,
+    "name": "Gastisol",
+    "ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "strength": "(500 mg+100 mg)/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8955,
+    "name": "Gastid",
+    "ingredient": "Magaldrate + Simethicone",
+    "strength": "(480 mg+20 mg)/5 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8956,
+    "name": "Gastid",
+    "ingredient": "Magaldrate + Simethicone",
+    "strength": "480 mg+20 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 8957,
+    "name": "Gastalfet",
+    "ingredient": "Sucralfate",
+    "strength": "1000 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 8958,
+    "name": "Gastalfet",
+    "ingredient": "Sucralfate",
+    "strength": "500 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 4.02
+  },
+  {
+    "id": 8959,
+    "name": "Gastab",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 2.01
+  },
+  {
+    "id": 8960,
+    "name": "Gastab",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "75 mg/5 ml",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8961,
+    "name": "Gaspro",
+    "ingredient": "Esomeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8962,
+    "name": "Gaspro",
+    "ingredient": "Esomeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 8963,
+    "name": "Gaspro",
+    "ingredient": "Esomeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 8964,
+    "name": "Gaspain",
+    "ingredient": "Pantoprazole Sodium Sesquihydrate",
+    "strength": "20 mg",
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 8965,
+    "name": "Gaspain",
+    "ingredient": "Pantoprazole Sodium Sesquihydrate",
+    "strength": "40 mg",
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 8966,
+    "name": "Gasnil",
+    "ingredient": "Simethicone",
+    "strength": "67 mg/ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8967,
+    "name": "Gaslev",
+    "ingredient": "Pantoprazole Sodium Sesquihydrate",
+    "strength": "20 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 8968,
+    "name": "Gascon",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+267 mg+160 mg)/10 ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8969,
+    "name": "Gascon",
+    "ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "strength": "500 mg+100 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 8971,
+    "name": "Gavista",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+267 mg+160 mg)/10 ml",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8972,
+    "name": "Gavista",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "250 mg+133.5 mg+80 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 8973,
+    "name": "Gavisol",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+267 mg+160 mg)/10 ml",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8974,
+    "name": "Gaviscon",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+267 mg+160 mg)/10 ml",
+    "manufacturer": "Reckitt & Benckiser Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8975,
+    "name": "Gavis",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+267 mg+160 mg)/10 ml",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8976,
+    "name": "Gavirad",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+267 mg+160 mg)/10 ml",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8977,
+    "name": "Gaviplus",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+267 mg+160 mg)/10 ml",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8978,
+    "name": "Gavipex",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+267 mg+160 mg)/10 ml",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8979,
+    "name": "Gavinor",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+267 mg+160 mg)/10 ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8980,
+    "name": "Gavinate",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+267 mg+160 mg)/10 ml",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8981,
+    "name": "Gavimax",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+267 mg+160 mg)/10 ml",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8982,
+    "name": "Gavilac",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+213 mg+325 mg)/10 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8983,
+    "name": "Gavigin",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+267 mg+160 mg)/10 ml",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8984,
+    "name": "Gaviflux",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+267 mg+160 mg)/10 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8985,
+    "name": "Gavicool",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+213 mg+325 mg)/10 ml",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8986,
+    "name": "Gavicid",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+267 mg+160 mg)/10 ml",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8987,
+    "name": "Gatsina",
+    "ingredient": "Gatifloxacin (Oral)",
+    "strength": "400 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 8988,
+    "name": "Gatsina",
+    "ingredient": "Gatifloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8989,
+    "name": "Gatpro 400",
+    "ingredient": "Gatifloxacin (Oral)",
+    "strength": "400 mg",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 8990,
+    "name": "Gatizen",
+    "ingredient": "Gatifloxacin (Oral)",
+    "strength": "400 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 10.04
+  },
+  {
+    "id": 8991,
+    "name": "Gatizen",
+    "ingredient": "Gatifloxacin (Oral)",
+    "strength": "200 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 8992,
+    "name": "Gatison",
+    "ingredient": "Gatifloxacin + Dexamethasone",
+    "strength": "0.3%+0.1%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8993,
+    "name": "Gatipro",
+    "ingredient": "Gatifloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8994,
+    "name": "Gatipro",
+    "ingredient": "Gatifloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8995,
+    "name": "Gatinox",
+    "ingredient": "Gatifloxacin (Oral)",
+    "strength": "400 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 8996,
+    "name": "Gatimet",
+    "ingredient": "Gatifloxacin (Oral)",
+    "strength": "400 mg",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 8997,
+    "name": "Gatigen",
+    "ingredient": "Gatifloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8998,
+    "name": "Gatiflox ES",
+    "ingredient": "Gatifloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 8999,
+    "name": "Gatiflox",
+    "ingredient": "Gatifloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9000,
+    "name": "Gatidex",
+    "ingredient": "Gatifloxacin + Dexamethasone",
+    "strength": "0.3%+0.1%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9002,
+    "name": "Gemcitabine PhaRes",
+    "ingredient": "Gemcitabine",
+    "strength": "1 gm/vial",
+    "manufacturer": "Pharma Resources",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9003,
+    "name": "Gemcitabine PhaRes",
+    "ingredient": "Gemcitabine",
+    "strength": "200 mg/vial",
+    "manufacturer": "Pharma Resources",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9004,
+    "name": "Gemcitabine AqVida",
+    "ingredient": "Gemcitabine",
+    "strength": "1 gm/vial",
+    "manufacturer": "AqVida GmbH",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9005,
+    "name": "Gemcitabine AqVida",
+    "ingredient": "Gemcitabine",
+    "strength": "200 mg/vial",
+    "manufacturer": "AqVida GmbH",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9006,
+    "name": "Gemcitabin HEXAL",
+    "ingredient": "Gemcitabine",
+    "strength": "200 mg/vial",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9007,
+    "name": "Gemcitabin HEXAL",
+    "ingredient": "Gemcitabine",
+    "strength": "1 gm/vial",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9008,
+    "name": "Gemcetin",
+    "ingredient": "Gemcitabine",
+    "strength": "200 mg/vial",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9009,
+    "name": "Gemcetin",
+    "ingredient": "Gemcitabine",
+    "strength": "1 gm/vial",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9010,
+    "name": "Gembine",
+    "ingredient": "Gemcitabine",
+    "strength": "1 gm/vial",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9011,
+    "name": "Gembine",
+    "ingredient": "Gemcitabine",
+    "strength": "200 mg/vial",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9012,
+    "name": "Gem",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 9013,
+    "name": "Geludrox HS",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide + Simethicone",
+    "strength": "200 mg+200 mg+30 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.79
+  },
+  {
+    "id": 9014,
+    "name": "Geludrox HS",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide + Simethicone",
+    "strength": "(200 mg+400 mg+30 mg)/5 ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9015,
+    "name": "Geloxin",
+    "ingredient": "Gemifloxacin",
+    "strength": "320 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 65.0
+  },
+  {
+    "id": 9016,
+    "name": "Gelora",
+    "ingredient": "Miconazole Nitrate (Oral Gel)",
+    "strength": "2% w/w",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9017,
+    "name": "Gelid",
+    "ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "strength": "500 mg+100 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 9018,
+    "name": "Gelid",
+    "ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "strength": "(500 mg+100 mg)/5 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9019,
+    "name": "Gelicon",
+    "ingredient": "Gemfibrozil",
+    "strength": "300 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9020,
+    "name": "Gelcin",
+    "ingredient": "Gemifloxacin",
+    "strength": "320 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 65.2
+  },
+  {
+    "id": 9021,
+    "name": "Geflox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9022,
+    "name": "Geflox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 14.09
+  },
+  {
+    "id": 9023,
+    "name": "Geflox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "200 mg/100 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9024,
+    "name": "Geflox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "250 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 8.49
+  },
+  {
+    "id": 9025,
+    "name": "Gefiren",
+    "ingredient": "Gefitinib",
+    "strength": "250 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 250.0
+  },
+  {
+    "id": 9026,
+    "name": "Gefinix",
+    "ingredient": "Gefitinib",
+    "strength": "250 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 250.0
+  },
+  {
+    "id": 9027,
+    "name": "Geficent",
+    "ingredient": "Gefitinib",
+    "strength": "250 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 120.0
+  },
+  {
+    "id": 9028,
+    "name": "Gefcin",
+    "ingredient": "Gemifloxacin",
+    "strength": "320 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 65.0
+  },
+  {
+    "id": 9029,
+    "name": "GBR",
+    "ingredient": "Gabapentin",
+    "strength": "300 mg",
+    "manufacturer": "Doctor TIMS Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 9030,
+    "name": "Gazyva",
+    "ingredient": "Obinutuzumab",
+    "strength": "1000 mg/40 ml",
+    "manufacturer": "Roche Bangladesh Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9031,
+    "name": "Gavonix",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+267 mg+160 mg)/10 ml",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9032,
+    "name": "Gen4",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "2 gm/vial",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9033,
+    "name": "Genacyn",
+    "ingredient": "Gentamicin Sulfate (Topical)",
+    "strength": "0.10%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9034,
+    "name": "Genacyn",
+    "ingredient": "Gentamicin Sulfate (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9035,
+    "name": "Genacort",
+    "ingredient": "Hydrocortisone Acetate",
+    "strength": "1%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9036,
+    "name": "Genacaft",
+    "ingredient": "Alcaftadine",
+    "strength": "0.25%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9037,
+    "name": "Genac Plus",
+    "ingredient": "Diclofenac Sodium + Lidocaine Hydrochloride",
+    "strength": "(75 mg+20 mg)/2 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9038,
+    "name": "Genac",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "75 mg/3 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9039,
+    "name": "Genac",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "50 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 1.2
+  },
+  {
+    "id": 9040,
+    "name": "Gen4",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "500 mg/vial",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9041,
+    "name": "Gen4",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "1 gm/vial",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9042,
+    "name": "Gen-3",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9043,
+    "name": "Gen-3",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 9044,
+    "name": "Gen HC",
+    "ingredient": "Gentamicin + Hydrocortisone Acetate",
+    "strength": "0.3%+1%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9045,
+    "name": "Gemzar",
+    "ingredient": "Gemcitabine",
+    "strength": "200 mg/vial",
+    "manufacturer": "Eli Lilly and Company",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9046,
+    "name": "Gemzar",
+    "ingredient": "Gemcitabine",
+    "strength": "1 gm/vial",
+    "manufacturer": "Eli Lilly and Company",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9047,
+    "name": "Gemtor",
+    "ingredient": "Gemcitabine",
+    "strength": "1 gm/vial",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9048,
+    "name": "Gemtor",
+    "ingredient": "Gemcitabine",
+    "strength": "200 mg/vial",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9049,
+    "name": "Gemoxen",
+    "ingredient": "Gemcitabine",
+    "strength": "200 mg/vial",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9050,
+    "name": "Gemoxen",
+    "ingredient": "Gemcitabine",
+    "strength": "1 gm/vial",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9051,
+    "name": "Gemolol",
+    "ingredient": "Timolol Maleate",
+    "strength": "0.50%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9052,
+    "name": "Gemitab",
+    "ingredient": "Gemifloxacin",
+    "strength": "320 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 9053,
+    "name": "Gemison",
+    "ingredient": "Miconazole Nitrate + Hydrocortisone",
+    "strength": "2%+1%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9054,
+    "name": "Gemiquin",
+    "ingredient": "Gemifloxacin",
+    "strength": "320 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 65.0
+  },
+  {
+    "id": 9055,
+    "name": "Geminox",
+    "ingredient": "Gemifloxacin",
+    "strength": "320 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 65.0
+  },
+  {
+    "id": 9056,
+    "name": "Gemiflox",
+    "ingredient": "Gemifloxacin",
+    "strength": "320 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 65.25
+  },
+  {
+    "id": 9057,
+    "name": "Gemif",
+    "ingredient": "Gemifloxacin",
+    "strength": "320 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 65.2
+  },
+  {
+    "id": 9058,
+    "name": "Gemicin",
+    "ingredient": "Gemifloxacin",
+    "strength": "320 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 65.0
+  },
+  {
+    "id": 9059,
+    "name": "Gemer",
+    "ingredient": "Glimepiride + Metformin",
+    "strength": "1 mg+500 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 8.5
+  },
+  {
+    "id": 9060,
+    "name": "Gemer",
+    "ingredient": "Glimepiride + Metformin",
+    "strength": "2 mg+500 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9061,
+    "name": "Gemelon",
+    "ingredient": "Gemifloxacin",
+    "strength": "320 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 65.2
+  },
+  {
+    "id": 9062,
+    "name": "Gentabac",
+    "ingredient": "Gentamicin Sulfate (Injection)",
+    "strength": "80 mg/2 ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9063,
+    "name": "Gentabac",
+    "ingredient": "Gentamicin Sulfate (Injection)",
+    "strength": "20 mg/2 ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9064,
+    "name": "Gentacin",
+    "ingredient": "Gentamicin Sulfate (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9065,
+    "name": "Gentabac HC",
+    "ingredient": "Gentamicin + Hydrocortisone Acetate",
+    "strength": "0.3%+1%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9066,
+    "name": "Gentabac",
+    "ingredient": "Gentamicin Sulfate (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9067,
+    "name": "Gensulin R",
+    "ingredient": "Insulin Human [Fast-Acting]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9068,
+    "name": "Gensulin R",
+    "ingredient": "Insulin Human [Fast-Acting]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9069,
+    "name": "Gensulin N",
+    "ingredient": "Insulin Human [Long-Acting]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9070,
+    "name": "Gensulin M30",
+    "ingredient": "Insulin Human [rDNA] + Isophane Insulin Human",
+    "strength": "30%+70% in 100 IU/ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9071,
+    "name": "Gensulin M30",
+    "ingredient": "Insulin Human [rDNA] + Isophane Insulin Human",
+    "strength": "30%+70% in 100 IU/ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9072,
+    "name": "Genopam",
+    "ingredient": "Clonazepam",
+    "strength": "0.5 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9073,
+    "name": "Genopam",
+    "ingredient": "Clonazepam",
+    "strength": "2 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9074,
+    "name": "Genolev TS",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "1.50%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9075,
+    "name": "Genolev",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9076,
+    "name": "Genolev",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 15.11
+  },
+  {
+    "id": 9077,
+    "name": "Genodex",
+    "ingredient": "Dexlansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9078,
+    "name": "Genisia",
+    "ingredient": "Thiopental Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9079,
+    "name": "Genib",
+    "ingredient": "Gefitinib",
+    "strength": "250 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 250.0
+  },
+  {
+    "id": 9080,
+    "name": "Genevir",
+    "ingredient": "Entecavir",
+    "strength": "0.5 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 48.14
+  },
+  {
+    "id": 9081,
+    "name": "Genevir",
+    "ingredient": "Entecavir",
+    "strength": "1 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 90.27
+  },
+  {
+    "id": 9082,
+    "name": "Genclovir",
+    "ingredient": "Ganciclovir (Ophthalmic)",
+    "strength": "0.15%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9083,
+    "name": "Genazopt T",
+    "ingredient": "Brinzolamide + Timolol",
+    "strength": "1%+0.5%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9084,
+    "name": "Genazopt Plus",
+    "ingredient": "Brinzolamide + Brimonidine Tartrate",
+    "strength": "1%+0.2%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9085,
+    "name": "Genazopt",
+    "ingredient": "Brinzolamide",
+    "strength": "1%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9086,
+    "name": "Genaplex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9087,
+    "name": "Genamox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9088,
+    "name": "Genamox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9089,
+    "name": "Genamox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "500 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 6.76
+  },
+  {
+    "id": 9090,
+    "name": "Genamox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "250 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 3.61
+  },
+  {
+    "id": 9091,
+    "name": "Genagel",
+    "ingredient": "Hypromellose",
+    "strength": "0.30%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9092,
+    "name": "Gerdnil",
+    "ingredient": "Dexlansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 9093,
+    "name": "Gerdnil",
+    "ingredient": "Dexlansoprazole",
+    "strength": "60 mg",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 9094,
+    "name": "Gerdex",
+    "ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "strength": "(500 mg+100 mg)/5 ml",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9095,
+    "name": "Geriton-MD",
+    "ingredient": "Calcium Carbonate + Vitamin D3 + Multimineral",
+    "strength": NaN,
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9096,
+    "name": "Gerdo",
+    "ingredient": "Esomeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 9097,
+    "name": "Gerdo",
+    "ingredient": "Esomeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 9098,
+    "name": "Gepin",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "50 mg/2 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9099,
+    "name": "Gepin",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "75 mg/5 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9100,
+    "name": "Gepin",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 2.01
+  },
+  {
+    "id": 9101,
+    "name": "Geoflox",
+    "ingredient": "Gemifloxacin",
+    "strength": "320 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 65.19
+  },
+  {
+    "id": 9102,
+    "name": "Geofenac TR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "Biogen Pharmaceuticals Ltd.",
+    "unitPrice": 5.5
+  },
+  {
+    "id": 9103,
+    "name": "Gentum",
+    "ingredient": "Gentamicin Sulfate (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9104,
+    "name": "Gentrim",
+    "ingredient": "Sulphamethoxazole + Trimethoprim",
+    "strength": "(200 mg+40 mg)/5 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9105,
+    "name": "Gentosep",
+    "ingredient": "Gentamicin Sulfate (Topical)",
+    "strength": "0.30%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9106,
+    "name": "Gentob",
+    "ingredient": "Tobramycin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9107,
+    "name": "Gentob",
+    "ingredient": "Tobramycin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9108,
+    "name": "Gento-HC",
+    "ingredient": "Gentamicin + Hydrocortisone Acetate",
+    "strength": "0.3%+1%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9109,
+    "name": "Gento-HC",
+    "ingredient": "Gentamicin + Hydrocortisone Acetate",
+    "strength": "0.3%+1%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9110,
+    "name": "Gento",
+    "ingredient": "Gentamicin Sulfate (Topical)",
+    "strength": "0.30%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9111,
+    "name": "Gento",
+    "ingredient": "Gentamicin Sulfate (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9112,
+    "name": "Gento",
+    "ingredient": "Gentamicin Sulfate (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9113,
+    "name": "Gentin HC",
+    "ingredient": "Gentamicin + Hydrocortisone Acetate",
+    "strength": "0.3%+1%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9114,
+    "name": "Gentin",
+    "ingredient": "Gentamicin Sulfate (Injection)",
+    "strength": "80 mg/2 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9115,
+    "name": "Gentin",
+    "ingredient": "Gentamicin Sulfate (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9116,
+    "name": "Gentin",
+    "ingredient": "Gentamicin Sulfate (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9117,
+    "name": "Gentin",
+    "ingredient": "Gentamicin Sulfate (Topical)",
+    "strength": "0.30%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9118,
+    "name": "Gentin",
+    "ingredient": "Gentamicin Sulfate (Injection)",
+    "strength": "20 mg/2 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9119,
+    "name": "Genticin HC",
+    "ingredient": "Gentamicin + Hydrocortisone Acetate",
+    "strength": "0.3%+1%",
+    "manufacturer": "Nicholas",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9120,
+    "name": "Gentian Violet",
+    "ingredient": "Gentian Violet",
+    "strength": "2%",
+    "manufacturer": "Momotaz Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9121,
+    "name": "Gentasol",
+    "ingredient": "Gentamicin Sulfate (Injection)",
+    "strength": "80 mg/2 ml",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9122,
+    "name": "Gigacef",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 9123,
+    "name": "Gigacef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9124,
+    "name": "Gigacef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9125,
+    "name": "Gigabac",
+    "ingredient": "Colistimethate Sodium",
+    "strength": "4.5 MIU",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9126,
+    "name": "Gimrox",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "Globex Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 9127,
+    "name": "Gimrox",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Globex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9128,
+    "name": "Gimrox",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "Globex Pharmaceuticals Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 9129,
+    "name": "Gimrox",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "750 mg/vial",
+    "manufacturer": "Globex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9130,
+    "name": "Gigabac",
+    "ingredient": "Colistimethate Sodium",
+    "strength": "1 MIU",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9131,
+    "name": "Gifon",
+    "ingredient": "Glimepiride",
+    "strength": "1 mg",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 9132,
+    "name": "Gifon",
+    "ingredient": "Glimepiride",
+    "strength": "2 mg",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9133,
+    "name": "Gidora",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 9134,
+    "name": "Gidora",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9135,
+    "name": "Gidonic",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 2.01
+  },
+  {
+    "id": 9136,
+    "name": "Gidonic",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9137,
+    "name": "Gide",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 6.82
+  },
+  {
+    "id": 9138,
+    "name": "Giane",
+    "ingredient": "Cyproterone Acetate + Ethinyl Estradiol",
+    "strength": "2 mg+0.035 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9139,
+    "name": "Getinib",
+    "ingredient": "Gefitinib",
+    "strength": "250 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 250.0
+  },
+  {
+    "id": 9140,
+    "name": "Getbion",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Get Well Limited",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 9141,
+    "name": "Gestrenol",
+    "ingredient": "Allylestrenol",
+    "strength": "5 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 9142,
+    "name": "Gestop 28",
+    "ingredient": "Ethinyl Estradiol + Gestodene",
+    "strength": "0.03 mg+0.075 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9143,
+    "name": "Geston",
+    "ingredient": "Allylestrenol",
+    "strength": "5 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 9144,
+    "name": "Germlock",
+    "ingredient": "Ethanol + Isopropyl alcohol",
+    "strength": "66%+3.5%",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9145,
+    "name": "Germisol",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9146,
+    "name": "Germicord",
+    "ingredient": "Chlorhexidine Gluconate [7.1%]",
+    "strength": "7.10%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9147,
+    "name": "Germgurd",
+    "ingredient": "Ethanol + Isopropyl alcohol",
+    "strength": "66%+3.5%",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9148,
+    "name": "Germgurd",
+    "ingredient": "Isopropyl Alcohol + Hydrogen Peroxide + Glycerol",
+    "strength": "75%+0.125%+1.45%",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9149,
+    "name": "Germfree",
+    "ingredient": "Chlorhexidine Gluconate + Cetrimide",
+    "strength": "1.5%+15%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9150,
+    "name": "Germfree",
+    "ingredient": "Chlorhexidine Gluconate + Cetrimide",
+    "strength": "0.3%+3%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9151,
+    "name": "Germ Kill",
+    "ingredient": "Isopropyl alcohol",
+    "strength": "70%",
+    "manufacturer": "Social Marketing Company",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9152,
+    "name": "Glicasil",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 9153,
+    "name": "Glicana",
+    "ingredient": "Canagliflozin Hemihydrate",
+    "strength": "100 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 60.0
+  },
+  {
+    "id": 9154,
+    "name": "Glica",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Modern Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9155,
+    "name": "Gleron",
+    "ingredient": "Ticagrelor",
+    "strength": "90 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 75.0
+  },
+  {
+    "id": 9156,
+    "name": "Glemep",
+    "ingredient": "Glimepiride",
+    "strength": "4 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 9157,
+    "name": "Gliclid MR",
+    "ingredient": "Gliclazide",
+    "strength": "30 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 6.01
+  },
+  {
+    "id": 9158,
+    "name": "Gliclid MR",
+    "ingredient": "Gliclazide",
+    "strength": "60 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 9159,
+    "name": "Gliclid",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 9160,
+    "name": "Glemep",
+    "ingredient": "Glimepiride",
+    "strength": "2 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 9161,
+    "name": "Glemep",
+    "ingredient": "Glimepiride",
+    "strength": "1 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9162,
+    "name": "Gleek",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "United Pharmaceuticals Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 9163,
+    "name": "Gleazy",
+    "ingredient": "Hydroxyethyl Cellulose + Glycerin",
+    "strength": "(1 gm + 1.3 gm)/50 gm",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9164,
+    "name": "Glazide",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9165,
+    "name": "Glaxipro",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 9166,
+    "name": "Glarine",
+    "ingredient": "Insulin Glargine [rDNA]",
+    "strength": "100 IU/ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9167,
+    "name": "Glarine",
+    "ingredient": "Insulin Glargine [rDNA]",
+    "strength": "100 IU/ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9168,
+    "name": "Glarine",
+    "ingredient": "Insulin Glargine [rDNA]",
+    "strength": "100 IU/ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9169,
+    "name": "Glamor",
+    "ingredient": "Dextran + Hypromellose",
+    "strength": "0.2%+0.2%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9170,
+    "name": "Glagin",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9171,
+    "name": "Glad",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 9172,
+    "name": "GL-80",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Central Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9173,
+    "name": "Gitabin",
+    "ingredient": "Gemcitabine",
+    "strength": "1 gm/vial",
+    "manufacturer": "BOTS Pvt. Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9174,
+    "name": "Gitabin",
+    "ingredient": "Gemcitabine",
+    "strength": "200 mg/vial",
+    "manufacturer": "BOTS Pvt. Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9175,
+    "name": "Gisin-H",
+    "ingredient": "Gentamicin + Hydrocortisone Acetate",
+    "strength": "0.3%+1%",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9176,
+    "name": "Gisin",
+    "ingredient": "Gentamicin Sulfate (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9177,
+    "name": "Giran-H",
+    "ingredient": "Candesartan Cilexetil + Hydrochlorothiazide",
+    "strength": "8 mg+12.5 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9178,
+    "name": "Giran",
+    "ingredient": "Candesartan Cilexetil",
+    "strength": "8 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9179,
+    "name": "Giran",
+    "ingredient": "Candesartan Cilexetil",
+    "strength": "16 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 9180,
+    "name": "Gipid",
+    "ingredient": "Glimepiride",
+    "strength": "1 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 9181,
+    "name": "Gipid",
+    "ingredient": "Glimepiride",
+    "strength": "2 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 6.5
+  },
+  {
+    "id": 9182,
+    "name": "Glimitus",
+    "ingredient": "Glimepiride",
+    "strength": "2 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 9183,
+    "name": "Glimitus",
+    "ingredient": "Glimepiride",
+    "strength": "4 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 9184,
+    "name": "Glimitus",
+    "ingredient": "Glimepiride",
+    "strength": "3 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9185,
+    "name": "Glimirid",
+    "ingredient": "Glimepiride",
+    "strength": "4 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 9186,
+    "name": "Glimirid",
+    "ingredient": "Glimepiride",
+    "strength": "3 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9187,
+    "name": "Glimirid",
+    "ingredient": "Glimepiride",
+    "strength": "2 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 9188,
+    "name": "Glims M",
+    "ingredient": "Glimepiride + Metformin",
+    "strength": "2 mg+500 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9189,
+    "name": "Glims",
+    "ingredient": "Glimepiride",
+    "strength": "1 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9190,
+    "name": "Glims",
+    "ingredient": "Glimepiride",
+    "strength": "2 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 9191,
+    "name": "Glims",
+    "ingredient": "Glimepiride",
+    "strength": "4 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 9192,
+    "name": "Glims",
+    "ingredient": "Glimepiride",
+    "strength": "3 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9193,
+    "name": "Glimitus M",
+    "ingredient": "Glimepiride + Metformin",
+    "strength": "1 mg+500 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 9194,
+    "name": "Glimitus M",
+    "ingredient": "Glimepiride + Metformin",
+    "strength": "2 mg+500 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9195,
+    "name": "Glimitus",
+    "ingredient": "Glimepiride",
+    "strength": "1 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9196,
+    "name": "Glimirid",
+    "ingredient": "Glimepiride",
+    "strength": "1 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9197,
+    "name": "Glimicron MR",
+    "ingredient": "Gliclazide",
+    "strength": "60 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 9198,
+    "name": "Glimicron MR",
+    "ingredient": "Gliclazide",
+    "strength": "30 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9199,
+    "name": "Glimicron",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9200,
+    "name": "Glimet",
+    "ingredient": "Repaglinide",
+    "strength": "1 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 9201,
+    "name": "Glimet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 9202,
+    "name": "Glimerol",
+    "ingredient": "Glipizide",
+    "strength": "5 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 3.05
+  },
+  {
+    "id": 9203,
+    "name": "Glikazid MR",
+    "ingredient": "Gliclazide",
+    "strength": "60 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9204,
+    "name": "Glikazid MR",
+    "ingredient": "Gliclazide",
+    "strength": "30 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9205,
+    "name": "Glikazid",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9206,
+    "name": "Glifomet",
+    "ingredient": "Empagliflozin + Metformin Hydrochloride",
+    "strength": "5 mg+500 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 9207,
+    "name": "Glifo-M",
+    "ingredient": "Empagliflozin + Metformin Hydrochloride",
+    "strength": "5 mg+500 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 9208,
+    "name": "Glifo",
+    "ingredient": "Empagliflozin",
+    "strength": "25 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 9209,
+    "name": "Glifo",
+    "ingredient": "Empagliflozin",
+    "strength": "10 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 9210,
+    "name": "Glicron CR",
+    "ingredient": "Gliclazide",
+    "strength": "30 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 9211,
+    "name": "Glicron",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9212,
+    "name": "Glirol",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 8.25
+  },
+  {
+    "id": 9213,
+    "name": "Glirid",
+    "ingredient": "Glimepiride",
+    "strength": "1 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9214,
+    "name": "Glirid",
+    "ingredient": "Glimepiride",
+    "strength": "2 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 9215,
+    "name": "Glipxen-M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9216,
+    "name": "Glipxen",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 9217,
+    "name": "Glipita-M",
+    "ingredient": "Sitagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+1000 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 9218,
+    "name": "Glipita-M",
+    "ingredient": "Sitagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+500 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 9219,
+    "name": "Glix MR",
+    "ingredient": "Gliclazide",
+    "strength": "30 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9220,
+    "name": "Glix",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 9221,
+    "name": "Glivir",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9222,
+    "name": "Glivec",
+    "ingredient": "Imatinib Mesylate",
+    "strength": "100 mg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 1672.3
+  },
+  {
+    "id": 9223,
+    "name": "Glitz",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 9224,
+    "name": "Glitin M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+1000 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 9225,
+    "name": "Glitin M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 9226,
+    "name": "Glitin M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9227,
+    "name": "Glitin",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 9228,
+    "name": "Glitazon",
+    "ingredient": "Pioglitazone",
+    "strength": "15 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 9229,
+    "name": "Glitamin",
+    "ingredient": "Pioglitazone + Metformin Hydrochloride",
+    "strength": "15 mg+500 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 9230,
+    "name": "Glitamin",
+    "ingredient": "Pioglitazone + Metformin Hydrochloride",
+    "strength": "15 mg+850 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9231,
+    "name": "Glitab",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 9232,
+    "name": "Glipita-M",
+    "ingredient": "Sitagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+1000 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 9233,
+    "name": "Glipita-M",
+    "ingredient": "Sitagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+500 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 9234,
+    "name": "Glipita",
+    "ingredient": "Sitagliptin",
+    "strength": "50 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 13.0
+  },
+  {
+    "id": 9235,
+    "name": "Glipita",
+    "ingredient": "Sitagliptin",
+    "strength": "100 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 9236,
+    "name": "Glipatab",
+    "ingredient": "Empagliflozin",
+    "strength": "25 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 32.0
+  },
+  {
+    "id": 9237,
+    "name": "Glipatab",
+    "ingredient": "Empagliflozin",
+    "strength": "10 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 9238,
+    "name": "Glinta-M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9239,
+    "name": "Glinta-M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 9240,
+    "name": "Glinta",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 9241,
+    "name": "Glims M",
+    "ingredient": "Glimepiride + Metformin",
+    "strength": "1 mg+500 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 9242,
+    "name": "Glucium",
+    "ingredient": "Glucosamine Sulfate + Chondroitin",
+    "strength": "250 mg+200 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 9243,
+    "name": "Glucium",
+    "ingredient": "Glucosamine Sulfate + Chondroitin",
+    "strength": "750 mg+600 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9244,
+    "name": "Glucerin",
+    "ingredient": "Glucosamine Sulfate + Diacerein",
+    "strength": "750 mg+50 mg",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9245,
+    "name": "Glucart",
+    "ingredient": "Glucosamine Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 2.52
+  },
+  {
+    "id": 9246,
+    "name": "Gloxen",
+    "ingredient": "Naproxen Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9247,
+    "name": "Gloxen",
+    "ingredient": "Naproxen Sodium",
+    "strength": "250 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 9248,
+    "name": "Glovolac",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Globex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9249,
+    "name": "Glovocef",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Globex Pharmaceuticals Ltd.",
+    "unitPrice": 12.5
+  },
+  {
+    "id": 9250,
+    "name": "Glucodip MXR",
+    "ingredient": "Sitagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+500 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 9251,
+    "name": "Glucodip MXR",
+    "ingredient": "Sitagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+1000 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 9252,
+    "name": "Glucodip",
+    "ingredient": "Sitagliptin",
+    "strength": "25 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 9253,
+    "name": "Glucodip",
+    "ingredient": "Sitagliptin",
+    "strength": "100 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 27.0
+  },
+  {
+    "id": 9254,
+    "name": "Glucodip",
+    "ingredient": "Sitagliptin",
+    "strength": "50 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 9255,
+    "name": "Glucocare",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Doctor TIMS Pharmaceuticals Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 9256,
+    "name": "Glucoact",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 6.01
+  },
+  {
+    "id": 9257,
+    "name": "Gluco-A",
+    "ingredient": "Acarbose",
+    "strength": "50 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 11.04
+  },
+  {
+    "id": 9258,
+    "name": "Gluco-A",
+    "ingredient": "Acarbose",
+    "strength": "100 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 20.07
+  },
+  {
+    "id": 9259,
+    "name": "Glucium-D",
+    "ingredient": "Glucosamine Sulfate + Diacerein",
+    "strength": "750 mg+50 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9260,
+    "name": "Glovocef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Globex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9261,
+    "name": "Glovit Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Globex Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9262,
+    "name": "Glory",
+    "ingredient": "Carbonyl Iron + Folic Acid + Zinc Sulfate",
+    "strength": "50 mg+0.50 mg+61.80 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 3.02
+  },
+  {
+    "id": 9263,
+    "name": "Glophen D",
+    "ingredient": "Dexamethasone + Chloramphenicol",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9264,
+    "name": "Glophen",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9265,
+    "name": "Glomox",
+    "ingredient": "Moxifloxacin Hydrochloride (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9266,
+    "name": "Globexim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Globex Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 9267,
+    "name": "Globexim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Globex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9268,
+    "name": "Glizid MR",
+    "ingredient": "Gliclazide",
+    "strength": "60 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 9269,
+    "name": "Glizid MR",
+    "ingredient": "Gliclazide",
+    "strength": "30 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 9270,
+    "name": "Glizid",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 9271,
+    "name": "Glucosal",
+    "ingredient": "Sodium Chloride + Dextrose",
+    "strength": "0.9%+5%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9272,
+    "name": "Glucort",
+    "ingredient": "Hydrocortisone",
+    "strength": "100 mg/2 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9273,
+    "name": "Glucorid",
+    "ingredient": "Glimepiride",
+    "strength": "1 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 9274,
+    "name": "Glucorid",
+    "ingredient": "Glimepiride",
+    "strength": "2 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9275,
+    "name": "Gluconor",
+    "ingredient": "Glimepiride",
+    "strength": "2 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 9276,
+    "name": "Gluconor",
+    "ingredient": "Glimepiride",
+    "strength": "1 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9277,
+    "name": "Gluconil",
+    "ingredient": "Glibenclamide",
+    "strength": "5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.28
+  },
+  {
+    "id": 9278,
+    "name": "Glucon",
+    "ingredient": "Glibenclamide",
+    "strength": "5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.34
+  },
+  {
+    "id": 9279,
+    "name": "Glucomin XR",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "1000 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 9280,
+    "name": "Glucomin XR",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9281,
+    "name": "Gludex",
+    "ingredient": "Dexamethasone",
+    "strength": "5 mg/ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9282,
+    "name": "Gludex",
+    "ingredient": "Dexamethasone",
+    "strength": "0.5 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 9283,
+    "name": "Gludex",
+    "ingredient": "Dexamethasone (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9284,
+    "name": "Glucozid MR",
+    "ingredient": "Gliclazide",
+    "strength": "30 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 8.8
+  },
+  {
+    "id": 9285,
+    "name": "Glucozid MR",
+    "ingredient": "Gliclazide",
+    "strength": "60 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9286,
+    "name": "Glucozid",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9287,
+    "name": "Glucovis",
+    "ingredient": "Betaxolol Hydrochloride",
+    "strength": "0.25%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9288,
+    "name": "Glucotin Plus",
+    "ingredient": "Glucosamine Sulfate + Chondroitin",
+    "strength": "250 mg+200 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 9289,
+    "name": "Glucotin Max",
+    "ingredient": "Glucosamine Sulfate + Diacerein",
+    "strength": "750 mg+50 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9290,
+    "name": "Glucostat",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9291,
+    "name": "Glucose Saline",
+    "ingredient": "Sodium Chloride + Dextrose",
+    "strength": "0.9%+5%",
+    "manufacturer": "Institute of Public Health (IPH)",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9292,
+    "name": "Glucomin",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 9293,
+    "name": "Glucomin",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9294,
+    "name": "Glucomet XR",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9295,
+    "name": "Glucomet XR",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "750 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 9296,
+    "name": "Glucomet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 9297,
+    "name": "Glucomet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9298,
+    "name": "Glucolin DS",
+    "ingredient": "Dextrose",
+    "strength": "10%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9299,
+    "name": "Glucolin",
+    "ingredient": "Dextrose",
+    "strength": "5%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9300,
+    "name": "Glucohart",
+    "ingredient": "Dextrose & Hartmann's Solution",
+    "strength": NaN,
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9301,
+    "name": "Glycema",
+    "ingredient": "Dapagliflozin Propanediol",
+    "strength": "5 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 9302,
+    "name": "Glycema",
+    "ingredient": "Dapagliflozin Propanediol",
+    "strength": "10 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 9303,
+    "name": "Glycare",
+    "ingredient": "Glycopyrronium Bromide (Inhalation capsule)",
+    "strength": "50 mcg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 9304,
+    "name": "Gly",
+    "ingredient": "Metronidazole",
+    "strength": "400 mg",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 1.14
+  },
+  {
+    "id": 9305,
+    "name": "Gly",
+    "ingredient": "Metronidazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9306,
+    "name": "Gluzit",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9307,
+    "name": "Gluvil",
+    "ingredient": "Vildagliptin",
+    "strength": "50 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 9308,
+    "name": "Gluvan Plus",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+850 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 9309,
+    "name": "Gluvan Plus",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+500 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 21.0
+  },
+  {
+    "id": 9310,
+    "name": "Gluvan",
+    "ingredient": "Vildagliptin",
+    "strength": "50 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 9311,
+    "name": "Glutim",
+    "ingredient": "Glimepiride",
+    "strength": "1 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9312,
+    "name": "Glycenor M",
+    "ingredient": "Empagliflozin + Metformin Hydrochloride",
+    "strength": "5 mg+500 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 9313,
+    "name": "Glycenor",
+    "ingredient": "Empagliflozin",
+    "strength": "10 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 9314,
+    "name": "Glycenor",
+    "ingredient": "Empagliflozin",
+    "strength": "25 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 9315,
+    "name": "Glutec",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9316,
+    "name": "Glutec",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 9317,
+    "name": "Glustin TS",
+    "ingredient": "Glucosamine Sulfate + Chondroitin",
+    "strength": "750 mg+600 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 9318,
+    "name": "Glustin Plus",
+    "ingredient": "Glucosamine Sulfate + Chondroitin + Camphor + Peppermint oil",
+    "strength": "2%+3%+3.1%+0.12%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9319,
+    "name": "Glustin Plus",
+    "ingredient": "Glucosamine Sulfate + Chondroitin",
+    "strength": "250 mg+200 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 8.05
+  },
+  {
+    "id": 9320,
+    "name": "Glustin Max",
+    "ingredient": "Glucosamine Sulfate + Diacerein",
+    "strength": "750 mg+50 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 12.04
+  },
+  {
+    "id": 9321,
+    "name": "Glustin",
+    "ingredient": "Glucosamine Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 3.72
+  },
+  {
+    "id": 9322,
+    "name": "Gluretor",
+    "ingredient": "Repaglinide",
+    "strength": "2 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9323,
+    "name": "Gluretor",
+    "ingredient": "Repaglinide",
+    "strength": "1 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 9324,
+    "name": "Gluretor",
+    "ingredient": "Repaglinide",
+    "strength": "0.5 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 2.8
+  },
+  {
+    "id": 9325,
+    "name": "Glunor XR",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9326,
+    "name": "Glunor OD",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9327,
+    "name": "Glunor",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9328,
+    "name": "Glunor",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 9329,
+    "name": "Glumol Plus",
+    "ingredient": "Brimonidine Tartrate + Timolol Maleate",
+    "strength": "0.2%+0.5%",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9330,
+    "name": "Glumol",
+    "ingredient": "Timolol Maleate",
+    "strength": "0.50%",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9331,
+    "name": "Gonal-F",
+    "ingredient": "Follitropin Alfa",
+    "strength": "300 IU/vial",
+    "manufacturer": "Merck",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9332,
+    "name": "Goldage",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9333,
+    "name": "Gold Kid",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9334,
+    "name": "Goldpac",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9335,
+    "name": "Gold A-Z",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9336,
+    "name": "GoCal-D",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Arges Life Science Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9337,
+    "name": "GOL",
+    "ingredient": "Macrogol [Polypropylene glycol] + Electrolytes",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9338,
+    "name": "Glyza",
+    "ingredient": "Saxagliptin",
+    "strength": "2.5 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 9339,
+    "name": "Glyxam",
+    "ingredient": "Empagliflozin + Linagliptin",
+    "strength": "10 mg+5 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 9340,
+    "name": "Glyza",
+    "ingredient": "Saxagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 9341,
+    "name": "Glyxam",
+    "ingredient": "Empagliflozin + Linagliptin",
+    "strength": "25 mg+5 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 9342,
+    "name": "Glytear",
+    "ingredient": "Polyethylene Glycol + Propylene Glycol",
+    "strength": "0.4%+0.3%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9343,
+    "name": "Glytas MR",
+    "ingredient": "Gliclazide",
+    "strength": "30 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9344,
+    "name": "Glysup",
+    "ingredient": "Glycerin",
+    "strength": "2.30 gm",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 9345,
+    "name": "Glytas",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9346,
+    "name": "Glysup",
+    "ingredient": "Glycerin",
+    "strength": "1.15 gm",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 9347,
+    "name": "Glyset R",
+    "ingredient": "Protamine Crystallised Insulin Aspart",
+    "strength": "100 IU/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9348,
+    "name": "Glyset R",
+    "ingredient": "Protamine Crystallised Insulin Aspart",
+    "strength": "100 IU/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9349,
+    "name": "Glyset Mix",
+    "ingredient": "Insulin Aspart",
+    "strength": "100 IU/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9350,
+    "name": "Glyriva",
+    "ingredient": "Glycopyrronium Bromide (Inhalation capsule)",
+    "strength": "50 mcg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 9351,
+    "name": "Glyset Mix",
+    "ingredient": "Insulin Aspart",
+    "strength": "100 IU/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9352,
+    "name": "Glyriva",
+    "ingredient": "Glycopyrronium Bromide (Respirator Solution)",
+    "strength": "25 mcg/ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9353,
+    "name": "Glypressin",
+    "ingredient": "Terlipressin Acetate",
+    "strength": "1 mg/8.5 ml",
+    "manufacturer": "Ferring Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9354,
+    "name": "Glypeg",
+    "ingredient": "Glycerol + Hypromellose + Polyethylene Glycol 400",
+    "strength": "0.2%+0.36%+1%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9355,
+    "name": "Glympa",
+    "ingredient": "Empagliflozin + Linagliptin",
+    "strength": "25 mg+5 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 9356,
+    "name": "Glympa",
+    "ingredient": "Empagliflozin + Linagliptin",
+    "strength": "10 mg+5 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 9357,
+    "name": "Glymin XR",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9358,
+    "name": "Glymin",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 9359,
+    "name": "Glymin",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 9360,
+    "name": "Glycine",
+    "ingredient": "Glycine",
+    "strength": "1.50%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9361,
+    "name": "Griseofulvin",
+    "ingredient": "Griseofulvin [Microsize]",
+    "strength": "500 mg",
+    "manufacturer": "APC Pharma Ltd.",
+    "unitPrice": 5.5
+  },
+  {
+    "id": 9362,
+    "name": "Greenox",
+    "ingredient": "Astaxanthin",
+    "strength": "2 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9363,
+    "name": "Greenox",
+    "ingredient": "Astaxanthin",
+    "strength": "4 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 9364,
+    "name": "Greatnap",
+    "ingredient": "Naproxen Sodium + Esomeprazole Magnesium",
+    "strength": "500 mg+20 mg",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9365,
+    "name": "Grastim",
+    "ingredient": "Filgrastim",
+    "strength": "300 mcg/0.5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9366,
+    "name": "Granocyte",
+    "ingredient": "Lenograstim",
+    "strength": "34 MIU/vial",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9367,
+    "name": "Grafil",
+    "ingredient": "Filgrastim",
+    "strength": "300 mcg/0.5 ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9368,
+    "name": "GQ-400",
+    "ingredient": "Gatifloxacin (Oral)",
+    "strength": "400 mg",
+    "manufacturer": "Ultra Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9369,
+    "name": "Gpentin",
+    "ingredient": "Gabapentin",
+    "strength": "300 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 16.06
+  },
+  {
+    "id": 9370,
+    "name": "Goutil",
+    "ingredient": "Febuxostat",
+    "strength": "40 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9371,
+    "name": "Goutil",
+    "ingredient": "Febuxostat",
+    "strength": "80 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 9372,
+    "name": "Goutex",
+    "ingredient": "Allopurinol",
+    "strength": "300 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 9373,
+    "name": "Gutfix",
+    "ingredient": "Lubiprostone",
+    "strength": "8 mcg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 9374,
+    "name": "Gutfix",
+    "ingredient": "Lubiprostone",
+    "strength": "24 mcg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 9375,
+    "name": "Guamin",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 9376,
+    "name": "GTN SR",
+    "ingredient": "Nitroglycerin (Oral preparation)",
+    "strength": "2.6 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9377,
+    "name": "GTN",
+    "ingredient": "Nitroglycerin (Sublingual Spray)",
+    "strength": "400 mcg/spray",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9378,
+    "name": "Grow",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9379,
+    "name": "Grofenac",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Prime Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 9380,
+    "name": "Grisozen",
+    "ingredient": "Griseofulvin [Microsize]",
+    "strength": "500 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 6.68
+  },
+  {
+    "id": 9381,
+    "name": "Grisovin FP",
+    "ingredient": "Griseofulvin [Microsize]",
+    "strength": "500 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 5.6
+  },
+  {
+    "id": 9382,
+    "name": "Grisofulvin M",
+    "ingredient": "Griseofulvin [Microsize]",
+    "strength": "500 mg",
+    "manufacturer": "Modern Pharmaceuticals Ltd.",
+    "unitPrice": 5.25
+  },
+  {
+    "id": 9383,
+    "name": "Grisin",
+    "ingredient": "Griseofulvin [Microsize]",
+    "strength": "500 mg",
+    "manufacturer": "Seema Pharmaceuticals Ltd.",
+    "unitPrice": 5.57
+  },
+  {
+    "id": 9384,
+    "name": "Griseofulvin FP",
+    "ingredient": "Griseofulvin [Microsize]",
+    "strength": "500 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9385,
+    "name": "Goutex",
+    "ingredient": "Allopurinol",
+    "strength": "100 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 4.02
+  },
+  {
+    "id": 9386,
+    "name": "Goustat",
+    "ingredient": "Febuxostat",
+    "strength": "40 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 12.03
+  },
+  {
+    "id": 9387,
+    "name": "Gored MR",
+    "ingredient": "Gliclazide",
+    "strength": "30 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 8.86
+  },
+  {
+    "id": 9388,
+    "name": "Gored",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 7.03
+  },
+  {
+    "id": 9389,
+    "name": "Gonal-F",
+    "ingredient": "Follitropin Alfa",
+    "strength": "450 IU/vial",
+    "manufacturer": "Merck",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9395,
+    "name": "Gynoxin",
+    "ingredient": "Metronidazole + Neomycin Sulphate + Polymyxin B + Nystatin",
+    "strength": NaN,
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 24.0
+  },
+  {
+    "id": 9396,
+    "name": "Gynova",
+    "ingredient": "Estradiol",
+    "strength": "2 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9397,
+    "name": "Gynoril",
+    "ingredient": "Metronidazole + Neomycin Sulphate + Polymyxin B + Nystatin",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 24.16
+  },
+  {
+    "id": 9398,
+    "name": "Gynomix",
+    "ingredient": "Metronidazole + Neomycin Sulphate + Polymyxin B + Nystatin",
+    "strength": NaN,
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 25.1
+  },
+  {
+    "id": 9399,
+    "name": "Gynoheal",
+    "ingredient": "Metronidazole + Neomycin Sulphate + Polymyxin B + Nystatin",
+    "strength": NaN,
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 9400,
+    "name": "Gynest",
+    "ingredient": "Estriol (Vaginal)",
+    "strength": "0.10%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9401,
+    "name": "Gynepro",
+    "ingredient": "Metronidazole + Neomycin Sulphate + Polymyxin B + Nystatin",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 24.08
+  },
+  {
+    "id": 9402,
+    "name": "Gyned",
+    "ingredient": "Metronidazole + Neomycin Sulphate + Polymyxin B + Nystatin",
+    "strength": NaN,
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 9403,
+    "name": "Gynastin",
+    "ingredient": "Metronidazole + Neomycin Sulphate + Polymyxin B + Nystatin",
+    "strength": NaN,
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 24.08
+  },
+  {
+    "id": 9417,
+    "name": "Gutset",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/ml",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9418,
+    "name": "Gutset",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9419,
+    "name": "Gutset",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  }
+]

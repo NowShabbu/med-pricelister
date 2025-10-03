@@ -1,0 +1,5362 @@
+[
+  {
+    "id": 339,
+    "name": "Vital Protein",
+    "ingredient": "Spirulina",
+    "strength": "500 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 340,
+    "name": "Vita-E",
+    "ingredient": "Vitamin E [Alpha Tocopherol Acetate]",
+    "strength": "200 mg",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 341,
+    "name": "Visibil",
+    "ingredient": "Bilberry fruit [Vaccinium myrtillus L]",
+    "strength": "160 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 342,
+    "name": "Vigo-Fort",
+    "ingredient": "Jouban Satadal",
+    "strength": "250 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 343,
+    "name": "Vegecap-E",
+    "ingredient": "Vitamin E [Alpha Tocopherol Acetate]",
+    "strength": "400 IU",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 344,
+    "name": "Vegecap-E",
+    "ingredient": "Vitamin E [Alpha Tocopherol Acetate]",
+    "strength": "200 IU",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 345,
+    "name": "Vanila E",
+    "ingredient": "Vitamin E [Alpha Tocopherol Acetate]",
+    "strength": "200 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 3.8
+  },
+  {
+    "id": 346,
+    "name": "Valent",
+    "ingredient": "Valerian Root",
+    "strength": "450 mg",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20207,
+    "name": "V-Plex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.6
+  },
+  {
+    "id": 20208,
+    "name": "V-Nil",
+    "ingredient": "Meclizine + Pyridoxine",
+    "strength": "25 mg+50 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 20209,
+    "name": "Valarux",
+    "ingredient": "Valacyclovir",
+    "strength": "500 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 40.15
+  },
+  {
+    "id": 20210,
+    "name": "Valarux",
+    "ingredient": "Valacyclovir",
+    "strength": "1 gm",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 75.0
+  },
+  {
+    "id": 20211,
+    "name": "V4Z",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20212,
+    "name": "V4",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20213,
+    "name": "V3N",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20214,
+    "name": "V-Plex Plus",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20215,
+    "name": "V-Plex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20216,
+    "name": "V-Plex",
+    "ingredient": "Multivitamin [Pediatric preparation]",
+    "strength": NaN,
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20217,
+    "name": "V-Plex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20218,
+    "name": "V-Plex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 20219,
+    "name": "V-Nerve",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "(100 mg+100 mg+1 mg)/3 ml",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20220,
+    "name": "V-Nerve",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 20221,
+    "name": "V-Cod",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20237,
+    "name": "Valporin CR",
+    "ingredient": "Sodium Valproate",
+    "strength": "300 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20238,
+    "name": "Valporin CR",
+    "ingredient": "Sodium Valproate",
+    "strength": "500 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 20239,
+    "name": "Valporin",
+    "ingredient": "Sodium Valproate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20240,
+    "name": "Valsartil Plus",
+    "ingredient": "Valsartan + Hydrochlorothiazide",
+    "strength": "80 mg+12.5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20241,
+    "name": "Valsartil",
+    "ingredient": "Valsartan",
+    "strength": "160 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20242,
+    "name": "Valsartil",
+    "ingredient": "Valsartan",
+    "strength": "80 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20243,
+    "name": "Valsartil",
+    "ingredient": "Valsartan",
+    "strength": "40 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20244,
+    "name": "Valsan",
+    "ingredient": "Valsartan",
+    "strength": "80 mg",
+    "manufacturer": "Mystic Pharmaceuticals Ltd.",
+    "unitPrice": 9.8
+  },
+  {
+    "id": 20245,
+    "name": "Valpress",
+    "ingredient": "Valsartan",
+    "strength": "80 mg",
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20246,
+    "name": "Valporin CR",
+    "ingredient": "Sodium Valproate",
+    "strength": "200 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20247,
+    "name": "Valovir",
+    "ingredient": "Valacyclovir",
+    "strength": "1 gm",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 75.0
+  },
+  {
+    "id": 20248,
+    "name": "Valovir",
+    "ingredient": "Valacyclovir",
+    "strength": "500 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 20249,
+    "name": "Valoate CR",
+    "ingredient": "Sodium Valproate",
+    "strength": "500 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 12.03
+  },
+  {
+    "id": 20250,
+    "name": "Valoate CR",
+    "ingredient": "Sodium Valproate",
+    "strength": "300 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 20251,
+    "name": "Valoate CR",
+    "ingredient": "Sodium Valproate",
+    "strength": "200 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 20252,
+    "name": "Valoate",
+    "ingredient": "Sodium Valproate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20253,
+    "name": "Valmor",
+    "ingredient": "Sacubitril + Valsartan",
+    "strength": "24 mg+26 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 20254,
+    "name": "Valmor",
+    "ingredient": "Sacubitril + Valsartan",
+    "strength": "49 mg+51 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 85.0
+  },
+  {
+    "id": 20255,
+    "name": "Valex CR",
+    "ingredient": "Sodium Valproate",
+    "strength": "500 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 20256,
+    "name": "Valex CR",
+    "ingredient": "Sodium Valproate",
+    "strength": "300 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20257,
+    "name": "Valex CR",
+    "ingredient": "Sodium Valproate",
+    "strength": "200 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20258,
+    "name": "Valex",
+    "ingredient": "Sodium Valproate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20259,
+    "name": "Valex",
+    "ingredient": "Sodium Valproate",
+    "strength": "200 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20260,
+    "name": "Valestra",
+    "ingredient": "Estradiol Valerate",
+    "strength": "1 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20261,
+    "name": "Valepi",
+    "ingredient": "Sodium Valproate",
+    "strength": "200 mg",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 6.2
+  },
+  {
+    "id": 20262,
+    "name": "Valenty",
+    "ingredient": "Vardenafil",
+    "strength": "20 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 60.0
+  },
+  {
+    "id": 20263,
+    "name": "Valenty",
+    "ingredient": "Vardenafil",
+    "strength": "10 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 20264,
+    "name": "Valdipin",
+    "ingredient": "Amlodipine Besilate + Valsartan",
+    "strength": "5 mg+160 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 20265,
+    "name": "Valdipin",
+    "ingredient": "Amlodipine Besilate + Valsartan",
+    "strength": "5 mg+80 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 20266,
+    "name": "Valcyte",
+    "ingredient": "Valganciclovir",
+    "strength": "450 mg",
+    "manufacturer": "Roche Bangladesh Ltd.",
+    "unitPrice": 850.0
+  },
+  {
+    "id": 20267,
+    "name": "Varigestrol",
+    "ingredient": "Megestrol Acetate",
+    "strength": "160 mg",
+    "manufacturer": "Laboratorio Varifarma, Argentina",
+    "unitPrice": 60.0
+  },
+  {
+    "id": 20268,
+    "name": "Varen",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20269,
+    "name": "Vardena",
+    "ingredient": "Vardenafil",
+    "strength": "20 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 58.0
+  },
+  {
+    "id": 20270,
+    "name": "Vardena",
+    "ingredient": "Vardenafil",
+    "strength": "10 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 32.0
+  },
+  {
+    "id": 20271,
+    "name": "Varni",
+    "ingredient": "Varenicline Tartrate",
+    "strength": "0.5 mg",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 20272,
+    "name": "Varnafil",
+    "ingredient": "Vardenafil",
+    "strength": "20 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 56.0
+  },
+  {
+    "id": 20273,
+    "name": "Varnafil",
+    "ingredient": "Vardenafil",
+    "strength": "10 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 32.0
+  },
+  {
+    "id": 20274,
+    "name": "Varizil",
+    "ingredient": "Metronidazole",
+    "strength": "500 mg/100 ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20275,
+    "name": "Varizil",
+    "ingredient": "Metronidazole",
+    "strength": "400 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.86
+  },
+  {
+    "id": 20276,
+    "name": "Varivax",
+    "ingredient": "Varicella Virus Vaccine",
+    "strength": "0.5 ml",
+    "manufacturer": "MSD",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20277,
+    "name": "Varilrix",
+    "ingredient": "Varicella Virus Vaccine",
+    "strength": "0.5 ml",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20278,
+    "name": "Vardamate",
+    "ingredient": "Vardenafil",
+    "strength": "20 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 60.0
+  },
+  {
+    "id": 20279,
+    "name": "Vardamate",
+    "ingredient": "Vardenafil",
+    "strength": "10 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 20280,
+    "name": "Varda",
+    "ingredient": "Vardenafil",
+    "strength": "20 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 58.0
+  },
+  {
+    "id": 20281,
+    "name": "Varda",
+    "ingredient": "Vardenafil",
+    "strength": "10 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 32.0
+  },
+  {
+    "id": 20282,
+    "name": "Vaptan",
+    "ingredient": "Tolvaptan",
+    "strength": "15 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 70.0
+  },
+  {
+    "id": 20283,
+    "name": "Vaporex",
+    "ingredient": "Camphor + Menthol + Oil Clove + Oil Eucalyptus + Oil Turpentine",
+    "strength": NaN,
+    "manufacturer": "Hallmark Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20284,
+    "name": "Vanprox Forte",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "80 mg/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20285,
+    "name": "Vanprox",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "20 mg/ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20286,
+    "name": "Vanprox",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "40 mg/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20287,
+    "name": "Vanmycin",
+    "ingredient": "Vancomycin Hydrochloride",
+    "strength": "1 gm/vial",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20288,
+    "name": "Vanmycin",
+    "ingredient": "Vancomycin Hydrochloride",
+    "strength": "500 mg/vial",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20289,
+    "name": "Vaniflo",
+    "ingredient": "Eflornithine Hydrochloride",
+    "strength": "13.90%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20290,
+    "name": "Vancomin",
+    "ingredient": "Vancomycin Hydrochloride",
+    "strength": "1 gm/vial",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20291,
+    "name": "Vancomin",
+    "ingredient": "Vancomycin Hydrochloride",
+    "strength": "500 mg/vial",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20292,
+    "name": "Vancard",
+    "ingredient": "Vancomycin Hydrochloride",
+    "strength": "1 gm/vial",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20293,
+    "name": "Vancard",
+    "ingredient": "Vancomycin Hydrochloride",
+    "strength": "500 mg/vial",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20294,
+    "name": "Valtin",
+    "ingredient": "Valsartan",
+    "strength": "160 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 16.04
+  },
+  {
+    "id": 20295,
+    "name": "Valtin",
+    "ingredient": "Valsartan",
+    "strength": "80 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 9.03
+  },
+  {
+    "id": 20296,
+    "name": "Valsartil Plus",
+    "ingredient": "Valsartan + Hydrochlorothiazide",
+    "strength": "160 mg+25 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20297,
+    "name": "Vastigro",
+    "ingredient": "Rivastigmine Tartrate",
+    "strength": "1.5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20298,
+    "name": "Vastarel MR",
+    "ingredient": "Trimetazidine Dihydrochloride",
+    "strength": "35 mg",
+    "manufacturer": "Servier Bangladesh Operation",
+    "unitPrice": 9.03
+  },
+  {
+    "id": 20299,
+    "name": "Vastadin MR",
+    "ingredient": "Trimetazidine Dihydrochloride",
+    "strength": "35 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 5.01
+  },
+  {
+    "id": 20300,
+    "name": "Vass",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 20.1
+  },
+  {
+    "id": 20301,
+    "name": "Vass",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 12.1
+  },
+  {
+    "id": 20302,
+    "name": "Vave",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20303,
+    "name": "Vastor",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20304,
+    "name": "Vastocor",
+    "ingredient": "Simvastatin",
+    "strength": "10 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 20305,
+    "name": "Vastin",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 20306,
+    "name": "Vastin",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 20307,
+    "name": "Vastigro",
+    "ingredient": "Rivastigmine Tartrate",
+    "strength": "4.5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 20308,
+    "name": "Vastigro",
+    "ingredient": "Rivastigmine Tartrate",
+    "strength": "3 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 20309,
+    "name": "Vaspine",
+    "ingredient": "Bupivacaine Hydrochloride + Dextrose",
+    "strength": "0.5%+8%",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20310,
+    "name": "Vaspec MR",
+    "ingredient": "Trimetazidine Dihydrochloride",
+    "strength": "35 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20311,
+    "name": "Vasotrop",
+    "ingredient": "Tropicamide + Phenylephrine Hydrochloride",
+    "strength": "0.8%+5%",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20312,
+    "name": "Vasoproct",
+    "ingredient": "Calcium Dobesilate",
+    "strength": "500 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20313,
+    "name": "Vasopin Plus",
+    "ingredient": "Amlodipine Besilate + Atenolol",
+    "strength": "5 mg+50 mg",
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 4.52
+  },
+  {
+    "id": 20314,
+    "name": "Vasopin",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "10 mg",
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 5.03
+  },
+  {
+    "id": 20315,
+    "name": "Vasopin",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "5 mg",
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 4.02
+  },
+  {
+    "id": 20316,
+    "name": "Vasolax",
+    "ingredient": "Pentoxifylline",
+    "strength": "400 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 20317,
+    "name": "Vasocor",
+    "ingredient": "Nebivolol Hydrochloride",
+    "strength": "2.5 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 20318,
+    "name": "Vasocor",
+    "ingredient": "Nebivolol Hydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 20319,
+    "name": "Vasocil",
+    "ingredient": "Cilostazol",
+    "strength": "100 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 20320,
+    "name": "Vasocil",
+    "ingredient": "Cilostazol",
+    "strength": "50 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 20321,
+    "name": "Vasco",
+    "ingredient": "Vitamin C [Ascorbic acid]",
+    "strength": "500 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 20322,
+    "name": "Vasco",
+    "ingredient": "Vitamin C [Ascorbic acid]",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20323,
+    "name": "Vasco",
+    "ingredient": "Vitamin C [Ascorbic acid]",
+    "strength": "250 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 1.9
+  },
+  {
+    "id": 20324,
+    "name": "Vascare",
+    "ingredient": "Trimetazidine Dihydrochloride",
+    "strength": "20 mg",
+    "manufacturer": "Doctor TIMS Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20325,
+    "name": "Varox",
+    "ingredient": "Rivaroxaban",
+    "strength": "10 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 20326,
+    "name": "Varox",
+    "ingredient": "Rivaroxaban",
+    "strength": "2.5 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20327,
+    "name": "Vecef",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 12.5
+  },
+  {
+    "id": 20328,
+    "name": "Vecarot",
+    "ingredient": "Betacarotene + Vitamin C + Vitamin E",
+    "strength": "6 mg+200 mg+50 mg",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 2.57
+  },
+  {
+    "id": 20329,
+    "name": "Veagra",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "25 mg",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20330,
+    "name": "Veagra",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "100 mg",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 20331,
+    "name": "Veagra",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 20332,
+    "name": "VD-Cal",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Centeon Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 20333,
+    "name": "Vedilol",
+    "ingredient": "Carvedilol",
+    "strength": "12.5 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20334,
+    "name": "Vedilol",
+    "ingredient": "Carvedilol",
+    "strength": "6.25 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20335,
+    "name": "Vectra",
+    "ingredient": "Betahistine Dihydrochloride",
+    "strength": "16 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20336,
+    "name": "Vectra",
+    "ingredient": "Betahistine Dihydrochloride",
+    "strength": "8 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20337,
+    "name": "Vecef-DS",
+    "ingredient": "Cephradine",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20338,
+    "name": "Vecef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20339,
+    "name": "Vecef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20340,
+    "name": "Vcent",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 130.0
+  },
+  {
+    "id": 20341,
+    "name": "VCAP",
+    "ingredient": "Metronidazole + Neomycin Sulphate + Polymyxin B + Nystatin",
+    "strength": NaN,
+    "manufacturer": "Renata Limited",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 20342,
+    "name": "Vcand",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20343,
+    "name": "Vcand",
+    "ingredient": "Voriconazole",
+    "strength": "50 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 20344,
+    "name": "Vcand",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 120.0
+  },
+  {
+    "id": 20345,
+    "name": "VC-250",
+    "ingredient": "Vitamin C [Ascorbic acid]",
+    "strength": "250 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 1.9
+  },
+  {
+    "id": 20346,
+    "name": "Vaxtin",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 5.1
+  },
+  {
+    "id": 20347,
+    "name": "Vaxphoid",
+    "ingredient": "Typhoid Polysaccharide Vaccine",
+    "strength": "25 mcg/0.5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20348,
+    "name": "Vaxitet-IG",
+    "ingredient": "Tetanus Antitoxin [Equine]",
+    "strength": "3000 IU/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20349,
+    "name": "Vaxitet",
+    "ingredient": "Adsorbed Tetanus Vaccine",
+    "strength": "40 IU/0.5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20350,
+    "name": "Vaxigrip Tetra",
+    "ingredient": "Inactivated Influenza Vaccine",
+    "strength": "0.5 ml/prefilled syringe",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20351,
+    "name": "Vaxem",
+    "ingredient": "Haemophilus Influenzae Type B Vaccine [Conjugated]",
+    "strength": "10 mcg/0.5 ml",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20352,
+    "name": "Vaxar",
+    "ingredient": "Pregabalin",
+    "strength": "75 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 20353,
+    "name": "Vaxar",
+    "ingredient": "Pregabalin",
+    "strength": "50 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 20354,
+    "name": "Vaxar",
+    "ingredient": "Pregabalin",
+    "strength": "25 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20355,
+    "name": "Vave",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20356,
+    "name": "Vave",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20357,
+    "name": "Velox",
+    "ingredient": "Cephradine",
+    "strength": "250 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 20358,
+    "name": "Velogen",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20359,
+    "name": "Velogen",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20360,
+    "name": "Velogen",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 12.59
+  },
+  {
+    "id": 20361,
+    "name": "Velogen",
+    "ingredient": "Cephradine",
+    "strength": "250 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 6.54
+  },
+  {
+    "id": 20362,
+    "name": "Velofix DS",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20363,
+    "name": "Velofix",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20364,
+    "name": "Vencur",
+    "ingredient": "Vecuronium Bromide",
+    "strength": "10 mg/vial",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20365,
+    "name": "Velvin",
+    "ingredient": "Vinblastine Sulfate",
+    "strength": "10 mg/10 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20366,
+    "name": "Velpanex",
+    "ingredient": "Sofosbuvir + Velpatasvir",
+    "strength": "400 mg+100 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 1000.0
+  },
+  {
+    "id": 20367,
+    "name": "Velpacee",
+    "ingredient": "Sofosbuvir + Velpatasvir",
+    "strength": "400 mg+100 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 1000.0
+  },
+  {
+    "id": 20368,
+    "name": "Velox",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20369,
+    "name": "Velox",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20370,
+    "name": "Velox",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 13.04
+  },
+  {
+    "id": 20371,
+    "name": "Velofix",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 20372,
+    "name": "Velofix",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 34.0
+  },
+  {
+    "id": 20373,
+    "name": "Velofen TR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20374,
+    "name": "Velodin",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Guardian Healthcare Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20375,
+    "name": "Velodin",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Guardian Healthcare Ltd.",
+    "unitPrice": 13.0
+  },
+  {
+    "id": 20376,
+    "name": "Velcade",
+    "ingredient": "Bortezomib",
+    "strength": "1 mg/vial",
+    "manufacturer": "Janssen-Cilag",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20377,
+    "name": "Velatas",
+    "ingredient": "Sofosbuvir + Velpatasvir",
+    "strength": "400 mg+100 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 1000.0
+  },
+  {
+    "id": 20378,
+    "name": "Velacin",
+    "ingredient": "Doxycycline Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 1.02
+  },
+  {
+    "id": 20379,
+    "name": "Vegara",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "100 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 20380,
+    "name": "Vegara",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 20381,
+    "name": "Vegadon",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20382,
+    "name": "Vegadon",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20383,
+    "name": "Vefend",
+    "ingredient": "Voriconazole",
+    "strength": "50 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 20384,
+    "name": "Vefend",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 110.0
+  },
+  {
+    "id": 20385,
+    "name": "Veesina",
+    "ingredient": "Vitamin C [Ascorbic acid]",
+    "strength": "250 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 1.89
+  },
+  {
+    "id": 20386,
+    "name": "Vedilol",
+    "ingredient": "Carvedilol",
+    "strength": "25 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20387,
+    "name": "Ventil",
+    "ingredient": "Salbutamol (Inhaler)",
+    "strength": "100 mcg/puff",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20388,
+    "name": "Venterol",
+    "ingredient": "Bambuterol Hydrochloride",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20389,
+    "name": "Venterol",
+    "ingredient": "Bambuterol Hydrochloride",
+    "strength": "20 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 20390,
+    "name": "Venterol",
+    "ingredient": "Bambuterol Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 20391,
+    "name": "Ventel",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Apollo Pharmaceutical Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20392,
+    "name": "Ventair",
+    "ingredient": "Montelukast Sodium",
+    "strength": "5 mg",
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 20393,
+    "name": "Ventair",
+    "ingredient": "Montelukast Sodium",
+    "strength": "10 mg",
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 20394,
+    "name": "Venol",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20395,
+    "name": "Ventolin",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.26
+  },
+  {
+    "id": 20396,
+    "name": "Ventolex",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20397,
+    "name": "Ventolex",
+    "ingredient": "Salbutamol",
+    "strength": "4 mg",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 0.34
+  },
+  {
+    "id": 20398,
+    "name": "Ventol",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Central Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20399,
+    "name": "Ventofil",
+    "ingredient": "Doxophylline",
+    "strength": "400 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20400,
+    "name": "Ventofil",
+    "ingredient": "Doxophylline",
+    "strength": "200 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20401,
+    "name": "Ventisal-L",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20402,
+    "name": "Ventisal-L",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "2 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20403,
+    "name": "Ventisal",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20404,
+    "name": "Ventisal",
+    "ingredient": "Salbutamol",
+    "strength": "4 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.34
+  },
+  {
+    "id": 20405,
+    "name": "Ventilast",
+    "ingredient": "Montelukast Sodium",
+    "strength": "10 mg",
+    "manufacturer": "Al-Madina Pharmaceuticals Ltd.",
+    "unitPrice": 14.5
+  },
+  {
+    "id": 20406,
+    "name": "Ventil Plus",
+    "ingredient": "Salbutamol + Ipratropium (Inhaler)",
+    "strength": "(100 mcg+20 mcg)/puff",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20407,
+    "name": "Venofer",
+    "ingredient": "Iron Sucrose Injection [Elemental Iron]",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Vifor International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20408,
+    "name": "Venlax",
+    "ingredient": "Venlafaxine Hydrochloride",
+    "strength": "75 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 10.07
+  },
+  {
+    "id": 20409,
+    "name": "Venlax",
+    "ingredient": "Venlafaxine Hydrochloride",
+    "strength": "37.5 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 5.54
+  },
+  {
+    "id": 20410,
+    "name": "Veniz XR",
+    "ingredient": "Venlafaxine Hydrochloride",
+    "strength": "75 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 20411,
+    "name": "Venium",
+    "ingredient": "Clobazam",
+    "strength": "10 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 2.7
+  },
+  {
+    "id": 20412,
+    "name": "Veniron",
+    "ingredient": "Iron Sucrose Injection [Elemental Iron]",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20413,
+    "name": "Veneta",
+    "ingredient": "Venetoclax",
+    "strength": "50 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20414,
+    "name": "Veneta",
+    "ingredient": "Venetoclax",
+    "strength": "100 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20415,
+    "name": "Venesa",
+    "ingredient": "Dienogest",
+    "strength": "2 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 20416,
+    "name": "Vencuron",
+    "ingredient": "Vecuronium Bromide",
+    "strength": "10 mg/vial",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20417,
+    "name": "Vercef DS",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "80 mg/5 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20418,
+    "name": "Vercef",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "20 mg/ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20419,
+    "name": "Vercef",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "40 mg/5 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20420,
+    "name": "Verben",
+    "ingredient": "Albendazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20421,
+    "name": "Verben",
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 20422,
+    "name": "Veratin",
+    "ingredient": "Ivermectin (Tablet)",
+    "strength": "6 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 20423,
+    "name": "Veramil SR",
+    "ingredient": "Verapamil Hydrochloride",
+    "strength": "240 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 20424,
+    "name": "Veramil",
+    "ingredient": "Verapamil Hydrochloride",
+    "strength": "80 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 20425,
+    "name": "Veralgin",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "5 mg/2 ml",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20426,
+    "name": "Vericef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20427,
+    "name": "Vericef",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20428,
+    "name": "Vergon",
+    "ingredient": "Prochlorperazine Maleate",
+    "strength": "12.5 mg/ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20429,
+    "name": "Vergon",
+    "ingredient": "Prochlorperazine Maleate",
+    "strength": "5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.46
+  },
+  {
+    "id": 20430,
+    "name": "Vercov",
+    "ingredient": "Ivermectin (Tablet)",
+    "strength": "6 mg",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20431,
+    "name": "Veralgin",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "50 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20432,
+    "name": "Veracal SR",
+    "ingredient": "Verapamil Hydrochloride",
+    "strength": "240 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 20433,
+    "name": "Veracal SR",
+    "ingredient": "Verapamil Hydrochloride",
+    "strength": "180 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20434,
+    "name": "Veracal",
+    "ingredient": "Verapamil Hydrochloride",
+    "strength": "5 mg/2 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20435,
+    "name": "Veracal",
+    "ingredient": "Verapamil Hydrochloride",
+    "strength": "80 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20436,
+    "name": "Veracal",
+    "ingredient": "Verapamil Hydrochloride",
+    "strength": "40 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 2.25
+  },
+  {
+    "id": 20437,
+    "name": "Ventoxen",
+    "ingredient": "Venetoclax",
+    "strength": "100 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 580.0
+  },
+  {
+    "id": 20438,
+    "name": "Ventosol",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20439,
+    "name": "Ventonix",
+    "ingredient": "Venetoclax",
+    "strength": "100 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 600.0
+  },
+  {
+    "id": 20440,
+    "name": "Ventonix",
+    "ingredient": "Venetoclax",
+    "strength": "50 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 350.0
+  },
+  {
+    "id": 20441,
+    "name": "Ventonix",
+    "ingredient": "Venetoclax",
+    "strength": "10 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 75.0
+  },
+  {
+    "id": 20442,
+    "name": "Ventolin SR",
+    "ingredient": "Salbutamol",
+    "strength": "8 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.79
+  },
+  {
+    "id": 20443,
+    "name": "Ventolin",
+    "ingredient": "Salbutamol",
+    "strength": "5 mg/ml",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20444,
+    "name": "Ventolin",
+    "ingredient": "Salbutamol (Inhaler)",
+    "strength": "100 mcg/puff",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20445,
+    "name": "Ventolin",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20446,
+    "name": "Ventolin",
+    "ingredient": "Salbutamol",
+    "strength": "4 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.4
+  },
+  {
+    "id": 20447,
+    "name": "Vermectin",
+    "ingredient": "Ivermectin (Tablet)",
+    "strength": "6 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20448,
+    "name": "Verizith",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20449,
+    "name": "Verizith",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 35.11
+  },
+  {
+    "id": 20450,
+    "name": "Verizin",
+    "ingredient": "Levocetirizine Dihydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20451,
+    "name": "Verixim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20452,
+    "name": "Verixim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 20453,
+    "name": "Verixim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 20454,
+    "name": "Veritrizin",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20455,
+    "name": "Verita-B",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 20456,
+    "name": "Verisol",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20457,
+    "name": "Vermectin",
+    "ingredient": "Ivermectin (Tablet)",
+    "strength": "12 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20458,
+    "name": "Veripel SR",
+    "ingredient": "Mebeverine Hydrochloride",
+    "strength": "200 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 9.03
+  },
+  {
+    "id": 20459,
+    "name": "Verimet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 4.02
+  },
+  {
+    "id": 20460,
+    "name": "Verimet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 20461,
+    "name": "Verigold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 20462,
+    "name": "Verigat",
+    "ingredient": "Vericiguat",
+    "strength": "10 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 100.0
+  },
+  {
+    "id": 20463,
+    "name": "Verigat",
+    "ingredient": "Vericiguat",
+    "strength": "5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 80.0
+  },
+  {
+    "id": 20464,
+    "name": "Verigat",
+    "ingredient": "Vericiguat",
+    "strength": "2.5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 20465,
+    "name": "Verigan",
+    "ingredient": "Favipiravir",
+    "strength": "200 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 200.0
+  },
+  {
+    "id": 20466,
+    "name": "Verifen SR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 20467,
+    "name": "Verifen SR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20468,
+    "name": "Veridom",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20469,
+    "name": "Veridipin Plus",
+    "ingredient": "Amlodipine Besilate + Atenolol",
+    "strength": "5 mg+25 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 5.01
+  },
+  {
+    "id": 20470,
+    "name": "Veridipin Plus",
+    "ingredient": "Amlodipine Besilate + Atenolol",
+    "strength": "5 mg+50 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 6.01
+  },
+  {
+    "id": 20471,
+    "name": "Veridipin",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "5 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 5.01
+  },
+  {
+    "id": 20472,
+    "name": "Veridipin",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "10 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 20473,
+    "name": "Veridin",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 2.53
+  },
+  {
+    "id": 20474,
+    "name": "Vericox",
+    "ingredient": "Etoricoxib",
+    "strength": "120 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 20475,
+    "name": "Vericox",
+    "ingredient": "Etoricoxib",
+    "strength": "90 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 20476,
+    "name": "Vericox",
+    "ingredient": "Etoricoxib",
+    "strength": "60 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 20477,
+    "name": "Vertex",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "2 gm/vial",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20478,
+    "name": "Vertex",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20479,
+    "name": "Vertex",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20480,
+    "name": "Vertex",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "250 mg/vial",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20481,
+    "name": "Versil",
+    "ingredient": "Perindopril Arginine",
+    "strength": "4 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 12.09
+  },
+  {
+    "id": 20482,
+    "name": "Versal",
+    "ingredient": "Esomeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20483,
+    "name": "Versal",
+    "ingredient": "Esomeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20484,
+    "name": "Verospiron Plus",
+    "ingredient": "Furosemide + Spironolactone",
+    "strength": "20 mg+50 mg",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 5.01
+  },
+  {
+    "id": 20485,
+    "name": "Verospiron",
+    "ingredient": "Spironolactone",
+    "strength": "25 mg",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 5.01
+  },
+  {
+    "id": 20486,
+    "name": "Verorab",
+    "ingredient": "Rabies Vaccine",
+    "strength": "2.5 IU/ml",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20487,
+    "name": "Veronem",
+    "ingredient": "Meropenem Trihydrate",
+    "strength": "1 gm/vial",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20488,
+    "name": "Vertinor",
+    "ingredient": "Betahistine Dihydrochloride",
+    "strength": "16 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20489,
+    "name": "Vertinor",
+    "ingredient": "Betahistine Dihydrochloride",
+    "strength": "8 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20490,
+    "name": "Vertina-DX",
+    "ingredient": "Pyridoxine Hydrochloride + Doxylamine Succinate",
+    "strength": "20 mg+20 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 20491,
+    "name": "Vertina-D",
+    "ingredient": "Pyridoxine Hydrochloride + Doxylamine Succinate",
+    "strength": "10 mg+10 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20492,
+    "name": "Vertina Plus",
+    "ingredient": "Meclizine + Pyridoxine",
+    "strength": "25 mg+50 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 20493,
+    "name": "Vertigan",
+    "ingredient": "Prochlorperazine Maleate",
+    "strength": "5 mg",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 0.4
+  },
+  {
+    "id": 20494,
+    "name": "Vertig",
+    "ingredient": "Flunarizine",
+    "strength": "10 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20495,
+    "name": "Vertig",
+    "ingredient": "Flunarizine",
+    "strength": "5 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 20496,
+    "name": "Vertex",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20497,
+    "name": "Vertex",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "250 mg/vial",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20498,
+    "name": "Vertex",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20499,
+    "name": "Veronem",
+    "ingredient": "Meropenem Trihydrate",
+    "strength": "500 mg/vial",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20500,
+    "name": "Veron",
+    "ingredient": "Mebeverine Hydrochloride",
+    "strength": "135 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 6.08
+  },
+  {
+    "id": 20501,
+    "name": "Vermizol",
+    "ingredient": "Mebendazole",
+    "strength": "100 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.74
+  },
+  {
+    "id": 20502,
+    "name": "Vermin-DS",
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 20503,
+    "name": "Vermikil",
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 3.53
+  },
+  {
+    "id": 20504,
+    "name": "Vermikil",
+    "ingredient": "Albendazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20505,
+    "name": "Vermid",
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20506,
+    "name": "Vermicom",
+    "ingredient": "Levamisole",
+    "strength": "40 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20507,
+    "name": "Viagrex",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Premier Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 20508,
+    "name": "Viagrazen",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 20509,
+    "name": "Viagrazen",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "100 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 20510,
+    "name": "Vgard",
+    "ingredient": "Vitamin B6, B9 & B12",
+    "strength": "25 mg+2.5 mg+1 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 4.03
+  },
+  {
+    "id": 20511,
+    "name": "Vexotil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 45.13
+  },
+  {
+    "id": 20512,
+    "name": "Vexotil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20513,
+    "name": "Vexotil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 25.08
+  },
+  {
+    "id": 20514,
+    "name": "Vestar MR",
+    "ingredient": "Trimetazidine Dihydrochloride",
+    "strength": "35 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20515,
+    "name": "Vesotan",
+    "ingredient": "Candesartan Cilexetil",
+    "strength": "16 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 11.03
+  },
+  {
+    "id": 20516,
+    "name": "Vesotan",
+    "ingredient": "Candesartan Cilexetil",
+    "strength": "8 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 20517,
+    "name": "Vesol-N",
+    "ingredient": "Clobetasol Propionate + Neomycin Sulphate + Nystatin",
+    "strength": "(0.5 mg+5 mg+1 Lac IU)/gm",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20518,
+    "name": "Vesodil",
+    "ingredient": "Carvedilol",
+    "strength": "25 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 20519,
+    "name": "Vibose",
+    "ingredient": "Voglibose",
+    "strength": "300 mcg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20520,
+    "name": "Vibose",
+    "ingredient": "Voglibose",
+    "strength": "200 mcg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20521,
+    "name": "Viax",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "100 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 20522,
+    "name": "Viax",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 20523,
+    "name": "Viamax",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "100 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 20524,
+    "name": "Viamax",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "50 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 20525,
+    "name": "Viamax",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "25 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20526,
+    "name": "Vesodil",
+    "ingredient": "Carvedilol",
+    "strength": "12.5 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 20527,
+    "name": "Vesodil",
+    "ingredient": "Carvedilol",
+    "strength": "6.25 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 20528,
+    "name": "Vesocal Plus",
+    "ingredient": "Amlodipine Besilate + Atenolol",
+    "strength": "5 mg+50 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 20529,
+    "name": "Vesocal",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "10 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 20530,
+    "name": "Vesocal",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "5 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 20531,
+    "name": "Veslac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Reliance Pharmaceuticals Ltd.",
+    "unitPrice": 10.3
+  },
+  {
+    "id": 20532,
+    "name": "Vesinac",
+    "ingredient": "Solifenacin Succinate",
+    "strength": "10 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 20533,
+    "name": "Vesinac",
+    "ingredient": "Solifenacin Succinate",
+    "strength": "5 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 20534,
+    "name": "Veserc",
+    "ingredient": "Betahistine Dihydrochloride",
+    "strength": "16 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20535,
+    "name": "Veserc",
+    "ingredient": "Betahistine Dihydrochloride",
+    "strength": "8 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20536,
+    "name": "Vesanoid",
+    "ingredient": "Tretinoin (Oral)",
+    "strength": "10 mg",
+    "manufacturer": "Chepla Pharm-Gmbh",
+    "unitPrice": 230.92
+  },
+  {
+    "id": 20537,
+    "name": "Viera",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20538,
+    "name": "Viera",
+    "ingredient": "Voriconazole",
+    "strength": "50 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20539,
+    "name": "Viera",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20540,
+    "name": "Vidox",
+    "ingredient": "Doxycycline Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20541,
+    "name": "Vidalin Silver",
+    "ingredient": "Multivitamin & Multimineral [A-Z silver preparation]",
+    "strength": NaN,
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 20542,
+    "name": "Vidalin N",
+    "ingredient": "Multivitamin & Normal Saline",
+    "strength": NaN,
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20543,
+    "name": "Vidalin Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 20544,
+    "name": "Vidalin D",
+    "ingredient": "Multivitamin & 5% Dextrose",
+    "strength": NaN,
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20545,
+    "name": "Vidalin",
+    "ingredient": "Multivitamin [Injection]",
+    "strength": NaN,
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20546,
+    "name": "Vida Plus",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+850 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 24.0
+  },
+  {
+    "id": 20547,
+    "name": "Vida Plus",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+500 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 20548,
+    "name": "Vida",
+    "ingredient": "Vildagliptin",
+    "strength": "50 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20549,
+    "name": "Victoza",
+    "ingredient": "Liraglutide",
+    "strength": "6 mg/ml",
+    "manufacturer": "Novo Nordisk Pharma (Pvt.) Ltd",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20550,
+    "name": "Vifas",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "180 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20551,
+    "name": "Vifas",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "120 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20552,
+    "name": "Vifas",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "60 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20553,
+    "name": "Viewgut",
+    "ingredient": "Barium Sulfate",
+    "strength": "150 gm",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20554,
+    "name": "Viev",
+    "ingredient": "Tadalafil",
+    "strength": "20 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 60.18
+  },
+  {
+    "id": 20555,
+    "name": "Viev",
+    "ingredient": "Tadalafil",
+    "strength": "10 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 35.11
+  },
+  {
+    "id": 20556,
+    "name": "Victorin",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "20 mg/ml",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20557,
+    "name": "Victorin",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "40 mg/5 ml",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20558,
+    "name": "Victorin",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "200 mg",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 20559,
+    "name": "Vicon-Z",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20560,
+    "name": "Vicon-M",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 1.65
+  },
+  {
+    "id": 20561,
+    "name": "Vicon",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20562,
+    "name": "Vicon",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.51
+  },
+  {
+    "id": 20563,
+    "name": "Vicard",
+    "ingredient": "Vitamin B6, B9 & B12",
+    "strength": "25 mg+2.5 mg+1 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20564,
+    "name": "VIC",
+    "ingredient": "Iron + Folic acid + Vitamin B complex + Vitamin C",
+    "strength": NaN,
+    "manufacturer": "Decent Pharma Laboratories Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20565,
+    "name": "Vibrenta",
+    "ingredient": "Insulin Glargine [rDNA]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20566,
+    "name": "Vibrenta",
+    "ingredient": "Insulin Glargine [rDNA]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20567,
+    "name": "Vildagil-M",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+850 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 22.07
+  },
+  {
+    "id": 20568,
+    "name": "Vildagil-M",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+500 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 20.07
+  },
+  {
+    "id": 20569,
+    "name": "Vildagil",
+    "ingredient": "Vildagliptin",
+    "strength": "50 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 18.04
+  },
+  {
+    "id": 20570,
+    "name": "Vilazon",
+    "ingredient": "Vilazodone Hydrochloride",
+    "strength": "20 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 20571,
+    "name": "Vilazon",
+    "ingredient": "Vilazodone Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 20572,
+    "name": "Vilaptin",
+    "ingredient": "Vildagliptin",
+    "strength": "50 mg",
+    "manufacturer": "United Pharmaceuticals Ltd.",
+    "unitPrice": 20.08
+  },
+  {
+    "id": 20573,
+    "name": "Vilanti",
+    "ingredient": "Vilanterol Trifenatate + Fluticasone Furoate",
+    "strength": "25 mcg+200 mcg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 20574,
+    "name": "Vilanti",
+    "ingredient": "Vilanterol Trifenatate + Fluticasone Furoate",
+    "strength": "25 mcg+100 mcg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 20575,
+    "name": "Vigotrum Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 20576,
+    "name": "Vigosol",
+    "ingredient": "Amino Acid + D-Sorbitol + Electrolytes",
+    "strength": "5%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20577,
+    "name": "Vigorex",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "100 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 50.15
+  },
+  {
+    "id": 20578,
+    "name": "Vigorex",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 30.1
+  },
+  {
+    "id": 20579,
+    "name": "Vigorex",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "25 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 20.06
+  },
+  {
+    "id": 20580,
+    "name": "Vigor-M",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Hallmark Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 20581,
+    "name": "Vildaglip M",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+850 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 20582,
+    "name": "Vildaglip M",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+500 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 20583,
+    "name": "Vildaglip",
+    "ingredient": "Vildagliptin",
+    "strength": "50 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 20584,
+    "name": "Vigor-B",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Hallmark Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20585,
+    "name": "Vigor-B",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Hallmark Pharmaceuticals Ltd.",
+    "unitPrice": 0.44
+  },
+  {
+    "id": 20586,
+    "name": "Vigor Ace",
+    "ingredient": "Betacarotene + Vitamin C + Vitamin E",
+    "strength": "6 mg+200 mg+50 mg",
+    "manufacturer": "Hallmark Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20587,
+    "name": "Vigor",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Hallmark Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 20588,
+    "name": "Viglita",
+    "ingredient": "Vildagliptin",
+    "strength": "50 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 20589,
+    "name": "Viglimet",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+850 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20590,
+    "name": "Viglimet",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+500 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 20591,
+    "name": "Vigil",
+    "ingredient": "Metronidazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Salton Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20592,
+    "name": "Vigil",
+    "ingredient": "Metronidazole",
+    "strength": "400 mg",
+    "manufacturer": "Salton Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 20593,
+    "name": "Vigatin",
+    "ingredient": "Vildagliptin",
+    "strength": "50 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20594,
+    "name": "Vigamet",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+500 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20595,
+    "name": "Vigamet",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+850 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 20596,
+    "name": "Vifas",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "30 mg/5 ml",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20597,
+    "name": "Vinzam",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20598,
+    "name": "Vinzam",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 20599,
+    "name": "Vinton",
+    "ingredient": "Vinpocetine",
+    "strength": "5 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 20600,
+    "name": "Vinstin",
+    "ingredient": "Vincristine Sulfate",
+    "strength": "2 mg/vial",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20601,
+    "name": "Vinsetine",
+    "ingredient": "Vinpocetine",
+    "strength": "5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 20602,
+    "name": "Vinpoton",
+    "ingredient": "Vinpocetine",
+    "strength": "5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 4.01
+  },
+  {
+    "id": 20603,
+    "name": "Vinorelbine SANDOZ",
+    "ingredient": "Vinorelbine Tartrate",
+    "strength": "10 mg/ml",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20604,
+    "name": "Vinorelbine Axios",
+    "ingredient": "Vinorelbine Tartrate",
+    "strength": "10 mg/ml",
+    "manufacturer": "BOTS Pvt. Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20605,
+    "name": "Vinorel",
+    "ingredient": "Vinorelbine Tartrate",
+    "strength": "10 mg/ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20606,
+    "name": "Vincrist",
+    "ingredient": "Vincristine Sulfate",
+    "strength": "2 mg/vail",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20607,
+    "name": "Vincrist",
+    "ingredient": "Vincristine Sulfate",
+    "strength": "1 mg/vail",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20608,
+    "name": "Vincet",
+    "ingredient": "Vinpocetine",
+    "strength": "5 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 20609,
+    "name": "Vinblastin",
+    "ingredient": "Vinblastine Sulfate",
+    "strength": "10 mg/10 ml",
+    "manufacturer": "City Overseas Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20610,
+    "name": "Vinap",
+    "ingredient": "Naproxen Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 20611,
+    "name": "Vimin Plus",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 20612,
+    "name": "Viola",
+    "ingredient": "Benzyl Benzoate",
+    "strength": "1.25 gm/5 ml",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20613,
+    "name": "Viola",
+    "ingredient": "Gentian Violet",
+    "strength": "2%",
+    "manufacturer": "Kawsar Chemicals",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20614,
+    "name": "Viola",
+    "ingredient": "Gentian Violet",
+    "strength": "1%",
+    "manufacturer": "Kawsar Chemicals",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20615,
+    "name": "Viodin",
+    "ingredient": "Povidone Iodine",
+    "strength": "1% w/v",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20616,
+    "name": "Viodin",
+    "ingredient": "Povidone Iodine",
+    "strength": "5% w/w",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20617,
+    "name": "Viodin",
+    "ingredient": "Povidone Iodine",
+    "strength": "10% w/v",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20618,
+    "name": "Vilip",
+    "ingredient": "Vildagliptin",
+    "strength": "50 mg",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 19.0
+  },
+  {
+    "id": 20619,
+    "name": "Vilet B",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Bengal drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20620,
+    "name": "Vilet B",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Bengal drugs Ltd.",
+    "unitPrice": 0.44
+  },
+  {
+    "id": 20621,
+    "name": "Vildus",
+    "ingredient": "Vildagliptin",
+    "strength": "50 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20622,
+    "name": "Vildapin Plus",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+850 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 21.0
+  },
+  {
+    "id": 20623,
+    "name": "Vildapin Plus",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+500 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 19.0
+  },
+  {
+    "id": 20624,
+    "name": "Vildapin",
+    "ingredient": "Vildagliptin",
+    "strength": "50 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 15.04
+  },
+  {
+    "id": 20625,
+    "name": "Vildamet",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+850 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 23.0
+  },
+  {
+    "id": 20626,
+    "name": "Vildamet",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+500 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 22.06
+  },
+  {
+    "id": 20627,
+    "name": "Vironil",
+    "ingredient": "Tenofovir Disoproxil Fumarate",
+    "strength": "245 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 95.0
+  },
+  {
+    "id": 20628,
+    "name": "Vironex",
+    "ingredient": "Entecavir",
+    "strength": "0.5 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 48.0
+  },
+  {
+    "id": 20629,
+    "name": "Virodacla",
+    "ingredient": "Daclatasvir",
+    "strength": "60 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 400.0
+  },
+  {
+    "id": 20630,
+    "name": "Virobion",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20631,
+    "name": "Virlon Plus",
+    "ingredient": "Amlodipine Besilate + Atenolol",
+    "strength": "5 mg+50 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 20632,
+    "name": "Virlon",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "5 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 20633,
+    "name": "Virine",
+    "ingredient": "Acyclovir (Ophthalmic)",
+    "strength": "3%",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20634,
+    "name": "Virgo's Orsaline",
+    "ingredient": "Oral Rehydration Salt [Powder]",
+    "strength": "13.95 gm",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 4.58
+  },
+  {
+    "id": 20635,
+    "name": "Virflox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "750 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 20636,
+    "name": "Virflox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20637,
+    "name": "Virflox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 20638,
+    "name": "Virenta",
+    "ingredient": "Entecavir",
+    "strength": "0.5 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 48.0
+  },
+  {
+    "id": 20639,
+    "name": "Virdon",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20640,
+    "name": "Virdon",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20641,
+    "name": "Virdin",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20642,
+    "name": "Vircet",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20643,
+    "name": "Virux",
+    "ingredient": "Acyclovir (Oral)",
+    "strength": "200 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 14.1
+  },
+  {
+    "id": 20644,
+    "name": "Virux",
+    "ingredient": "Acyclovir (Oral)",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20645,
+    "name": "Virux",
+    "ingredient": "Acyclovir (Injection)",
+    "strength": "500 mg/vial",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20646,
+    "name": "Virupos",
+    "ingredient": "Acyclovir (Ophthalmic)",
+    "strength": "3%",
+    "manufacturer": "ZAS Corporation",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20647,
+    "name": "Virunil",
+    "ingredient": "Acyclovir (Injection)",
+    "strength": "500 mg/vial",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20648,
+    "name": "Virunil",
+    "ingredient": "Acyclovir (Injection)",
+    "strength": "250 mg/vial",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20649,
+    "name": "Viroxi",
+    "ingredient": "Acyclovir (Oral)",
+    "strength": "200 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 20650,
+    "name": "Vircet",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 20651,
+    "name": "Viraflu",
+    "ingredient": "Favipiravir",
+    "strength": "200 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 200.0
+  },
+  {
+    "id": 20652,
+    "name": "Viracin",
+    "ingredient": "Ribavirin",
+    "strength": "200 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 20653,
+    "name": "VIR",
+    "ingredient": "Entecavir",
+    "strength": "0.5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 48.14
+  },
+  {
+    "id": 20654,
+    "name": "Viptin Plus",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+850 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 22.06
+  },
+  {
+    "id": 20655,
+    "name": "Viptin Plus",
+    "ingredient": "Vildagliptin + Metformin Hydrochloride",
+    "strength": "50 mg+500 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 21.06
+  },
+  {
+    "id": 20656,
+    "name": "Viptin",
+    "ingredient": "Vildagliptin",
+    "strength": "50 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 20.06
+  },
+  {
+    "id": 20657,
+    "name": "Viscotin",
+    "ingredient": "Acetylcysteine",
+    "strength": "600 mg/3 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20658,
+    "name": "Viscotin",
+    "ingredient": "Acetylcysteine",
+    "strength": "600 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20659,
+    "name": "Viscotin",
+    "ingredient": "Acetylcysteine",
+    "strength": "200 mg/sachet",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20660,
+    "name": "Viscotin",
+    "ingredient": "Acetylcysteine",
+    "strength": "100 mg/sachet",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20661,
+    "name": "Viscon",
+    "ingredient": "Methyl Salicylate + Menthol",
+    "strength": "30%+8%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20662,
+    "name": "Viscon",
+    "ingredient": "Methyl Salicylate + Menthol",
+    "strength": "15%+10%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20663,
+    "name": "Viscogel",
+    "ingredient": "Hydroxypropyl Methylcellulose",
+    "strength": "2%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20664,
+    "name": "Viscocid",
+    "ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "strength": "500 mg+100 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20665,
+    "name": "Viscocid",
+    "ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "strength": "(500 mg+100 mg)/5 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20666,
+    "name": "Visceralgine",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "5 mg/2 ml",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20667,
+    "name": "Visceralgine",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "50 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 8.27
+  },
+  {
+    "id": 20668,
+    "name": "Visceral",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "5 mg/2 ml",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20669,
+    "name": "Visceral",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "50 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20670,
+    "name": "Viscer",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "5 mg/2 ml",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20671,
+    "name": "Viscer",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "50 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 3.48
+  },
+  {
+    "id": 20672,
+    "name": "Visarin",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "5 mg/2 ml",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20673,
+    "name": "Visetil",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "50 mg",
+    "manufacturer": "Premier Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20674,
+    "name": "Viset",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "5 mg/2 ml",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20675,
+    "name": "Viset",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20676,
+    "name": "Viset",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "50 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20677,
+    "name": "Visegin",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "50 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20678,
+    "name": "Visarin",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20679,
+    "name": "Visarin",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "50 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20680,
+    "name": "Visalex",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "50 mg",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20681,
+    "name": "Vis-A",
+    "ingredient": "Vitamin A",
+    "strength": "50000 IU",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 1.9
+  },
+  {
+    "id": 20682,
+    "name": "Virzith",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20683,
+    "name": "Virzith",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 20684,
+    "name": "Virux-HC",
+    "ingredient": "Acyclovir + Hydrocortisone",
+    "strength": "5%+1%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20685,
+    "name": "Virux",
+    "ingredient": "Acyclovir (Topical)",
+    "strength": "5% w/w",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20686,
+    "name": "Virux",
+    "ingredient": "Acyclovir (Oral)",
+    "strength": "400 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 22.14
+  },
+  {
+    "id": 20687,
+    "name": "Visudyne",
+    "ingredient": "Verteporfin",
+    "strength": "2 mg/ml",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20688,
+    "name": "Vistarin",
+    "ingredient": "Enoxaparin Sodium",
+    "strength": "2000 Anti-Xa IU/0.2 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20689,
+    "name": "Vistarin",
+    "ingredient": "Enoxaparin Sodium",
+    "strength": "8000 Anti-Xa IU/0.8 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20690,
+    "name": "Vistarin",
+    "ingredient": "Enoxaparin Sodium",
+    "strength": "6000 Anti-Xa IU/0.6 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20691,
+    "name": "Vistarin",
+    "ingredient": "Enoxaparin Sodium",
+    "strength": "4000 Anti-Xa IU/0.4 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20692,
+    "name": "Vista",
+    "ingredient": "Ofloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20693,
+    "name": "Visral",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "20 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20694,
+    "name": "Visral",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "50 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 20695,
+    "name": "Visral",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20696,
+    "name": "Visral",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "5 mg/2 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20697,
+    "name": "Vispazin",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20698,
+    "name": "Vispazin",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "5 mg/2 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20699,
+    "name": "Vispazin",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "50 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20700,
+    "name": "Visovit",
+    "ingredient": "Vitamin C, Vitamin E, Lutein, Copper & Zinc",
+    "strength": NaN,
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20701,
+    "name": "Visonium",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "5 mg/2 ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20702,
+    "name": "Visonium",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "50 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20703,
+    "name": "Vita-1",
+    "ingredient": "Thiamine Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.73
+  },
+  {
+    "id": 20704,
+    "name": "Vita Seas",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20705,
+    "name": "Vita AZ Silver",
+    "ingredient": "Multivitamin & Multimineral [A-Z silver preparation]",
+    "strength": NaN,
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 20706,
+    "name": "Vita AZ Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 7.5
+  },
+  {
+    "id": 20707,
+    "name": "Visomox D",
+    "ingredient": "Moxifloxacin Hydrochloride + Dexamethasone",
+    "strength": "0.5%+0.1%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20708,
+    "name": "Visomox",
+    "ingredient": "Moxifloxacin Hydrochloride (Tablet)",
+    "strength": "400 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 20709,
+    "name": "Visomox",
+    "ingredient": "Moxifloxacin Hydrochloride (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20710,
+    "name": "Visnor",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "5 mg/2 ml",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20711,
+    "name": "Visnor",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "50 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 20712,
+    "name": "Visnil",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20713,
+    "name": "Visnil",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "50 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 4.01
+  },
+  {
+    "id": 20714,
+    "name": "Visitear",
+    "ingredient": "Glycerol + Hypromellose + Polyethylene Glycol 400",
+    "strength": "0.2%+0.36%+1%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20715,
+    "name": "Visin",
+    "ingredient": "Glycerol + Hypromellose + Polyethylene Glycol 400",
+    "strength": "0.2%+0.36%+1%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20716,
+    "name": "Visi Blue",
+    "ingredient": "Trypan Blue",
+    "strength": "0.06%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20717,
+    "name": "Vitacon",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20718,
+    "name": "Vitachild",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20719,
+    "name": "Vitace",
+    "ingredient": "Betacarotene + Vitamin C + Vitamin E",
+    "strength": "6 mg+200 mg+50 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20720,
+    "name": "Vitacare",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Marksman Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20721,
+    "name": "Vitabion",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20722,
+    "name": "Vitabion",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "(100 mg+100 mg+1 mg)/3 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20723,
+    "name": "Vita-Z",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20724,
+    "name": "Vita-Silver",
+    "ingredient": "Multivitamin & Multimineral [A-Z silver preparation]",
+    "strength": NaN,
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20725,
+    "name": "Vita-One",
+    "ingredient": "Thiamine Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.73
+  },
+  {
+    "id": 20726,
+    "name": "Vita-M",
+    "ingredient": "Multivitamin [Pediatric preparation]",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20727,
+    "name": "Vita-Heart",
+    "ingredient": "Vitamin B6, B9 & B12",
+    "strength": "25 mg+2.5 mg+1 mg",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20728,
+    "name": "Vita-Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20729,
+    "name": "Vita-D3",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "200000 IU/ml",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20730,
+    "name": "Vita-D3",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "40000 IU",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 20731,
+    "name": "Vita-D3",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "20000 IU",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20732,
+    "name": "Vita-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "40000 IU",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 20733,
+    "name": "Vital-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "1000 IU",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20734,
+    "name": "Vital-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "200 IU/ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20735,
+    "name": "Vital-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "800 IU",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 20736,
+    "name": "Vital-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "40000 IU",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 20737,
+    "name": "Vital-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "20000 IU",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20738,
+    "name": "Vital-C",
+    "ingredient": "Vitamin C [Ascorbic acid]",
+    "strength": "250 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 1.9
+  },
+  {
+    "id": 20739,
+    "name": "Vital E+C",
+    "ingredient": "Vitamin C + Vitamin E",
+    "strength": "250 mg+200 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 20740,
+    "name": "Vitagrow",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20741,
+    "name": "Vitaforce-S",
+    "ingredient": "Super antioxidant [vitamins & minerals]",
+    "strength": NaN,
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 4.02
+  },
+  {
+    "id": 20742,
+    "name": "Vitaforce",
+    "ingredient": "Betacarotene + Vitamin C + Vitamin E",
+    "strength": "6 mg+200 mg+50 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20743,
+    "name": "Vitafol",
+    "ingredient": "Sodium Succinate + Cytochrome C + Adenosine + Nicotinamide",
+    "strength": NaN,
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20744,
+    "name": "Vitaflower-Z",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20745,
+    "name": "Vita-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "2000 IU",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 20746,
+    "name": "Vita-C",
+    "ingredient": "Vitamin C [Ascorbic acid]",
+    "strength": "250 mg",
+    "manufacturer": "Central Pharmaceuticals Ltd.",
+    "unitPrice": 1.3
+  },
+  {
+    "id": 20747,
+    "name": "Vitcod",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20748,
+    "name": "Vitazin",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20749,
+    "name": "Vitatab",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 0.4
+  },
+  {
+    "id": 20750,
+    "name": "Vitasil M",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 20751,
+    "name": "Vitasil B",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20752,
+    "name": "Vitasil B",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 0.44
+  },
+  {
+    "id": 20753,
+    "name": "Vitared",
+    "ingredient": "Vitamin C, Vitamin E, Lutein, Copper & Zinc",
+    "strength": NaN,
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20754,
+    "name": "Vitaplus",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 1.8
+  },
+  {
+    "id": 20755,
+    "name": "Vitaplus",
+    "ingredient": "Multivitamin [Adult preparation]",
+    "strength": NaN,
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 1.8
+  },
+  {
+    "id": 20756,
+    "name": "Vitaplex-Z",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20757,
+    "name": "Vitaplex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20758,
+    "name": "Vitaplex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 0.51
+  },
+  {
+    "id": 20759,
+    "name": "Vitan Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20760,
+    "name": "Vitan",
+    "ingredient": "Multivitamin & Multimineral [A-Z silver preparation]",
+    "strength": NaN,
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 20761,
+    "name": "Vitamom",
+    "ingredient": "Iron + Folic Acid + Vitamin B Complex + Vitamine C + Zinc Sulfate",
+    "strength": NaN,
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 20762,
+    "name": "Vitaminz",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 6.04
+  },
+  {
+    "id": 20763,
+    "name": "Vitex Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 5.52
+  },
+  {
+    "id": 20764,
+    "name": "Vitex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20765,
+    "name": "Vitex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20766,
+    "name": "Vitex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 0.53
+  },
+  {
+    "id": 20767,
+    "name": "Vitamin B12",
+    "ingredient": "Cyanocobalamin",
+    "strength": "1 mg/ml",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20768,
+    "name": "Vitalgin",
+    "ingredient": "Multivitamin & Multimineral [A-Z syrup preparation]",
+    "strength": NaN,
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20769,
+    "name": "Vitalex-M",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Supreme Pharmaceutical Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 20770,
+    "name": "Vitalex Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Supreme Pharmaceutical Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20771,
+    "name": "Vitalex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Supreme Pharmaceutical Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20772,
+    "name": "Vitalens",
+    "ingredient": "Sodium Succinate + Cytochrome C + Adenosine + Nicotinamide",
+    "strength": NaN,
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20773,
+    "name": "Vitalasta",
+    "ingredient": "Astaxanthin",
+    "strength": "4 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 20774,
+    "name": "Vitalasta",
+    "ingredient": "Astaxanthin",
+    "strength": "2 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 20775,
+    "name": "Vital-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "10000 IU/ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20776,
+    "name": "Vital-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "2000 IU",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20777,
+    "name": "Vivori",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 100.0
+  },
+  {
+    "id": 20778,
+    "name": "Vivori",
+    "ingredient": "Voriconazole",
+    "strength": "50 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 20779,
+    "name": "Vivis",
+    "ingredient": "Vitamin C, Vitamin E, Lutein, Copper & Zinc",
+    "strength": NaN,
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20780,
+    "name": "Vivicit",
+    "ingredient": "Citicoline Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 20781,
+    "name": "Vivanta",
+    "ingredient": "Sacubitril + Valsartan",
+    "strength": "97 mg+103 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 120.0
+  },
+  {
+    "id": 20782,
+    "name": "Vivanta",
+    "ingredient": "Sacubitril + Valsartan",
+    "strength": "49 mg+51 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 80.0
+  },
+  {
+    "id": 20783,
+    "name": "Vivanta",
+    "ingredient": "Sacubitril + Valsartan",
+    "strength": "24 mg+26 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 20784,
+    "name": "Vitsa",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Marker Pharma Ltd.",
+    "unitPrice": 0.49
+  },
+  {
+    "id": 20785,
+    "name": "Vitrum Silver",
+    "ingredient": "Multivitamin & Multimineral [A-Z silver preparation]",
+    "strength": NaN,
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 20786,
+    "name": "Vitrum Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 20787,
+    "name": "Vitrocin",
+    "ingredient": "Doxycycline Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20788,
+    "name": "Vitoxi-3",
+    "ingredient": "Betacarotene + Vitamin C + Vitamin E",
+    "strength": "6 mg+200 mg+50 mg",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 20789,
+    "name": "Vitora Mom",
+    "ingredient": "Multivitamin & Multimineral [For nursing mother]",
+    "strength": NaN,
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20790,
+    "name": "Vitora Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20791,
+    "name": "Vitora",
+    "ingredient": "Multivitamin & Multimineral [A-Z syrup preparation]",
+    "strength": NaN,
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20792,
+    "name": "Vitonic",
+    "ingredient": "Iron Polymaltose Complex + Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20793,
+    "name": "Vizicon",
+    "ingredient": "Iron + Folic Acid + Vitamin B Complex + Vitamine C + Zinc Sulfate",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 3.51
+  },
+  {
+    "id": 20794,
+    "name": "Viton-Z",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20795,
+    "name": "Viton-Z",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20796,
+    "name": "Viton-M",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 1.8
+  },
+  {
+    "id": 20797,
+    "name": "Viton-EC",
+    "ingredient": "Vitamin C + Vitamin E",
+    "strength": "250 mg+200 mg",
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 20798,
+    "name": "Viton",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 0.69
+  },
+  {
+    "id": 20799,
+    "name": "Viton",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20800,
+    "name": "Vitocal D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "600 mg+400 IU",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 20801,
+    "name": "VITIX",
+    "ingredient": "vitamins [C, E, B9 and B12] and minerals [Selenium, Copper and Zinc]",
+    "strength": NaN,
+    "manufacturer": "ACM laboratoire dermatologique",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 20802,
+    "name": "Vitilimus",
+    "ingredient": "Tacrolimus (Topical)",
+    "strength": "0.03%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20803,
+    "name": "Vitilimus",
+    "ingredient": "Tacrolimus (Topical)",
+    "strength": "0.10%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20804,
+    "name": "Vitilen",
+    "ingredient": "Methoxsalen",
+    "strength": "10 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20805,
+    "name": "Vitilen",
+    "ingredient": "Methoxsalen",
+    "strength": "1%",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20806,
+    "name": "Vitex-M",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 1.49
+  },
+  {
+    "id": 20807,
+    "name": "Voltalin SR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "75 mg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 11.03
+  },
+  {
+    "id": 20808,
+    "name": "Voltalin Forte",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "50 mg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 8.5
+  },
+  {
+    "id": 20809,
+    "name": "Voltalin D",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "50 mg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 8.02
+  },
+  {
+    "id": 20810,
+    "name": "Voltalin",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "25 mg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 20811,
+    "name": "Voltalin",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "50 mg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 58.5
+  },
+  {
+    "id": 20812,
+    "name": "Voltalin",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "12.5 mg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 31.0
+  },
+  {
+    "id": 20813,
+    "name": "Voltalin",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "25 mg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 20814,
+    "name": "Voltagel",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "1% w/w",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20815,
+    "name": "Voltafen",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "1% w/w",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20816,
+    "name": "Volta Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Amulet Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20817,
+    "name": "Volpro 50",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "50 mg",
+    "manufacturer": "Mystic Pharmaceuticals Ltd.",
+    "unitPrice": 0.8
+  },
+  {
+    "id": 20818,
+    "name": "Volog",
+    "ingredient": "Halcinonide",
+    "strength": "0.10%",
+    "manufacturer": "Bristol Myers Squibb",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20819,
+    "name": "Volmax SR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20820,
+    "name": "VOLINAC",
+    "ingredient": "Diclofenac Sodium + Methyl Salicylate + Linseed Oil + Menthol",
+    "strength": "1% w/w",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20821,
+    "name": "Voligel",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "1% w/w",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20822,
+    "name": "Volifen",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "1% v/v",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20823,
+    "name": "Voltid",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "50 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.6
+  },
+  {
+    "id": 20824,
+    "name": "Voltarol",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "75 mg/3 ml",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20825,
+    "name": "Voltaren",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "75 mg/3 ml",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20826,
+    "name": "Voltalin SR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 20827,
+    "name": "Volibo",
+    "ingredient": "Voglibose",
+    "strength": "300 mcg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20828,
+    "name": "Volibo",
+    "ingredient": "Voglibose",
+    "strength": "200 mcg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20829,
+    "name": "Volfenac",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "S.N. Pharmaceutical Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20830,
+    "name": "Volcan SR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 20831,
+    "name": "Volcan",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "50 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.8
+  },
+  {
+    "id": 20832,
+    "name": "Vocet",
+    "ingredient": "Levocetirizine Dihydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20833,
+    "name": "VN",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Reliance Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 20834,
+    "name": "VM Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20835,
+    "name": "Vizinc",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20836,
+    "name": "Vizicon Gold",
+    "ingredient": "Iron Polymaltose Complex + Folic Acid + Zinc + Vitamin B-Complex",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 20837,
+    "name": "Voriderm",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 110.0
+  },
+  {
+    "id": 20838,
+    "name": "Voricon",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20839,
+    "name": "Voricon",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 120.0
+  },
+  {
+    "id": 20840,
+    "name": "Voricon",
+    "ingredient": "Voriconazole",
+    "strength": "50 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 20841,
+    "name": "Vori",
+    "ingredient": "Voriconazole",
+    "strength": "50 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 20842,
+    "name": "Vori",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 100.0
+  },
+  {
+    "id": 20843,
+    "name": "Vonazol",
+    "ingredient": "Voriconazole",
+    "strength": "50 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 20844,
+    "name": "Vonazol",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 120.0
+  },
+  {
+    "id": 20845,
+    "name": "Vomix DR",
+    "ingredient": "Pyridoxine Hydrochloride + Doxylamine Succinate",
+    "strength": "10 mg+10 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20846,
+    "name": "Vomitop",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20847,
+    "name": "Vomitop",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/ml",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20848,
+    "name": "Vomitop",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 20849,
+    "name": "VomitOF",
+    "ingredient": "Ondansetron",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20850,
+    "name": "Vomiset",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20851,
+    "name": "Vomiren",
+    "ingredient": "Palonosetron",
+    "strength": "0.5 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20852,
+    "name": "Vomiren",
+    "ingredient": "Palonosetron",
+    "strength": "0.075 mg/1.5 ml",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20853,
+    "name": "Vorifast",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg/vial",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20854,
+    "name": "Vorifast",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 110.0
+  },
+  {
+    "id": 20855,
+    "name": "Voriderm",
+    "ingredient": "Voriconazole",
+    "strength": "50 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 20856,
+    "name": "Voriderm",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20857,
+    "name": "Vomiren",
+    "ingredient": "Palonosetron",
+    "strength": "0.25 mg/5 ml",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20858,
+    "name": "Vomiren",
+    "ingredient": "Palonosetron",
+    "strength": "0.5 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20859,
+    "name": "Vomino",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20860,
+    "name": "Vomino",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20861,
+    "name": "Vomidyl",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20862,
+    "name": "Vomend",
+    "ingredient": "Aprepitant",
+    "strength": "40 mg",
+    "manufacturer": "Merck",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 20863,
+    "name": "Volulyte",
+    "ingredient": "Hydroxyethyl Starch + Sodium Chloride",
+    "strength": "6%+0.9%",
+    "manufacturer": "Fresenius Kabi",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20864,
+    "name": "Volton TR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20865,
+    "name": "Voltid SR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 3.02
+  },
+  {
+    "id": 20866,
+    "name": "Voltid",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "1% w/w",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20872,
+    "name": "Vurdon SR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 20873,
+    "name": "VT-3",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Decent Pharma Laboratories Ltd.",
+    "unitPrice": 1.88
+  },
+  {
+    "id": 20874,
+    "name": "Vroot",
+    "ingredient": "Betacarotene + Vitamin C + Vitamin E",
+    "strength": "6 mg+200 mg+50 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 2.51
+  },
+  {
+    "id": 20875,
+    "name": "Votrient",
+    "ingredient": "Pazopanib Hydrochloride",
+    "strength": "200 mg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 628.06
+  },
+  {
+    "id": 20876,
+    "name": "Votrient",
+    "ingredient": "Pazopanib Hydrochloride",
+    "strength": "200 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 625.67
+  },
+  {
+    "id": 20877,
+    "name": "Vorizol",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20878,
+    "name": "Vorizol",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 120.0
+  },
+  {
+    "id": 20879,
+    "name": "Vorizol",
+    "ingredient": "Voriconazole",
+    "strength": "50 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 20880,
+    "name": "Voritec",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 120.0
+  },
+  {
+    "id": 20881,
+    "name": "Voritec",
+    "ingredient": "Voriconazole",
+    "strength": "50 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 20882,
+    "name": "Vorinox",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20891,
+    "name": "Vorinox",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 110.0
+  },
+  {
+    "id": 20892,
+    "name": "Vorinox",
+    "ingredient": "Voriconazole",
+    "strength": "50 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 20893,
+    "name": "Vorifend",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20894,
+    "name": "Vorifend",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 120.0
+  },
+  {
+    "id": 20895,
+    "name": "Vorifast",
+    "ingredient": "Voriconazole",
+    "strength": "50 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 20896,
+    "name": "Vorifast",
+    "ingredient": "Voriconazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  }
+]

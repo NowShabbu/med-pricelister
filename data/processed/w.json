@@ -1,0 +1,546 @@
+[
+  {
+    "id": 338,
+    "name": "Womenton",
+    "ingredient": "Dasamularista",
+    "strength": NaN,
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20867,
+    "name": "Washout Ezy",
+    "ingredient": "Isopropyl Alcohol + Hydrogen Peroxide + Glycerol",
+    "strength": "75%+0.125%+1.45%",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20868,
+    "name": "Washout",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20869,
+    "name": "Warin",
+    "ingredient": "Warfarin Sodium",
+    "strength": "2 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20870,
+    "name": "Warin",
+    "ingredient": "Warfarin Sodium",
+    "strength": "5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 20871,
+    "name": "Wandara",
+    "ingredient": "Ertapenem",
+    "strength": "1 gm/vial",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20883,
+    "name": "Waxsol",
+    "ingredient": "Docusate Sodium (Ear drop)",
+    "strength": "0.50%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20884,
+    "name": "Water for injection",
+    "ingredient": "Water for injection",
+    "strength": "10 ml/ampoule",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20885,
+    "name": "Water for injection",
+    "ingredient": "Water for injection",
+    "strength": "5 ml/ampoule",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20886,
+    "name": "Water for injection",
+    "ingredient": "Water for injection",
+    "strength": "10 ml/ampoule",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20887,
+    "name": "Water for injection",
+    "ingredient": "Water for injection",
+    "strength": "10 ml/ampoule",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20888,
+    "name": "Water for injection",
+    "ingredient": "Water for injection",
+    "strength": "5 ml/ampoule",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20889,
+    "name": "Water for Inj.",
+    "ingredient": "Water for injection",
+    "strength": "5 ml/ampoule",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20890,
+    "name": "Washout Gel",
+    "ingredient": "Ethanol + Isopropyl alcohol",
+    "strength": "66%+3.5%",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20897,
+    "name": "Windel",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20898,
+    "name": "Windel",
+    "ingredient": "Salbutamol",
+    "strength": "4 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.34
+  },
+  {
+    "id": 20899,
+    "name": "Windel",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.26
+  },
+  {
+    "id": 20900,
+    "name": "Wincef",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 12.5
+  },
+  {
+    "id": 20901,
+    "name": "Wincef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20902,
+    "name": "Winbac",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 16.05
+  },
+  {
+    "id": 20903,
+    "name": "Wigan",
+    "ingredient": "Brimonidine Tartrate + Timolol Maleate",
+    "strength": "0.2%+0.5%",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20904,
+    "name": "Widebac",
+    "ingredient": "Tigecycline",
+    "strength": "50 mg/vial",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20905,
+    "name": "Whitfield",
+    "ingredient": "Benzoic Acid + Salicylic Acid",
+    "strength": "6%+3%",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20906,
+    "name": "Whitfield",
+    "ingredient": "Benzoic Acid + Salicylic Acid",
+    "strength": "6%+3%",
+    "manufacturer": "Unique Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20907,
+    "name": "Whitfield",
+    "ingredient": "Benzoic Acid + Salicylic Acid",
+    "strength": "6%+3%",
+    "manufacturer": "Seema Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20908,
+    "name": "Whitfield",
+    "ingredient": "Benzoic Acid + Salicylic Acid",
+    "strength": "6%+3%",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20909,
+    "name": "Welon",
+    "ingredient": "Chlorhexidine Gluconate + Cetrimide",
+    "strength": "0.5%+3%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20910,
+    "name": "Wellmet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 20911,
+    "name": "Wellmet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20912,
+    "name": "Wellkid",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20913,
+    "name": "Winfax",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 20914,
+    "name": "Winfax",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 20915,
+    "name": "Windo",
+    "ingredient": "Doxophylline",
+    "strength": "400 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20916,
+    "name": "Windo",
+    "ingredient": "Doxophylline",
+    "strength": "200 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 20917,
+    "name": "Windel Plus",
+    "ingredient": "Salbutamol + Ipratropium (Solution for inhalation)",
+    "strength": "(2.5 mg+500 mcg)/3 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20918,
+    "name": "Windel DS",
+    "ingredient": "Salbutamol",
+    "strength": "5 mg/2.5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20919,
+    "name": "Windel",
+    "ingredient": "Salbutamol",
+    "strength": "2.5 mg/3 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20920,
+    "name": "Windel",
+    "ingredient": "Salbutamol",
+    "strength": "5 mg/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20921,
+    "name": "Windel",
+    "ingredient": "Salbutamol",
+    "strength": "0.5 mg/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20922,
+    "name": "Windel",
+    "ingredient": "Salbutamol",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20923,
+    "name": "Windel",
+    "ingredient": "Salbutamol",
+    "strength": "200 mcg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 20924,
+    "name": "Welgut",
+    "ingredient": "Probiotic Combination [20 Billion]",
+    "strength": "20 billion",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 20925,
+    "name": "Wedica",
+    "ingredient": "Trelagliptin Succinate",
+    "strength": "50 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 265.2
+  },
+  {
+    "id": 20926,
+    "name": "Wedica",
+    "ingredient": "Trelagliptin Succinate",
+    "strength": "100 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 526.5
+  },
+  {
+    "id": 20930,
+    "name": "Wormex",
+    "ingredient": "Pyrantel Pamoate",
+    "strength": "50 mg/ml",
+    "manufacturer": "Hallmark Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20931,
+    "name": "Wormex",
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "manufacturer": "Syntho Laboratories Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 20932,
+    "name": "Wormex",
+    "ingredient": "Albendazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Syntho Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20933,
+    "name": "Wonica",
+    "ingredient": "Eflornithine Hydrochloride",
+    "strength": "13.90%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20934,
+    "name": "Wintack",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20935,
+    "name": "Winspa",
+    "ingredient": "Dicycloverine Hydrochloride",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20936,
+    "name": "Winspa",
+    "ingredient": "Dicycloverine Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 20937,
+    "name": "Winsol",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20938,
+    "name": "Winpain",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "50 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 7.5
+  },
+  {
+    "id": 20939,
+    "name": "Winpain",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "100 mg/2 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20940,
+    "name": "Winop",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "60 mg/2 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20941,
+    "name": "Winop",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20942,
+    "name": "Winop",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 10.07
+  },
+  {
+    "id": 20946,
+    "name": "Winnipime",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "500 mg/vial",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20947,
+    "name": "Winnipime",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "2 gm/vial",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20948,
+    "name": "Winnipime",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "1 gm/vial",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20949,
+    "name": "Winner",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "2 gm/vial",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20950,
+    "name": "Winner",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20951,
+    "name": "Winner",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20952,
+    "name": "Winner",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20953,
+    "name": "Winner",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20954,
+    "name": "Winkol",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20955,
+    "name": "WinkOF",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "15 mg/5 ml",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20956,
+    "name": "Winfax",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 0.0
+  }
+]

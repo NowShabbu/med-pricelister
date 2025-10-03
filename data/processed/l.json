@@ -1,0 +1,8114 @@
+[
+  {
+    "id": 189,
+    "name": "Luzent",
+    "ingredient": "Lutein + Zeaxanthin",
+    "strength": "20 mg+5 mg",
+    "manufacturer": "Radiant Nutraceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 190,
+    "name": "Luvena",
+    "ingredient": "Probiotic Combination [3.2 Billion]",
+    "strength": "3.2 billion",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 191,
+    "name": "Lubub Kabir",
+    "ingredient": "Salep + Coconut + Poppy Seeds +  Almond",
+    "strength": NaN,
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 192,
+    "name": "Livolite",
+    "ingredient": "Andrographis paniculata",
+    "strength": "200 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 193,
+    "name": "Livec",
+    "ingredient": "Silymarin [Milk thistle]",
+    "strength": "70 mg",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 194,
+    "name": "Livasil",
+    "ingredient": "Silymarin [Milk thistle]",
+    "strength": "140 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 195,
+    "name": "Livasil",
+    "ingredient": "Silymarin [Milk thistle]",
+    "strength": "70 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 196,
+    "name": "Liqumint",
+    "ingredient": "Peppermint Oil",
+    "strength": "187 mg/0.2 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 7.05
+  },
+  {
+    "id": 197,
+    "name": "Liqu-E",
+    "ingredient": "Vitamin E [Alpha Tocopherol Acetate]",
+    "strength": "200 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 198,
+    "name": "Lina",
+    "ingredient": "Spirulina",
+    "strength": "500 mg",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 199,
+    "name": "Lina",
+    "ingredient": "Spirulina",
+    "strength": "250 mg",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 200,
+    "name": "Lifil-E",
+    "ingredient": "Vitamin E [Alpha Tocopherol Acetate]",
+    "strength": "400 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 201,
+    "name": "Lifil-E",
+    "ingredient": "Vitamin E [Alpha Tocopherol Acetate]",
+    "strength": "200 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 202,
+    "name": "Libidex",
+    "ingredient": "Saffron + Mace arillus + Nutmeg fruit",
+    "strength": NaN,
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 32.5
+  },
+  {
+    "id": 203,
+    "name": "Lecosav",
+    "ingredient": "Patrangasav",
+    "strength": NaN,
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 204,
+    "name": "Lecor",
+    "ingredient": "Patrangasav",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 205,
+    "name": "Laxadil-Senna",
+    "ingredient": "Psyllium [Ispaghula Husk] + Senna Extract",
+    "strength": "(3.5 gm+7.5 mg)/5.38 gm",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 206,
+    "name": "Ladica",
+    "ingredient": "Black Cohosh [Cimicifuga Racemosa]",
+    "strength": "40 mg",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 207,
+    "name": "Lactohil",
+    "ingredient": "23 herb formula to increase breast milk",
+    "strength": "100 gm/container",
+    "manufacturer": "HLL Lifecare Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 208,
+    "name": "Lactoflora",
+    "ingredient": "Probiotic Combination [2 Billion]",
+    "strength": "2 billion",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10583,
+    "name": "L-Amlo",
+    "ingredient": "S-Amlodipine Besilate (Levamlodipine)",
+    "strength": "2.5 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 10584,
+    "name": "L-Amlo",
+    "ingredient": "S-Amlodipine Besilate (Levamlodipine)",
+    "strength": "1.25 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 10585,
+    "name": "L-Amlo",
+    "ingredient": "S-Amlodipine Besilate (Levamlodipine)",
+    "strength": "5 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 10599,
+    "name": "L-Cardin",
+    "ingredient": "Lacidipine",
+    "strength": "2 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 10612,
+    "name": "Labcal-D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 10613,
+    "name": "L-Sol",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "2 mg",
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 10614,
+    "name": "L-Sol",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10615,
+    "name": "L-con",
+    "ingredient": "Lomefloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10616,
+    "name": "L-Carni",
+    "ingredient": "Levocarnitine",
+    "strength": "330 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 5.04
+  },
+  {
+    "id": 10617,
+    "name": "Lacrigel",
+    "ingredient": "Carboxymethylcellulose Sodium",
+    "strength": "1%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10618,
+    "name": "Lacos",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10619,
+    "name": "Lacor",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 10620,
+    "name": "Laclose",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10621,
+    "name": "Lacitone",
+    "ingredient": "Furosemide + Spironolactone",
+    "strength": "20 mg+50 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 6.04
+  },
+  {
+    "id": 10622,
+    "name": "Lacitab",
+    "ingredient": "Lacidipine",
+    "strength": "2 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 4.03
+  },
+  {
+    "id": 10623,
+    "name": "Lacitab",
+    "ingredient": "Lacidipine",
+    "strength": "4 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 6.04
+  },
+  {
+    "id": 10624,
+    "name": "Lacicard",
+    "ingredient": "Lacidipine",
+    "strength": "4 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 10625,
+    "name": "Lacicard",
+    "ingredient": "Lacidipine",
+    "strength": "2 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 10626,
+    "name": "Labpan",
+    "ingredient": "Pantoprazole Sodium Sesquihydrate",
+    "strength": "40 mg",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 10627,
+    "name": "Labpan",
+    "ingredient": "Pantoprazole Sodium Sesquihydrate",
+    "strength": "20 mg",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 10628,
+    "name": "Lacrison",
+    "ingredient": "Loteprednol Etabonate",
+    "strength": "0.50%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10629,
+    "name": "Lacrin",
+    "ingredient": "Carboxymethylcellulose Sodium + Glycerin",
+    "strength": "0.5%+0.9%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10630,
+    "name": "Lacrima",
+    "ingredient": "Dextran + Hypromellose",
+    "strength": "0.1%+0.3%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10631,
+    "name": "Lacrigel G",
+    "ingredient": "Carboxymethylcellulose Sodium + Glycerin",
+    "strength": "0.5%+0.9%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10632,
+    "name": "Labeta",
+    "ingredient": "Labetalol Hydrochloride (Tablet)",
+    "strength": "100 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 5.5
+  },
+  {
+    "id": 10633,
+    "name": "Labeta",
+    "ingredient": "Labetalol Hydrochloride (Tablet)",
+    "strength": "200 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 10634,
+    "name": "Labenac SR",
+    "ingredient": "Aceclofenac",
+    "strength": "200 mg",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 10635,
+    "name": "Labenac",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 10636,
+    "name": "Laben DS",
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "manufacturer": "Premier Pharmaceuticals Ltd.",
+    "unitPrice": 3.52
+  },
+  {
+    "id": 10637,
+    "name": "Labegest",
+    "ingredient": "Labetalol Hydrochloride (Tablet)",
+    "strength": "100 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 10638,
+    "name": "Labegest",
+    "ingredient": "Labetalol Hydrochloride (Injection)",
+    "strength": "5 mg/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10639,
+    "name": "Labegest",
+    "ingredient": "Labetalol Hydrochloride (Tablet)",
+    "strength": "200 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10640,
+    "name": "Labecard",
+    "ingredient": "Labetalol Hydrochloride (Injection)",
+    "strength": "5 mg/ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10641,
+    "name": "Lamitrin",
+    "ingredient": "Lamotrigine",
+    "strength": "5 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 10642,
+    "name": "Lamitan",
+    "ingredient": "Lasmiditan Hemisuccinate",
+    "strength": "50 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10643,
+    "name": "Lamitan",
+    "ingredient": "Lasmiditan Hemisuccinate",
+    "strength": "100 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10644,
+    "name": "Lamidin",
+    "ingredient": "Lamivudine [For Chronic Hepatitis B]",
+    "strength": "100 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 25.3
+  },
+  {
+    "id": 10645,
+    "name": "Lamictal",
+    "ingredient": "Lamotrigine",
+    "strength": "50 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 52.53
+  },
+  {
+    "id": 10646,
+    "name": "Lamicet",
+    "ingredient": "Lamotrigine",
+    "strength": "50 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 10647,
+    "name": "Lameptil",
+    "ingredient": "Lamotrigine",
+    "strength": "50 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 10648,
+    "name": "Lameptil",
+    "ingredient": "Lamotrigine",
+    "strength": "25 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 10649,
+    "name": "Lagita",
+    "ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "strength": "(500 mg+100 mg)/5 ml",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10650,
+    "name": "Laczym",
+    "ingredient": "Lactase",
+    "strength": "9000 IU",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 10651,
+    "name": "Lactulose H",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10652,
+    "name": "Lactu",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10653,
+    "name": "Lactro",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10654,
+    "name": "Lactoring",
+    "ingredient": "Hartmann's Solution",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10655,
+    "name": "Lactoride",
+    "ingredient": "Hartmann's Solution",
+    "strength": NaN,
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10656,
+    "name": "Lactomose",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10657,
+    "name": "Lamogin",
+    "ingredient": "Lamotrigine",
+    "strength": "2 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 10658,
+    "name": "Lamogin",
+    "ingredient": "Lamotrigine",
+    "strength": "5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 10659,
+    "name": "Lamivir",
+    "ingredient": "Lamivudine [For Chronic Hepatitis B]",
+    "strength": "100 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 10660,
+    "name": "Lamitrin ER",
+    "ingredient": "Lamotrigine",
+    "strength": "100 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10661,
+    "name": "Lamitrin",
+    "ingredient": "Lamotrigine",
+    "strength": "50 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 18.05
+  },
+  {
+    "id": 10662,
+    "name": "Lamitrin",
+    "ingredient": "Lamotrigine",
+    "strength": "25 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 10663,
+    "name": "Lamitrin",
+    "ingredient": "Lamotrigine",
+    "strength": "2 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 10664,
+    "name": "Lactolax",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10665,
+    "name": "Lactoben",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10666,
+    "name": "Lacticon",
+    "ingredient": "Lactitol Monohydrate",
+    "strength": "10 gm/sachet",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10667,
+    "name": "Lacticare",
+    "ingredient": "Lactic acid + Sodium PCA",
+    "strength": "5%+2.5%",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10668,
+    "name": "Lactameal",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide",
+    "strength": "(175 mg+225 mg)/5 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10669,
+    "name": "Lactameal",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide",
+    "strength": "250 mg+400 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.73
+  },
+  {
+    "id": 10670,
+    "name": "Lacrison T",
+    "ingredient": "Loteprednol Etabonate + Tobramycin",
+    "strength": "0.5%+0.3%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10671,
+    "name": "Lantus",
+    "ingredient": "Insulin Glargine [rDNA]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10672,
+    "name": "Lantidex",
+    "ingredient": "Dexlansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 10673,
+    "name": "Lantidex",
+    "ingredient": "Dexlansoprazole",
+    "strength": "60 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 17.0
+  },
+  {
+    "id": 10674,
+    "name": "Lantid",
+    "ingredient": "Lansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 5.03
+  },
+  {
+    "id": 10675,
+    "name": "Lansoprol",
+    "ingredient": "Lansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 10676,
+    "name": "Lansopril",
+    "ingredient": "Lansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 5.5
+  },
+  {
+    "id": 10677,
+    "name": "Lansodin",
+    "ingredient": "Lansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 6.04
+  },
+  {
+    "id": 10678,
+    "name": "Lansodin",
+    "ingredient": "Lansoprazole",
+    "strength": "15 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 3.52
+  },
+  {
+    "id": 10679,
+    "name": "Lanso D",
+    "ingredient": "Dexlansoprazole",
+    "strength": "60 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 10680,
+    "name": "Lanso D",
+    "ingredient": "Dexlansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10681,
+    "name": "Lanso",
+    "ingredient": "Lansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 6.04
+  },
+  {
+    "id": 10682,
+    "name": "Lansina",
+    "ingredient": "Lansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 10683,
+    "name": "Lansec",
+    "ingredient": "Lansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 6.05
+  },
+  {
+    "id": 10684,
+    "name": "Lansec",
+    "ingredient": "Lansoprazole",
+    "strength": "15 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 3.55
+  },
+  {
+    "id": 10685,
+    "name": "Lanplus",
+    "ingredient": "Dexlansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10686,
+    "name": "Lanplus",
+    "ingredient": "Dexlansoprazole",
+    "strength": "60 mg",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 10687,
+    "name": "Lapen",
+    "ingredient": "Benzathine Penicillin",
+    "strength": "12 lac units/vial",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10688,
+    "name": "Lapen",
+    "ingredient": "Benzathine Penicillin",
+    "strength": "6 lac units/vial",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10689,
+    "name": "Laparen",
+    "ingredient": "Lapatinib",
+    "strength": "250 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 300.0
+  },
+  {
+    "id": 10690,
+    "name": "Lapacent",
+    "ingredient": "Lapatinib",
+    "strength": "250 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 300.0
+  },
+  {
+    "id": 10691,
+    "name": "Lap",
+    "ingredient": "Lansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 10692,
+    "name": "Lanzol",
+    "ingredient": "Lansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 10693,
+    "name": "Lantus SoloStar",
+    "ingredient": "Insulin Glargine [rDNA]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10694,
+    "name": "Lanozole",
+    "ingredient": "Lansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 10695,
+    "name": "Lanozole",
+    "ingredient": "Lansoprazole",
+    "strength": "15 mg",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 10696,
+    "name": "Lanoxin",
+    "ingredient": "Digoxin",
+    "strength": "0.25 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 2.36
+  },
+  {
+    "id": 10697,
+    "name": "Lanib",
+    "ingredient": "Lenvatinib Mesylate",
+    "strength": "4 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 600.0
+  },
+  {
+    "id": 10698,
+    "name": "Lanfos",
+    "ingredient": "Lanthanum Carbonate",
+    "strength": "250 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 100.0
+  },
+  {
+    "id": 10699,
+    "name": "Lamogin",
+    "ingredient": "Lamotrigine",
+    "strength": "25 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10700,
+    "name": "Lamogin",
+    "ingredient": "Lamotrigine",
+    "strength": "50 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 10701,
+    "name": "Latuda",
+    "ingredient": "Lurasidone Hydrochloride",
+    "strength": "20 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 10702,
+    "name": "Latuda",
+    "ingredient": "Lurasidone Hydrochloride",
+    "strength": "40 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 10703,
+    "name": "Laten",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "Supreme Pharmaceutical Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 10704,
+    "name": "Lastet",
+    "ingredient": "Etoposide",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Nippon Kayaku Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10705,
+    "name": "Lasocon D",
+    "ingredient": "Dexlansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10706,
+    "name": "Lasocon",
+    "ingredient": "Lansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 10707,
+    "name": "Lasmi",
+    "ingredient": "Lasmiditan Hemisuccinate",
+    "strength": "50 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 10708,
+    "name": "Lasmi",
+    "ingredient": "Lasmiditan Hemisuccinate",
+    "strength": "100 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 75.0
+  },
+  {
+    "id": 10709,
+    "name": "Lasix",
+    "ingredient": "Furosemide",
+    "strength": "40 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.64
+  },
+  {
+    "id": 10710,
+    "name": "Lasix",
+    "ingredient": "Furosemide",
+    "strength": "20 mg/2 ml",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10711,
+    "name": "Lasilactone",
+    "ingredient": "Furosemide + Spironolactone",
+    "strength": "20 mg+50 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 6.04
+  },
+  {
+    "id": 10712,
+    "name": "Larsulin",
+    "ingredient": "Insulin Glargine [rDNA]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10713,
+    "name": "Larsulin",
+    "ingredient": "Insulin Glargine [rDNA]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10714,
+    "name": "Larnox LA",
+    "ingredient": "Aminophylline",
+    "strength": "350 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 2.22
+  },
+  {
+    "id": 10715,
+    "name": "Largix",
+    "ingredient": "Rupatadine Fumarate",
+    "strength": "10 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10716,
+    "name": "Largix",
+    "ingredient": "Rupatadine Fumarate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10717,
+    "name": "Laxate",
+    "ingredient": "Ispaghula [Psyllium] Husk",
+    "strength": "3.5 gm/sachet",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10718,
+    "name": "Laxadil",
+    "ingredient": "Ispaghula [Psyllium] Husk",
+    "strength": "3.5 gm/sachet",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10719,
+    "name": "Laxadil",
+    "ingredient": "Ispaghula [Psyllium] Husk",
+    "strength": "3.5 gm/5.4 gm",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10720,
+    "name": "Lax",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10721,
+    "name": "Largazin",
+    "ingredient": "Chlorpromazine Hydrochloride",
+    "strength": "25 mg/5 ml",
+    "manufacturer": "United Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10722,
+    "name": "Lardon TR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 10723,
+    "name": "Larcadip",
+    "ingredient": "Lercanidipine Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 10724,
+    "name": "Larb Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "100 mg+25 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 10725,
+    "name": "Larb Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 10726,
+    "name": "Larb Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "100 mg+12.5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 10727,
+    "name": "Larb",
+    "ingredient": "Losartan Potassium",
+    "strength": "100 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 10728,
+    "name": "Larb",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 10729,
+    "name": "Larb",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 4.51
+  },
+  {
+    "id": 10730,
+    "name": "Lara",
+    "ingredient": "Desloratadine",
+    "strength": "5 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 10731,
+    "name": "Lazonil",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 10732,
+    "name": "Lazo 30",
+    "ingredient": "Lansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 10733,
+    "name": "Laxyl",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 10734,
+    "name": "Laxur Plus",
+    "ingredient": "Furosemide + Spironolactone",
+    "strength": "40 mg+50 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10735,
+    "name": "Laxur",
+    "ingredient": "Furosemide + Spironolactone",
+    "strength": "20 mg+50 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10736,
+    "name": "Laxpru",
+    "ingredient": "Prucalopride Succinate",
+    "strength": "2 mg",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 24.0
+  },
+  {
+    "id": 10737,
+    "name": "Laxpru",
+    "ingredient": "Prucalopride Succinate",
+    "strength": "1 mg",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 10738,
+    "name": "Laxopride",
+    "ingredient": "Prucalopride Succinate",
+    "strength": "1 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 10739,
+    "name": "Laxopride",
+    "ingredient": "Prucalopride Succinate",
+    "strength": "2 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 24.0
+  },
+  {
+    "id": 10740,
+    "name": "Laxopic",
+    "ingredient": "Sodium Picosulfate",
+    "strength": "10 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10741,
+    "name": "Laxopic",
+    "ingredient": "Sodium Picosulfate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10742,
+    "name": "Laxonil",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 10743,
+    "name": "Laxolac",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10744,
+    "name": "Laxol",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10745,
+    "name": "Laxogol",
+    "ingredient": "Macrogol [Polypropylene glycol] + Electrolytes",
+    "strength": NaN,
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10746,
+    "name": "Laxod",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10747,
+    "name": "Lebac",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10748,
+    "name": "Lebac",
+    "ingredient": "Cephradine",
+    "strength": "500 mg/vial",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10749,
+    "name": "Lebac",
+    "ingredient": "Cephradine",
+    "strength": "250 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 10750,
+    "name": "Lebac",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 15.05
+  },
+  {
+    "id": 10751,
+    "name": "Lebac",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10752,
+    "name": "Leaxe",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10753,
+    "name": "Leanxit",
+    "ingredient": "Flupentixol + Melitracen",
+    "strength": "0.5 mg+10 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 5.01
+  },
+  {
+    "id": 10754,
+    "name": "Laxitol",
+    "ingredient": "Lactitol Monohydrate",
+    "strength": "10 gm/15 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10755,
+    "name": "Laxitol",
+    "ingredient": "Lactitol Monohydrate",
+    "strength": "10 gm/sachet",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10756,
+    "name": "Laxicon",
+    "ingredient": "Furosemide + Spironolactone",
+    "strength": "20 mg+50 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 10757,
+    "name": "Laxgel",
+    "ingredient": "Ispaghula [Psyllium] Husk",
+    "strength": "3.5 gm/5.4 gm",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10758,
+    "name": "Laxenna",
+    "ingredient": "Sennosides",
+    "strength": "12 mg",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 1.25
+  },
+  {
+    "id": 10759,
+    "name": "Laxefin",
+    "ingredient": "Magnesium Hydroxide + Liquid Paraffin",
+    "strength": "(300 mg+1.25 ml)/5 ml",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10760,
+    "name": "Laxativ",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10761,
+    "name": "Lemonika",
+    "ingredient": "Citric Acid Monohydrate",
+    "strength": "31.25 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10762,
+    "name": "Legaba",
+    "ingredient": "Pregabalin",
+    "strength": "50 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 10763,
+    "name": "Lefoam",
+    "ingredient": "Simethicone",
+    "strength": "67 mg/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10764,
+    "name": "Leflox TS",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "1.50%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10765,
+    "name": "Leflox",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10766,
+    "name": "Leflox",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 15.11
+  },
+  {
+    "id": 10767,
+    "name": "Leflox",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "750 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 20.13
+  },
+  {
+    "id": 10768,
+    "name": "Lefex",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 10769,
+    "name": "Leevotin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "MST Pharma",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10770,
+    "name": "Leevotin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Syntho Laboratories Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10771,
+    "name": "Ledomide",
+    "ingredient": "Lenalidomide",
+    "strength": "10 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 200.0
+  },
+  {
+    "id": 10772,
+    "name": "Ledomide",
+    "ingredient": "Lenalidomide",
+    "strength": "25 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 400.0
+  },
+  {
+    "id": 10773,
+    "name": "Lecocin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Prime Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10774,
+    "name": "Lecitin",
+    "ingredient": "Levocetirizine Dihydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 10775,
+    "name": "Lecet",
+    "ingredient": "Levocetirizine Dihydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 10776,
+    "name": "Lecaren",
+    "ingredient": "Levodopa + Carbidopa + Entacapone",
+    "strength": "100 mg+25 mg+200 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 10777,
+    "name": "Lenvacent",
+    "ingredient": "Lenvatinib Mesylate",
+    "strength": "4 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 670.0
+  },
+  {
+    "id": 10778,
+    "name": "Lenva",
+    "ingredient": "Lenvatinib Mesylate",
+    "strength": "4 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 670.0
+  },
+  {
+    "id": 10779,
+    "name": "Lenva",
+    "ingredient": "Lenvatinib Mesylate",
+    "strength": "10 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 1750.0
+  },
+  {
+    "id": 10780,
+    "name": "Lenor",
+    "ingredient": "Letrozole",
+    "strength": "2.5 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 10781,
+    "name": "Lemox",
+    "ingredient": "Levamisole",
+    "strength": "40 mg/5 ml",
+    "manufacturer": "Bengal drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10782,
+    "name": "Lemovit-C",
+    "ingredient": "Vitamin C [Ascorbic acid]",
+    "strength": "250 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 1.31
+  },
+  {
+    "id": 10783,
+    "name": "Lemovit-C",
+    "ingredient": "Vitamin C [Ascorbic acid]",
+    "strength": "500 mg/5 ml",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10784,
+    "name": "Lebutal",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 10785,
+    "name": "Lebutal",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "2 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 1.9
+  },
+  {
+    "id": 10786,
+    "name": "Lebutal",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10787,
+    "name": "Lebrod",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.75
+  },
+  {
+    "id": 10788,
+    "name": "Lebrod",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "2 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 1.4
+  },
+  {
+    "id": 10789,
+    "name": "Lebrod",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10790,
+    "name": "Lebac Forte",
+    "ingredient": "Cephradine",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10791,
+    "name": "Leozinc-B",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10792,
+    "name": "Leozinc DS",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10793,
+    "name": "Leozinc",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "4.05 mg/5 ml",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10794,
+    "name": "Leotram",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "50 mg",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10795,
+    "name": "Leosil",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10796,
+    "name": "Leolac",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10797,
+    "name": "Leokast",
+    "ingredient": "Montelukast Sodium",
+    "strength": "10 mg",
+    "manufacturer": "Royal Pharmaceutical Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 10798,
+    "name": "Leogem",
+    "ingredient": "Gemifloxacin",
+    "strength": "320 mg",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 65.0
+  },
+  {
+    "id": 10799,
+    "name": "Leofran",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10800,
+    "name": "Leofran",
+    "ingredient": "Ondansetron",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10801,
+    "name": "Leoflox",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 10802,
+    "name": "Leoflox",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 15.05
+  },
+  {
+    "id": 10803,
+    "name": "Leocof",
+    "ingredient": "Dextromethorphan Hydrobromide",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10804,
+    "name": "Leo",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg/100 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10805,
+    "name": "Leo",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "750 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 20.13
+  },
+  {
+    "id": 10806,
+    "name": "Leo",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10807,
+    "name": "Leptic ODT",
+    "ingredient": "Clonazepam",
+    "strength": "0.5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 10808,
+    "name": "Leptic",
+    "ingredient": "Clonazepam",
+    "strength": "0.5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 10809,
+    "name": "Leptic",
+    "ingredient": "Clonazepam",
+    "strength": "1 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10810,
+    "name": "Leptic",
+    "ingredient": "Clonazepam",
+    "strength": "2 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10811,
+    "name": "Leptal",
+    "ingredient": "Oxcarbazepine",
+    "strength": "600 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 10812,
+    "name": "Leptal",
+    "ingredient": "Oxcarbazepine",
+    "strength": "300 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 10813,
+    "name": "Lepath",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 10814,
+    "name": "Leo",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 15.1
+  },
+  {
+    "id": 10815,
+    "name": "Leo",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "250 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 8.07
+  },
+  {
+    "id": 10816,
+    "name": "Lenvika",
+    "ingredient": "Lenvatinib Mesylate",
+    "strength": "4 mg",
+    "manufacturer": "Genvio Pharma Ltd.",
+    "unitPrice": 900.0
+  },
+  {
+    "id": 10817,
+    "name": "Lenvika",
+    "ingredient": "Lenvatinib Mesylate",
+    "strength": "10 mg",
+    "manufacturer": "Genvio Pharma Ltd.",
+    "unitPrice": 2300.0
+  },
+  {
+    "id": 10818,
+    "name": "Lenvaxen",
+    "ingredient": "Lenvatinib Mesylate",
+    "strength": "10 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 990.0
+  },
+  {
+    "id": 10819,
+    "name": "Lenvaxen",
+    "ingredient": "Lenvatinib Mesylate",
+    "strength": "4 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 440.0
+  },
+  {
+    "id": 10820,
+    "name": "Lenvacent",
+    "ingredient": "Lenvatinib Mesylate",
+    "strength": "10 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 1750.0
+  },
+  {
+    "id": 10821,
+    "name": "Leukin",
+    "ingredient": "Mercaptopurine",
+    "strength": "50 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 10822,
+    "name": "Leukeran",
+    "ingredient": "Chlorambucil",
+    "strength": "2 mg",
+    "manufacturer": "Excella, Germany",
+    "unitPrice": 45.48
+  },
+  {
+    "id": 10823,
+    "name": "Leukenib",
+    "ingredient": "Imatinib Mesylate",
+    "strength": "400 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10824,
+    "name": "Leukenib",
+    "ingredient": "Imatinib Mesylate",
+    "strength": "100 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 100.0
+  },
+  {
+    "id": 10825,
+    "name": "Leufol",
+    "ingredient": "Calcium Folinate [Folinic Acid]",
+    "strength": "10 mg/ml",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10826,
+    "name": "Leucofil",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "15 mg/5 ml",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10827,
+    "name": "Leucodar",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 10828,
+    "name": "Leucita AqVida",
+    "ingredient": "Filgrastim",
+    "strength": "300 mcg/0.5 ml",
+    "manufacturer": "AqVida GmbH",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10829,
+    "name": "Letrozol",
+    "ingredient": "Letrozole",
+    "strength": "2.5 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 10830,
+    "name": "Letrol",
+    "ingredient": "Letrozole",
+    "strength": "2.5 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 40.15
+  },
+  {
+    "id": 10831,
+    "name": "Letrogen",
+    "ingredient": "Letrozole",
+    "strength": "2.5 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 10832,
+    "name": "Letol",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10833,
+    "name": "Letol",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "2 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 1.7
+  },
+  {
+    "id": 10834,
+    "name": "Lethiquin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 15.05
+  },
+  {
+    "id": 10835,
+    "name": "Lesterol",
+    "ingredient": "Fluvastatin",
+    "strength": "20 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 12.05
+  },
+  {
+    "id": 10836,
+    "name": "Lesovir-C",
+    "ingredient": "Ledipasvir + Sofosbuvir",
+    "strength": "90 mg+400 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 1200.0
+  },
+  {
+    "id": 10837,
+    "name": "Lesero",
+    "ingredient": "Ceftazidime Pentahydrate",
+    "strength": "250 mg/vial",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10838,
+    "name": "Lesero",
+    "ingredient": "Ceftazidime Pentahydrate",
+    "strength": "1 gm/vial",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10839,
+    "name": "Lesero",
+    "ingredient": "Ceftazidime Pentahydrate",
+    "strength": "500 mg/vial",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10840,
+    "name": "Lescol XL",
+    "ingredient": "Fluvastatin",
+    "strength": "80 mg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 58.5
+  },
+  {
+    "id": 10841,
+    "name": "Lesal",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10842,
+    "name": "Lerupa",
+    "ingredient": "Rupatadine Fumarate",
+    "strength": "10 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10843,
+    "name": "Lertal",
+    "ingredient": "Liposome + Perilla + Sodium Hyaluronate",
+    "strength": NaN,
+    "manufacturer": "ZAS Corporation",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10844,
+    "name": "Lerozol",
+    "ingredient": "Letrozole",
+    "strength": "2.5 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 40.27
+  },
+  {
+    "id": 10845,
+    "name": "Leroxy",
+    "ingredient": "Levothyroxine Sodium",
+    "strength": "50 mcg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 10846,
+    "name": "Lerof",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "United Pharmaceuticals Ltd.",
+    "unitPrice": 14.1
+  },
+  {
+    "id": 10847,
+    "name": "Lerex",
+    "ingredient": "Levocetirizine Dihydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 10848,
+    "name": "Lequin",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10849,
+    "name": "Lequin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10850,
+    "name": "Levin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 10851,
+    "name": "Leviceta",
+    "ingredient": "Levetiracetam",
+    "strength": "250 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 10852,
+    "name": "Leviceta",
+    "ingredient": "Levetiracetam",
+    "strength": "500 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 10853,
+    "name": "Levetira",
+    "ingredient": "Levetiracetam",
+    "strength": "500 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 10854,
+    "name": "Levetira",
+    "ingredient": "Levetiracetam",
+    "strength": "500 mg/5 ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10855,
+    "name": "Levetam XR",
+    "ingredient": "Levetiracetam",
+    "strength": "500 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 10856,
+    "name": "Levetam",
+    "ingredient": "Levetiracetam",
+    "strength": "500 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 10857,
+    "name": "Levetam",
+    "ingredient": "Levetiracetam",
+    "strength": "250 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10858,
+    "name": "Leveron",
+    "ingredient": "Levetiracetam",
+    "strength": "500 mg/5 ml",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10859,
+    "name": "Leveron",
+    "ingredient": "Levetiracetam",
+    "strength": "250 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 16.05
+  },
+  {
+    "id": 10860,
+    "name": "Leveron",
+    "ingredient": "Levetiracetam",
+    "strength": "500 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 30.09
+  },
+  {
+    "id": 10861,
+    "name": "Levepro",
+    "ingredient": "Levetiracetam",
+    "strength": "500 mg",
+    "manufacturer": "Genvio Pharma Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 10862,
+    "name": "Levepro",
+    "ingredient": "Levetiracetam",
+    "strength": "250 mg",
+    "manufacturer": "Genvio Pharma Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 10863,
+    "name": "Leventa",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10864,
+    "name": "Levemir Flexpen",
+    "ingredient": "Insulin Detemir",
+    "strength": "100 IU/ml",
+    "manufacturer": "Novo Nordisk Pharma (Pvt.) Ltd",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10865,
+    "name": "Level-K",
+    "ingredient": "Sodium Polystyrene Sulfonate",
+    "strength": "15 gm/sachet",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10866,
+    "name": "Levoair",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10867,
+    "name": "Levo",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10868,
+    "name": "Levipil",
+    "ingredient": "Levetiracetam",
+    "strength": "500 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 28.0
+  },
+  {
+    "id": 10869,
+    "name": "Levipil",
+    "ingredient": "Levetiracetam",
+    "strength": "250 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10870,
+    "name": "Levefix",
+    "ingredient": "Levetiracetam",
+    "strength": "500 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10871,
+    "name": "Levefix",
+    "ingredient": "Levetiracetam",
+    "strength": "250 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10872,
+    "name": "Levefix",
+    "ingredient": "Levetiracetam",
+    "strength": "500 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 10873,
+    "name": "Levat",
+    "ingredient": "Lenvatinib Mesylate",
+    "strength": "10 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 1730.0
+  },
+  {
+    "id": 10874,
+    "name": "Levant",
+    "ingredient": "Levocetirizine Dihydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 2.2
+  },
+  {
+    "id": 10875,
+    "name": "Levamolin",
+    "ingredient": "S-Amlodipine Besilate (Levamlodipine)",
+    "strength": "5 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 10876,
+    "name": "Levamolin",
+    "ingredient": "S-Amlodipine Besilate (Levamlodipine)",
+    "strength": "2.5 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 10877,
+    "name": "Levamin",
+    "ingredient": "Levamisole",
+    "strength": "40 mg/5 ml",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10878,
+    "name": "Levamin",
+    "ingredient": "Levamisole",
+    "strength": "40 mg",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 0.46
+  },
+  {
+    "id": 10879,
+    "name": "Levair",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10880,
+    "name": "Levolex",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 10881,
+    "name": "Levoking",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10882,
+    "name": "Levoking",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "750 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 20.07
+  },
+  {
+    "id": 10883,
+    "name": "Levoking",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 15.06
+  },
+  {
+    "id": 10884,
+    "name": "Levogen TS",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "1.50%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10885,
+    "name": "Levogen",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10886,
+    "name": "Levoflox",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 15.05
+  },
+  {
+    "id": 10887,
+    "name": "Levoflox",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10888,
+    "name": "Levoflox",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg/100 ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10889,
+    "name": "Levoflox",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "750 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 20.1
+  },
+  {
+    "id": 10890,
+    "name": "Levofed",
+    "ingredient": "Norepinephrine",
+    "strength": "2 mg/2 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10891,
+    "name": "Levodon",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Apollo Pharmaceutical Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10892,
+    "name": "Levodis",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Reliance Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10893,
+    "name": "Levoday",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 10894,
+    "name": "Levocos",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 14.4
+  },
+  {
+    "id": 10895,
+    "name": "Levocin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 10896,
+    "name": "Levomax",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "750 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 10897,
+    "name": "Levolon",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Peoples Pharma Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 10898,
+    "name": "Levolon",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Peoples Pharma Ltd.",
+    "unitPrice": 7.5
+  },
+  {
+    "id": 10899,
+    "name": "Levolo",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10900,
+    "name": "Levolo",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10901,
+    "name": "Levocet",
+    "ingredient": "Levocetirizine Dihydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 2.01
+  },
+  {
+    "id": 10902,
+    "name": "Levocare",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Doctor TIMS Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10903,
+    "name": "Levocar",
+    "ingredient": "Levocarnitine",
+    "strength": "330 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 5.03
+  },
+  {
+    "id": 10904,
+    "name": "Levocar",
+    "ingredient": "Levocarnitine",
+    "strength": "500 mg/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10905,
+    "name": "Levobac TS",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "1.50%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10906,
+    "name": "Levobac",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg/100 ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10907,
+    "name": "Levobac",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 15.06
+  },
+  {
+    "id": 10908,
+    "name": "Levobac",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10909,
+    "name": "Levobac",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "750 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 20.08
+  },
+  {
+    "id": 10910,
+    "name": "Levostin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Aexim Pharmaceuticals Ltd.",
+    "unitPrice": 13.0
+  },
+  {
+    "id": 10911,
+    "name": "Levostar",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10912,
+    "name": "Levostar",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "2 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 10913,
+    "name": "Levostar",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 10914,
+    "name": "Levosol",
+    "ingredient": "Levamisole",
+    "strength": "40 mg",
+    "manufacturer": "Seema Pharmaceuticals Ltd.",
+    "unitPrice": 0.45
+  },
+  {
+    "id": 10915,
+    "name": "Levosol",
+    "ingredient": "Levamisole",
+    "strength": "40 mg/5 ml",
+    "manufacturer": "Seema Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10916,
+    "name": "Levosina TS",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "1.50%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10917,
+    "name": "Levosina",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10918,
+    "name": "Levosina",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "750 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 21.0
+  },
+  {
+    "id": 10919,
+    "name": "Levosina",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 15.5
+  },
+  {
+    "id": 10920,
+    "name": "Levoseem",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Seema Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 10921,
+    "name": "Levosafe",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10922,
+    "name": "Levora",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 14.05
+  },
+  {
+    "id": 10923,
+    "name": "Levoquin TS",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "1.50%",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10924,
+    "name": "Levoquin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 15.1
+  },
+  {
+    "id": 10925,
+    "name": "Levoquin",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10926,
+    "name": "Levox",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "750 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 20.08
+  },
+  {
+    "id": 10927,
+    "name": "Levox",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 15.1
+  },
+  {
+    "id": 10928,
+    "name": "Levox",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10929,
+    "name": "Levotiz",
+    "ingredient": "Levocetirizine Dihydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 10930,
+    "name": "Levopa",
+    "ingredient": "Levodopa + Carbidopa (FC tablet)",
+    "strength": "250 mg+25 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 7.52
+  },
+  {
+    "id": 10931,
+    "name": "Levopa",
+    "ingredient": "Levodopa + Carbidopa (FC tablet)",
+    "strength": "100 mg+10 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 4.01
+  },
+  {
+    "id": 10932,
+    "name": "Levonor",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "750 mg",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 20.06
+  },
+  {
+    "id": 10933,
+    "name": "Levonor",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 15.05
+  },
+  {
+    "id": 10934,
+    "name": "Levonix",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 10935,
+    "name": "Levonce",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10936,
+    "name": "Levomet",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10937,
+    "name": "Levomax TS",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "1.50%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10938,
+    "name": "Levomax",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10939,
+    "name": "Lezon",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10940,
+    "name": "Lexotanil",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10941,
+    "name": "Lexopil",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 10942,
+    "name": "Lexopam",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 10943,
+    "name": "Lexnil",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 10944,
+    "name": "Lexlo",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 10945,
+    "name": "Lexlo",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 13.04
+  },
+  {
+    "id": 10946,
+    "name": "Lexel",
+    "ingredient": "Letrozole",
+    "strength": "2.5 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 10947,
+    "name": "Lexazen",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 17.0
+  },
+  {
+    "id": 10948,
+    "name": "Lexazen",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10949,
+    "name": "Lexaton",
+    "ingredient": "Tolperisone Hydrochloride",
+    "strength": "50 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 10950,
+    "name": "Lexa",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Globex Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10951,
+    "name": "Levoxin TS",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "1.50%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10952,
+    "name": "Levoxin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10953,
+    "name": "Levoxin",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10954,
+    "name": "Levoxin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10955,
+    "name": "Libott-M",
+    "ingredient": "Sodium Chloride + Dextrose",
+    "strength": "0.18%+4.3%",
+    "manufacturer": "Libra Infusions Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10956,
+    "name": "Libott",
+    "ingredient": "Dextrose",
+    "strength": "5%",
+    "manufacturer": "Libra Infusions Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10957,
+    "name": "Libott",
+    "ingredient": "Dextrose",
+    "strength": "10%",
+    "manufacturer": "Libra Infusions Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10958,
+    "name": "Libott",
+    "ingredient": "Dextrose",
+    "strength": "25%",
+    "manufacturer": "Libra Infusions Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10959,
+    "name": "Libotil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Libra Pharmaceuticls Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10960,
+    "name": "Liam",
+    "ingredient": "Montelukast Sodium",
+    "strength": "5 mg",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 10961,
+    "name": "Liam",
+    "ingredient": "Montelukast Sodium",
+    "strength": "10 mg",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 10962,
+    "name": "Levoxin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg/100 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10963,
+    "name": "Levoxin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 10964,
+    "name": "Levoxin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "750 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 10965,
+    "name": "Levox TS",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "1.50%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10966,
+    "name": "Levox",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10967,
+    "name": "Lidocaine",
+    "ingredient": "Lidocaine Hydrochloride (Injection)",
+    "strength": "2%",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10968,
+    "name": "Lido",
+    "ingredient": "Lidocaine Hydrochloride (Spray)",
+    "strength": "10 mg/spray",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10969,
+    "name": "Liconor",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10970,
+    "name": "Liconor",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "300 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 21.0
+  },
+  {
+    "id": 10971,
+    "name": "Liconor",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 11.04
+  },
+  {
+    "id": 10972,
+    "name": "Licod-M",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10973,
+    "name": "Licnil",
+    "ingredient": "Ivermectin (Topical)",
+    "strength": "0.50%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10974,
+    "name": "Licerin",
+    "ingredient": "Permethrin",
+    "strength": "5% w/w",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10975,
+    "name": "Licef",
+    "ingredient": "Cefadroxil Monohydrate",
+    "strength": "500 mg",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 11.93
+  },
+  {
+    "id": 10976,
+    "name": "Libret",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "50 mg/100 ml",
+    "manufacturer": "Libra Infusions Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10977,
+    "name": "Librazol",
+    "ingredient": "Metronidazole",
+    "strength": "500 mg/100 ml",
+    "manufacturer": "Libra Infusions Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10978,
+    "name": "Libradin",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Libra Pharmaceuticls Ltd.",
+    "unitPrice": 12.54
+  },
+  {
+    "id": 10979,
+    "name": "Libradin",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Libra Pharmaceuticls Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10980,
+    "name": "Libracin",
+    "ingredient": "Ciprofloxacin",
+    "strength": "400 mg/100 ml",
+    "manufacturer": "Libra Infusions Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10981,
+    "name": "Libracin",
+    "ingredient": "Ciprofloxacin",
+    "strength": "200 mg/100 ml",
+    "manufacturer": "Libra Infusions Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10982,
+    "name": "Libott-S JR",
+    "ingredient": "Sodium Chloride + Dextrose",
+    "strength": "0.45%+5%",
+    "manufacturer": "Libra Infusions Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10983,
+    "name": "Liftear",
+    "ingredient": "Lifitegrast",
+    "strength": "5%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10984,
+    "name": "Lifozin",
+    "ingredient": "Folic Acid + Zinc Sulfate Monohydrate",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 10985,
+    "name": "Lifil-A",
+    "ingredient": "Vitamin A",
+    "strength": "50000 IU",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 1.93
+  },
+  {
+    "id": 10986,
+    "name": "Life Silver",
+    "ingredient": "Multivitamin & Multimineral [A-Z silver preparation]",
+    "strength": NaN,
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 10987,
+    "name": "Life Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 10988,
+    "name": "Lifcin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg/100 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10989,
+    "name": "Lifcin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "750 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 20.14
+  },
+  {
+    "id": 10990,
+    "name": "Lifcin",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "1.50%",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10991,
+    "name": "Lifcin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10992,
+    "name": "Lifcin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 15.06
+  },
+  {
+    "id": 10993,
+    "name": "Lidocef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10994,
+    "name": "Lidocef",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 12.5
+  },
+  {
+    "id": 10995,
+    "name": "Lidocaine Plus",
+    "ingredient": "Lidocaine + Epinephrine",
+    "strength": "2%+0.00125%",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10996,
+    "name": "Libott-S",
+    "ingredient": "Sodium Chloride + Dextrose",
+    "strength": "0.9%+5%",
+    "manufacturer": "Libra Infusions Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 10997,
+    "name": "Limaryl M",
+    "ingredient": "Glimepiride + Metformin",
+    "strength": "2 mg+500 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 10998,
+    "name": "Limaryl M",
+    "ingredient": "Glimepiride + Metformin",
+    "strength": "1 mg+500 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 10999,
+    "name": "Limaryl",
+    "ingredient": "Glimepiride",
+    "strength": "4 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 11000,
+    "name": "Limaryl",
+    "ingredient": "Glimepiride",
+    "strength": "3 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11001,
+    "name": "Limaryl",
+    "ingredient": "Glimepiride",
+    "strength": "2 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 11002,
+    "name": "Limaryl",
+    "ingredient": "Glimepiride",
+    "strength": "1 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11003,
+    "name": "Lijenta-MX",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "5 mg+1000 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 24.0
+  },
+  {
+    "id": 11004,
+    "name": "Lijenta-MX",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+1000 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 17.0
+  },
+  {
+    "id": 11005,
+    "name": "Lijenta-M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+1000 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 11006,
+    "name": "Lijenta-M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11007,
+    "name": "Lijenta-M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11008,
+    "name": "Lijenta",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 11009,
+    "name": "Liglimet XR",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "5 mg+1000 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 11010,
+    "name": "Liglimet",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11011,
+    "name": "Liglimet",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11012,
+    "name": "Ligend M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11013,
+    "name": "Limpa",
+    "ingredient": "Empagliflozin + Linagliptin",
+    "strength": "25 mg+5 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 11014,
+    "name": "Limogel",
+    "ingredient": "L-Lysine Hydrochloride",
+    "strength": "15%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11015,
+    "name": "Limitrol",
+    "ingredient": "Amitriptyline Hydrochloride + Chlordiazepoxide",
+    "strength": "12.5 mg+5 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 11016,
+    "name": "Limerid",
+    "ingredient": "Glimepiride",
+    "strength": "2 mg",
+    "manufacturer": "Supreme Pharmaceutical Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 11017,
+    "name": "Limerid",
+    "ingredient": "Glimepiride",
+    "strength": "1 mg",
+    "manufacturer": "Supreme Pharmaceutical Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 11018,
+    "name": "Limep",
+    "ingredient": "Glimepiride",
+    "strength": "2 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 11019,
+    "name": "Limep",
+    "ingredient": "Glimepiride",
+    "strength": "1 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 11020,
+    "name": "Limbix",
+    "ingredient": "Amitriptyline Hydrochloride + Chlordiazepoxide",
+    "strength": "12.5 mg+5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 7.5
+  },
+  {
+    "id": 11021,
+    "name": "Limastin",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg",
+    "manufacturer": "Oyster Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11022,
+    "name": "Ligend",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 11023,
+    "name": "Ligazid M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+1000 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 11024,
+    "name": "Ligazid M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11025,
+    "name": "Ligazid M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11026,
+    "name": "Ligazid",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11027,
+    "name": "Linadus",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 19.0
+  },
+  {
+    "id": 11028,
+    "name": "Linadi Plus",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+1000 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 11029,
+    "name": "Linadi Plus",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11030,
+    "name": "Linadi Plus",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11031,
+    "name": "Linadi",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11032,
+    "name": "Linacon",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11033,
+    "name": "Linacin",
+    "ingredient": "Clindamycin",
+    "strength": "300 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 15.04
+  },
+  {
+    "id": 11034,
+    "name": "Linacin",
+    "ingredient": "Clindamycin",
+    "strength": "150 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 11035,
+    "name": "Lin",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11036,
+    "name": "Lin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 15.05
+  },
+  {
+    "id": 11037,
+    "name": "Lin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11038,
+    "name": "Limpet M",
+    "ingredient": "Glimepiride + Metformin",
+    "strength": "1 mg+500 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 11039,
+    "name": "Limpet M",
+    "ingredient": "Glimepiride + Metformin",
+    "strength": "2 mg+500 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11040,
+    "name": "Limpet",
+    "ingredient": "Glimepiride",
+    "strength": "4 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 11041,
+    "name": "Limpet",
+    "ingredient": "Glimepiride",
+    "strength": "3 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11042,
+    "name": "Limpet",
+    "ingredient": "Glimepiride",
+    "strength": "2 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 11043,
+    "name": "Linalit-M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11044,
+    "name": "Linalit-M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11045,
+    "name": "Linalit",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11046,
+    "name": "Linajen",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 11047,
+    "name": "Linago",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 14.77
+  },
+  {
+    "id": 11048,
+    "name": "Linaglip-M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "5 mg+1000 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 11049,
+    "name": "Linaglip-M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11050,
+    "name": "Linaglip-M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11051,
+    "name": "Linaglip",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 11052,
+    "name": "Linadus M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+1000 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 11053,
+    "name": "Linadus M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11054,
+    "name": "Linadus M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11055,
+    "name": "Limpet",
+    "ingredient": "Glimepiride",
+    "strength": "1 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11056,
+    "name": "Limpa",
+    "ingredient": "Empagliflozin + Linagliptin",
+    "strength": "10 mg+5 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 11057,
+    "name": "Linatin M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11058,
+    "name": "Linatin M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 11059,
+    "name": "Linatin",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 11060,
+    "name": "Linatab M ER",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "5 mg+1000 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11061,
+    "name": "Linatab M ER",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+1000 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 11062,
+    "name": "Linatab M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+1000 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 11063,
+    "name": "Linatab M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11064,
+    "name": "Linatab M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11065,
+    "name": "Linatab E",
+    "ingredient": "Empagliflozin + Linagliptin",
+    "strength": "25 mg+5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 11066,
+    "name": "Linatab E",
+    "ingredient": "Empagliflozin + Linagliptin",
+    "strength": "10 mg+5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 11067,
+    "name": "Linatab",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11068,
+    "name": "Linastar M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11069,
+    "name": "Linastar M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11070,
+    "name": "Linastar",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11071,
+    "name": "Linarol-M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+1000 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 16.05
+  },
+  {
+    "id": 11072,
+    "name": "Linarol-M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11073,
+    "name": "Linax Plus",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 11074,
+    "name": "Linax Plus",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11075,
+    "name": "Linax",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 11076,
+    "name": "Linatin M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+1000 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11077,
+    "name": "Linarol-M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11078,
+    "name": "Linarol",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11079,
+    "name": "Linaptin M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11080,
+    "name": "Linaptin M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11081,
+    "name": "Linaptin",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11082,
+    "name": "Linamide",
+    "ingredient": "Lenalidomide",
+    "strength": "25 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 400.0
+  },
+  {
+    "id": 11083,
+    "name": "Linamide",
+    "ingredient": "Lenalidomide",
+    "strength": "10 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 200.0
+  },
+  {
+    "id": 11084,
+    "name": "Linamet",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+1000 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 11085,
+    "name": "Linamet",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11086,
+    "name": "Linamet",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11087,
+    "name": "Linexil",
+    "ingredient": "Linezolid",
+    "strength": "2 mg/ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11088,
+    "name": "Linexil",
+    "ingredient": "Linezolid",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11089,
+    "name": "Linexil",
+    "ingredient": "Linezolid",
+    "strength": "600 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 85.0
+  },
+  {
+    "id": 11090,
+    "name": "Linera M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+1000 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 11091,
+    "name": "Linera M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11092,
+    "name": "Linera M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11093,
+    "name": "Linera",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11094,
+    "name": "Lindex DS",
+    "ingredient": "Cephradine",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11095,
+    "name": "Lindex",
+    "ingredient": "Cephradine",
+    "strength": "1 gm/vial",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11096,
+    "name": "Lindex",
+    "ingredient": "Cephradine",
+    "strength": "500 mg/vial",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11097,
+    "name": "Lindex",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11098,
+    "name": "Lindex",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11099,
+    "name": "Lindex",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 13.0
+  },
+  {
+    "id": 11100,
+    "name": "Lindex",
+    "ingredient": "Cephradine",
+    "strength": "250 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 11101,
+    "name": "Lindamax Plus",
+    "ingredient": "Clindamycin + Tretinoin",
+    "strength": "1.2%+0.025%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11102,
+    "name": "Lindamax",
+    "ingredient": "Clindamycin (Lotion)",
+    "strength": "1%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11103,
+    "name": "Linita",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 15.05
+  },
+  {
+    "id": 11104,
+    "name": "Linez",
+    "ingredient": "Linezolid",
+    "strength": "400 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 60.0
+  },
+  {
+    "id": 11105,
+    "name": "Linez",
+    "ingredient": "Linezolid",
+    "strength": "600 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 85.0
+  },
+  {
+    "id": 11106,
+    "name": "Linexil",
+    "ingredient": "Linezolid",
+    "strength": "400 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 60.0
+  },
+  {
+    "id": 11107,
+    "name": "Lindamax",
+    "ingredient": "Clindamycin",
+    "strength": "300 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 11108,
+    "name": "Lindamax",
+    "ingredient": "Clindamycin",
+    "strength": "150 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11109,
+    "name": "Lindac",
+    "ingredient": "Sulindac",
+    "strength": "200 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 9.54
+  },
+  {
+    "id": 11110,
+    "name": "Lindac",
+    "ingredient": "Sulindac",
+    "strength": "100 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 11111,
+    "name": "Linda-S DS",
+    "ingredient": "Oxytocin",
+    "strength": "10 IU/ml",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11112,
+    "name": "Lincocin",
+    "ingredient": "Clindamycin",
+    "strength": "300 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 15.04
+  },
+  {
+    "id": 11113,
+    "name": "Lincocin",
+    "ingredient": "Clindamycin",
+    "strength": "150 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 11114,
+    "name": "Linaxitin",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 11115,
+    "name": "Linax Plus",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "5 mg+1000 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11116,
+    "name": "Linax Plus",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+1000 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11117,
+    "name": "Lipicon",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11118,
+    "name": "Lipichek",
+    "ingredient": "Amlodipine Besilate + Atorvastatin",
+    "strength": "5 mg+10 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 11.03
+  },
+  {
+    "id": 11119,
+    "name": "Lipex",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11120,
+    "name": "Lipex",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11121,
+    "name": "Liosal",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11122,
+    "name": "Lioresal",
+    "ingredient": "Baclofen",
+    "strength": "25 mg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 22.69
+  },
+  {
+    "id": 11123,
+    "name": "Lioresal",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 13.01
+  },
+  {
+    "id": 11124,
+    "name": "Liorel",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 8.05
+  },
+  {
+    "id": 11125,
+    "name": "Liorel",
+    "ingredient": "Baclofen",
+    "strength": "5 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 4.53
+  },
+  {
+    "id": 11126,
+    "name": "Liofen",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 11127,
+    "name": "Liofen",
+    "ingredient": "Baclofen",
+    "strength": "5 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 4.51
+  },
+  {
+    "id": 11128,
+    "name": "Linzolid",
+    "ingredient": "Linezolid",
+    "strength": "400 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 60.0
+  },
+  {
+    "id": 11129,
+    "name": "Linzolid",
+    "ingredient": "Linezolid",
+    "strength": "2 mg/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11130,
+    "name": "Linzolid",
+    "ingredient": "Linezolid",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11131,
+    "name": "Linzolid",
+    "ingredient": "Linezolid",
+    "strength": "600 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 85.0
+  },
+  {
+    "id": 11132,
+    "name": "Lintin",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 11133,
+    "name": "Lipigent",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11134,
+    "name": "Lipigent",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11135,
+    "name": "Lipidof",
+    "ingredient": "Fenofibrate",
+    "strength": "200 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 7.04
+  },
+  {
+    "id": 11136,
+    "name": "Lipicut",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 18.05
+  },
+  {
+    "id": 11137,
+    "name": "Lipicut",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 11138,
+    "name": "Lipicon",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "40 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 24.0
+  },
+  {
+    "id": 11139,
+    "name": "Lipicon",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11140,
+    "name": "Lino-M XR",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "5 mg+1000 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11141,
+    "name": "Lino-M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+850 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11142,
+    "name": "Lino-M",
+    "ingredient": "Linagliptin + Metformin Hydrochloride",
+    "strength": "2.5 mg+500 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11143,
+    "name": "Lino",
+    "ingredient": "Linagliptin",
+    "strength": "5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11144,
+    "name": "Linlid",
+    "ingredient": "Linezolid",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11145,
+    "name": "Linlid",
+    "ingredient": "Linezolid",
+    "strength": "600 mg",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 85.0
+  },
+  {
+    "id": 11146,
+    "name": "Linlid",
+    "ingredient": "Linezolid",
+    "strength": "400 mg",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 60.0
+  },
+  {
+    "id": 11147,
+    "name": "Lipovast",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 11148,
+    "name": "Lipostat",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 15.05
+  },
+  {
+    "id": 11149,
+    "name": "Lipostat",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 11150,
+    "name": "Lipofit",
+    "ingredient": "Intravenous Fat Emulsion",
+    "strength": "10%",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11151,
+    "name": "Lipobi",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11152,
+    "name": "Liploss",
+    "ingredient": "Pitavastatin Calcium",
+    "strength": "2 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 10.05
+  },
+  {
+    "id": 11153,
+    "name": "Liplo",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11154,
+    "name": "Liplo",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11155,
+    "name": "Lipiva Plus",
+    "ingredient": "Amlodipine Besilate + Atorvastatin",
+    "strength": "5 mg+10 mg",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 11156,
+    "name": "Lipiva",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11157,
+    "name": "Lipiva",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11158,
+    "name": "Lipitin",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 18.12
+  },
+  {
+    "id": 11159,
+    "name": "Lipitin",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 10.07
+  },
+  {
+    "id": 11160,
+    "name": "Lipistat",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11161,
+    "name": "Lipiros",
+    "ingredient": "Rosuvastatin",
+    "strength": "10 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 11162,
+    "name": "Lipiros",
+    "ingredient": "Rosuvastatin",
+    "strength": "5 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 12.5
+  },
+  {
+    "id": 11163,
+    "name": "Liquical",
+    "ingredient": "Calcitriol",
+    "strength": "0.25 mcg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 10.06
+  },
+  {
+    "id": 11164,
+    "name": "Liptor EZ",
+    "ingredient": "Atorvastatin + Ezetimibe",
+    "strength": "20 mg+10 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 11165,
+    "name": "Liptor EZ",
+    "ingredient": "Atorvastatin + Ezetimibe",
+    "strength": "10 mg+10 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11166,
+    "name": "Liptor",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "80 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 11167,
+    "name": "Liptor",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "40 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 24.16
+  },
+  {
+    "id": 11168,
+    "name": "Liptor",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 18.11
+  },
+  {
+    "id": 11169,
+    "name": "Liptor",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 10.07
+  },
+  {
+    "id": 11170,
+    "name": "Lipril",
+    "ingredient": "Lisinopril",
+    "strength": "10 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 5.53
+  },
+  {
+    "id": 11171,
+    "name": "Lipril",
+    "ingredient": "Lisinopril",
+    "strength": "5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 11172,
+    "name": "Lipired",
+    "ingredient": "Fenofibrate",
+    "strength": "200 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 7.04
+  },
+  {
+    "id": 11173,
+    "name": "Lipinor",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 11174,
+    "name": "Lipiles",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11175,
+    "name": "Lipiles",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11176,
+    "name": "Lipigent Plus",
+    "ingredient": "Amlodipine Besilate + Atorvastatin",
+    "strength": "5 mg+10 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 11177,
+    "name": "Livacol",
+    "ingredient": "Obeticholic Acid",
+    "strength": "5 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 11178,
+    "name": "Livacin",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11179,
+    "name": "Livacin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 15.05
+  },
+  {
+    "id": 11180,
+    "name": "Litrim",
+    "ingredient": "Sulphamethoxazole + Trimethoprim",
+    "strength": "400 mg+80 mg",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 2.02
+  },
+  {
+    "id": 11181,
+    "name": "Litrim",
+    "ingredient": "Sulphamethoxazole + Trimethoprim",
+    "strength": "(200 mg+40 mg)/5 ml",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11182,
+    "name": "Litizem",
+    "ingredient": "Diltiazem Hydrochloride (FC tablet)",
+    "strength": "60 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 3.8
+  },
+  {
+    "id": 11183,
+    "name": "Litizem",
+    "ingredient": "Diltiazem Hydrochloride (FC tablet)",
+    "strength": "30 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 11184,
+    "name": "Litiam ER",
+    "ingredient": "Lithium Carbonate",
+    "strength": "400 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 11185,
+    "name": "Lithosun SR",
+    "ingredient": "Lithium Carbonate",
+    "strength": "400 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 5.6
+  },
+  {
+    "id": 11186,
+    "name": "Lithium SR",
+    "ingredient": "Lithium Carbonate",
+    "strength": "400 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 11187,
+    "name": "Lithin SR",
+    "ingredient": "Lithium Carbonate",
+    "strength": "400 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 11188,
+    "name": "Lite",
+    "ingredient": "Ispaghula [Psyllium] Husk",
+    "strength": "3.5 gm/sachet",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11189,
+    "name": "Lit",
+    "ingredient": "Pioglitazone",
+    "strength": "15 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11190,
+    "name": "Listoral Original",
+    "ingredient": "Menthol + Thymol + Eucalyptol  + Methyl Salicylate",
+    "strength": NaN,
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11191,
+    "name": "Listoral Coolmint",
+    "ingredient": "Menthol + Thymol + Eucalyptol  + Methyl Salicylate",
+    "strength": NaN,
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11192,
+    "name": "Listacare Zero",
+    "ingredient": "Eucalyptol+ Menthol + Thymol",
+    "strength": "(91 mg+42 mg+63 mg)/100 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11193,
+    "name": "Livacor",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 14.17
+  },
+  {
+    "id": 11194,
+    "name": "Livacor",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "300 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 27.15
+  },
+  {
+    "id": 11195,
+    "name": "Livacol",
+    "ingredient": "Obeticholic Acid",
+    "strength": "10 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 55.0
+  },
+  {
+    "id": 11196,
+    "name": "Listacare Plus",
+    "ingredient": "Sodium Fluoride (Mouthwash)",
+    "strength": "0.02%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11197,
+    "name": "Listacare Gold",
+    "ingredient": "Menthol + Thymol + Eucalyptol  + Methyl Salicylate",
+    "strength": NaN,
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11198,
+    "name": "Listacare Blue Mint",
+    "ingredient": "Menthol + Thymol + Eucalyptol  + Methyl Salicylate",
+    "strength": NaN,
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11199,
+    "name": "Lispril",
+    "ingredient": "Lisinopril",
+    "strength": "5 mg",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 2.25
+  },
+  {
+    "id": 11200,
+    "name": "Liset",
+    "ingredient": "Levocetirizine Dihydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "MST Pharma",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 11201,
+    "name": "Lirosal",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11202,
+    "name": "Lirica",
+    "ingredient": "Pregabalin",
+    "strength": "25 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 11203,
+    "name": "Lirica",
+    "ingredient": "Pregabalin",
+    "strength": "50 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 13.0
+  },
+  {
+    "id": 11204,
+    "name": "Lirica",
+    "ingredient": "Pregabalin",
+    "strength": "75 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 11205,
+    "name": "Lirel Plus",
+    "ingredient": "Clopidogrel + Aspirin",
+    "strength": "75 mg+75 mg",
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 11.04
+  },
+  {
+    "id": 11206,
+    "name": "Lirel",
+    "ingredient": "Clopidogrel Bisulphate",
+    "strength": "75 mg",
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 10.04
+  },
+  {
+    "id": 11207,
+    "name": "LM",
+    "ingredient": "S-Amlodipine Besilate (Levamlodipine)",
+    "strength": "5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 11208,
+    "name": "LM",
+    "ingredient": "S-Amlodipine Besilate (Levamlodipine)",
+    "strength": "2.5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 11209,
+    "name": "LK Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11210,
+    "name": "LK",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11211,
+    "name": "LK",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 11212,
+    "name": "Lizen",
+    "ingredient": "Linezolid",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11213,
+    "name": "Lizen",
+    "ingredient": "Linezolid",
+    "strength": "600 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 85.0
+  },
+  {
+    "id": 11214,
+    "name": "Lixidol",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11215,
+    "name": "Livwel",
+    "ingredient": "Multivitamin & Multimineral [A-Z syrup preparation]",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11216,
+    "name": "Livoton",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11217,
+    "name": "Livodel",
+    "ingredient": "Levosalbutamol (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11218,
+    "name": "Livocard Plus",
+    "ingredient": "Clopidogrel + Aspirin",
+    "strength": "75 mg+75 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11219,
+    "name": "Livocard",
+    "ingredient": "Clopidogrel Bisulphate",
+    "strength": "75 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11220,
+    "name": "Livita",
+    "ingredient": "Iron Polymaltose Complex + Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11221,
+    "name": "Liveric",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "300 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 20.07
+  },
+  {
+    "id": 11222,
+    "name": "Liveric",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 11.03
+  },
+  {
+    "id": 11223,
+    "name": "Locin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11224,
+    "name": "Locin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 11225,
+    "name": "Locard Plus",
+    "ingredient": "Amlodipine Besilate + Atenolol",
+    "strength": "5 mg+50 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 3.02
+  },
+  {
+    "id": 11226,
+    "name": "Locard",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "5 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 3.05
+  },
+  {
+    "id": 11227,
+    "name": "Locaine",
+    "ingredient": "Lidocaine Hydrochloride (Injection)",
+    "strength": "2%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11228,
+    "name": "LNC",
+    "ingredient": "Cilnidipine",
+    "strength": "10 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 11229,
+    "name": "LNC",
+    "ingredient": "Cilnidipine",
+    "strength": "5 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 11230,
+    "name": "Livcare",
+    "ingredient": "Obeticholic Acid",
+    "strength": "5 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 11231,
+    "name": "Livcare",
+    "ingredient": "Obeticholic Acid",
+    "strength": "10 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 55.0
+  },
+  {
+    "id": 11232,
+    "name": "Livax",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11233,
+    "name": "Livas",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 11234,
+    "name": "Livas",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11235,
+    "name": "Livadox",
+    "ingredient": "Obeticholic Acid",
+    "strength": "10 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 55.0
+  },
+  {
+    "id": 11236,
+    "name": "Livadox",
+    "ingredient": "Obeticholic Acid",
+    "strength": "5 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 11237,
+    "name": "Lofat",
+    "ingredient": "Fenofibrate",
+    "strength": "200 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 11238,
+    "name": "Lofam",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 11239,
+    "name": "Lodipin",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "5 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 11240,
+    "name": "Lodin Plus",
+    "ingredient": "Loratadine + Pseudoephedrine",
+    "strength": "10 mg+240 mg",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11241,
+    "name": "Lodicard",
+    "ingredient": "Amlodipine Besilate + Atenolol",
+    "strength": "5 mg+50 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11242,
+    "name": "Lodical Plus",
+    "ingredient": "Amlodipine Besilate + Atenolol",
+    "strength": "5 mg+50 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11243,
+    "name": "Lodical",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "5 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 11244,
+    "name": "Lodiben",
+    "ingredient": "Amlodipine Besilate + Benazepril Hydrochloride",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11245,
+    "name": "Lodiben",
+    "ingredient": "Amlodipine Besilate + Benazepril Hydrochloride",
+    "strength": "5 mg+10 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11246,
+    "name": "Lodiben",
+    "ingredient": "Amlodipine Besilate + Benazepril Hydrochloride",
+    "strength": "2.5 mg+10 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 11247,
+    "name": "Loderm",
+    "ingredient": "Clotrimazole (Topical)",
+    "strength": "1%",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11248,
+    "name": "Locular Plus",
+    "ingredient": "Brimonidine Tartrate + Timolol Maleate",
+    "strength": "0.2%+0.5%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11249,
+    "name": "Locular",
+    "ingredient": "Brimonidine Tartrate",
+    "strength": "0.20%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11250,
+    "name": "Loctril",
+    "ingredient": "Montelukast Sodium",
+    "strength": "10 mg",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 11251,
+    "name": "Loctoz",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11252,
+    "name": "Locopain-TR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 11253,
+    "name": "Lok Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11254,
+    "name": "Lograin",
+    "ingredient": "Tolfenamic acid",
+    "strength": "200 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11255,
+    "name": "Logibac",
+    "ingredient": "Ceftibuten Dihydrate",
+    "strength": "400 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 120.0
+  },
+  {
+    "id": 11256,
+    "name": "Logibac",
+    "ingredient": "Ceftibuten Dihydrate",
+    "strength": "90 mg/5 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11257,
+    "name": "Logeva",
+    "ingredient": "Super antioxidant [vitamins & minerals]",
+    "strength": NaN,
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 11258,
+    "name": "Lofos",
+    "ingredient": "Calcium Acetate",
+    "strength": "667 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11259,
+    "name": "Loflox",
+    "ingredient": "Lomefloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11260,
+    "name": "Lofens",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 8.5
+  },
+  {
+    "id": 11261,
+    "name": "Locopain",
+    "ingredient": "Diclofenac Sodium (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11262,
+    "name": "Locoma",
+    "ingredient": "Brimonidine Tartrate + Timolol Maleate",
+    "strength": "0.2%+0.5%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11263,
+    "name": "Locol Plus",
+    "ingredient": "Amlodipine Besilate + Atorvastatin",
+    "strength": "5 mg+10 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 11.04
+  },
+  {
+    "id": 11264,
+    "name": "Locol",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 18.07
+  },
+  {
+    "id": 11265,
+    "name": "Locol",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 10.04
+  },
+  {
+    "id": 11266,
+    "name": "Locin",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11267,
+    "name": "Lonet",
+    "ingredient": "Atenolol",
+    "strength": "50 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.77
+  },
+  {
+    "id": 11268,
+    "name": "Lonet",
+    "ingredient": "Atenolol",
+    "strength": "100 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 1.37
+  },
+  {
+    "id": 11269,
+    "name": "Lonazep MD",
+    "ingredient": "Clonazepam",
+    "strength": "2 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11270,
+    "name": "Lonazep MD",
+    "ingredient": "Clonazepam",
+    "strength": "1 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11271,
+    "name": "Lonazep MD",
+    "ingredient": "Clonazepam",
+    "strength": "0.5 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 11272,
+    "name": "Lonazep",
+    "ingredient": "Clonazepam",
+    "strength": "2 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11273,
+    "name": "Lonazep",
+    "ingredient": "Clonazepam",
+    "strength": "0.5 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11274,
+    "name": "Lonapam",
+    "ingredient": "Clonazepam",
+    "strength": "1 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 11275,
+    "name": "Lonapam",
+    "ingredient": "Clonazepam",
+    "strength": "2 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 11276,
+    "name": "Lonapam",
+    "ingredient": "Clonazepam",
+    "strength": "0.5 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 11277,
+    "name": "Lomir",
+    "ingredient": "Isradipine",
+    "strength": "2.5 mg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 19.39
+  },
+  {
+    "id": 11278,
+    "name": "Lomexa",
+    "ingredient": "Lomefloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11279,
+    "name": "Lomesec",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Aexim Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 11280,
+    "name": "Lomequin",
+    "ingredient": "Lomefloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11281,
+    "name": "Lomegen",
+    "ingredient": "Lomefloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11282,
+    "name": "Lomeflox",
+    "ingredient": "Lomefloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11283,
+    "name": "Lopan",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "10 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 3.43
+  },
+  {
+    "id": 11284,
+    "name": "Lopamid",
+    "ingredient": "Loperamide Hydrochloride",
+    "strength": "2 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 11285,
+    "name": "Lopadol",
+    "ingredient": "Ketorolac Tromethamine (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11286,
+    "name": "Lopadine Max",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.70%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11287,
+    "name": "Lopadine DS",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.20%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11288,
+    "name": "Lopadine",
+    "ingredient": "Olopatadine Hydrochloride (Nasal Spray)",
+    "strength": "600 mcg/spray",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11289,
+    "name": "Lopadine",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11290,
+    "name": "Longpara",
+    "ingredient": "Paracetamol",
+    "strength": "665 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 1.51
+  },
+  {
+    "id": 11291,
+    "name": "Lomeflox",
+    "ingredient": "Lomefloxacin (Oral)",
+    "strength": "400 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 11292,
+    "name": "Lomecin",
+    "ingredient": "Lomefloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Reman Drug Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11293,
+    "name": "Lomecin",
+    "ingredient": "Lomefloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Reman Drug Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11294,
+    "name": "Lomebac",
+    "ingredient": "Lomefloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11295,
+    "name": "Lola",
+    "ingredient": "L-Ornithine L-Aspartate",
+    "strength": "3 gm/sachet",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11296,
+    "name": "Lok-50",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11297,
+    "name": "Lopoten",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11298,
+    "name": "Lopoten",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 11299,
+    "name": "Lopos Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "100 mg+25 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 10.04
+  },
+  {
+    "id": 11300,
+    "name": "Lopos",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11301,
+    "name": "Lopos",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 3.51
+  },
+  {
+    "id": 11302,
+    "name": "Lopo Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11303,
+    "name": "Lopo",
+    "ingredient": "Losartan Potassium",
+    "strength": "100 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11304,
+    "name": "Lopo",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11305,
+    "name": "Lopo",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 11306,
+    "name": "Loplate Plus",
+    "ingredient": "Clopidogrel + Aspirin",
+    "strength": "75 mg+75 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 11.03
+  },
+  {
+    "id": 11307,
+    "name": "Loplate",
+    "ingredient": "Clopidogrel Bisulphate",
+    "strength": "75 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 11308,
+    "name": "Lopirel Plus",
+    "ingredient": "Clopidogrel + Aspirin",
+    "strength": "75 mg+75 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11309,
+    "name": "Lopirel",
+    "ingredient": "Clopidogrel Bisulphate",
+    "strength": "75 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11310,
+    "name": "Lopin Plus",
+    "ingredient": "Amlodipine Besilate + Atenolol",
+    "strength": "5 mg+25 mg",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 11311,
+    "name": "Lopin",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "5 mg",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 11312,
+    "name": "Lopidam",
+    "ingredient": "Iopamidol",
+    "strength": "370 mg/ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11313,
+    "name": "Lora",
+    "ingredient": "Loratadine",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11314,
+    "name": "Lora",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 2.51
+  },
+  {
+    "id": 11315,
+    "name": "Lopresor",
+    "ingredient": "Metoprolol Tartrate",
+    "strength": "50 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 1.3
+  },
+  {
+    "id": 11316,
+    "name": "Lopres",
+    "ingredient": "Atenolol",
+    "strength": "100 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 1.36
+  },
+  {
+    "id": 11317,
+    "name": "Loprenol",
+    "ingredient": "Loteprednol Etabonate",
+    "strength": "0.50%",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11318,
+    "name": "Lopoten Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11319,
+    "name": "Lopoten Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "100 mg+12.5 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11320,
+    "name": "Lopidam",
+    "ingredient": "Iopamidol",
+    "strength": "370 mg/ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11321,
+    "name": "Lopez",
+    "ingredient": "Olanzapine",
+    "strength": "10 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 4.54
+  },
+  {
+    "id": 11322,
+    "name": "Lopez",
+    "ingredient": "Olanzapine",
+    "strength": "5 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 2.52
+  },
+  {
+    "id": 11323,
+    "name": "Loperin",
+    "ingredient": "Loperamide Hydrochloride",
+    "strength": "2 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 11324,
+    "name": "Lopenta",
+    "ingredient": "Tapentadol Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 11325,
+    "name": "Lopenta",
+    "ingredient": "Tapentadol Hydrochloride",
+    "strength": "75 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 11326,
+    "name": "Lopenta",
+    "ingredient": "Tapentadol Hydrochloride",
+    "strength": "50 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11327,
+    "name": "Lorix Plus",
+    "ingredient": "Permethrin + Crotamiton",
+    "strength": "5%+10%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11328,
+    "name": "Lorix",
+    "ingredient": "Permethrin",
+    "strength": "5% w/w",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11329,
+    "name": "Lorin",
+    "ingredient": "Loratadine",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11330,
+    "name": "Lorin",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 3.02
+  },
+  {
+    "id": 11331,
+    "name": "Loril",
+    "ingredient": "Losartan Potassium",
+    "strength": "100 mg",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11332,
+    "name": "Loril",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11333,
+    "name": "Loridon",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/ml",
+    "manufacturer": "Modern Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11334,
+    "name": "Loridon",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Modern Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11335,
+    "name": "Loridon",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Modern Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 11336,
+    "name": "Lorfast",
+    "ingredient": "Loratadine",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11337,
+    "name": "Lorfast",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 11338,
+    "name": "Loreta",
+    "ingredient": "Letrozole",
+    "strength": "2.5 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 11339,
+    "name": "Loren",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 11340,
+    "name": "Lorbrexen",
+    "ingredient": "Lorlatinib",
+    "strength": "100 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 3200.0
+  },
+  {
+    "id": 11341,
+    "name": "Loratin Fast",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 11342,
+    "name": "Loratin",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 11343,
+    "name": "Losa",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 3.51
+  },
+  {
+    "id": 11344,
+    "name": "Losa",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 11345,
+    "name": "Loratec",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 11346,
+    "name": "Loratamax",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 11347,
+    "name": "Lorat",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 3.05
+  },
+  {
+    "id": 11348,
+    "name": "Lorastine",
+    "ingredient": "Loratadine",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "United Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11349,
+    "name": "Lorastine",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "manufacturer": "United Pharmaceuticals Ltd.",
+    "unitPrice": 3.02
+  },
+  {
+    "id": 11350,
+    "name": "Lorapam",
+    "ingredient": "Lorazepam",
+    "strength": "4 mg/ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11351,
+    "name": "Loramide",
+    "ingredient": "Loperamide Hydrochloride",
+    "strength": "2 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 0.5
+  },
+  {
+    "id": 11352,
+    "name": "Lorades",
+    "ingredient": "Desloratadine",
+    "strength": "2.5 mg/5 ml",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11353,
+    "name": "Lorades",
+    "ingredient": "Desloratadine",
+    "strength": "5 mg",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 2.51
+  },
+  {
+    "id": 11354,
+    "name": "Loradale",
+    "ingredient": "Loratadine + Pseudoephedrine",
+    "strength": "10 mg+240 mg",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 11355,
+    "name": "Loracef",
+    "ingredient": "Cefaclor Monohydrate",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11356,
+    "name": "Loracef",
+    "ingredient": "Cefaclor Monohydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11357,
+    "name": "Losar",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11358,
+    "name": "Losapress",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11359,
+    "name": "Losapress",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 4.05
+  },
+  {
+    "id": 11360,
+    "name": "Losapot Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11361,
+    "name": "Losapot",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11362,
+    "name": "Losap",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 5.97
+  },
+  {
+    "id": 11363,
+    "name": "Losanil",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 7.39
+  },
+  {
+    "id": 11364,
+    "name": "Losan Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 8.02
+  },
+  {
+    "id": 11365,
+    "name": "Losan",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 8.02
+  },
+  {
+    "id": 11366,
+    "name": "Losan",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 4.51
+  },
+  {
+    "id": 11367,
+    "name": "Losamax-H",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 11368,
+    "name": "Losamax",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 11369,
+    "name": "Losacor Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11370,
+    "name": "Losacor",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11371,
+    "name": "Losacard HZ",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 11372,
+    "name": "Losacard",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 11373,
+    "name": "Losaron",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 11374,
+    "name": "Losark",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Doctor TIMS Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11375,
+    "name": "Losardil",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "100 mg+25 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 12.05
+  },
+  {
+    "id": 11376,
+    "name": "Losardil",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "100 mg+12.5 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 12.05
+  },
+  {
+    "id": 11377,
+    "name": "Losardil",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 8.05
+  },
+  {
+    "id": 11378,
+    "name": "Losardil",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "25 mg+12.5 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 11379,
+    "name": "Losardil",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 8.05
+  },
+  {
+    "id": 11380,
+    "name": "Losardil",
+    "ingredient": "Losartan Potassium",
+    "strength": "100 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 12.05
+  },
+  {
+    "id": 11381,
+    "name": "Losardil",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 4.55
+  },
+  {
+    "id": 11382,
+    "name": "Losarcar Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11383,
+    "name": "Losarcar",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11384,
+    "name": "Losarcar",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 11385,
+    "name": "Losacard",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 4.51
+  },
+  {
+    "id": 11386,
+    "name": "Losa Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 8.02
+  },
+  {
+    "id": 11387,
+    "name": "Losectil",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11388,
+    "name": "Losectil",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/sachet",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11389,
+    "name": "Losectil",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg/sachet",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11390,
+    "name": "Losectil",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 11391,
+    "name": "Losectil",
+    "ingredient": "Omeprazole",
+    "strength": "10 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 11392,
+    "name": "Losectil",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 11393,
+    "name": "Losatan HZ",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11394,
+    "name": "Losatan",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11395,
+    "name": "Losatan",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 11396,
+    "name": "Losarva Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11397,
+    "name": "Losarva",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 11398,
+    "name": "Losarva",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 11399,
+    "name": "Losartium-H",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 11400,
+    "name": "Losartium",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 11401,
+    "name": "Losart-P",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11402,
+    "name": "Losart Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "100 mg+25 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 12.03
+  },
+  {
+    "id": 11403,
+    "name": "Losek",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 11404,
+    "name": "Losek",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 11405,
+    "name": "Losectil V",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11406,
+    "name": "Losectil V",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 11407,
+    "name": "Losectil MUPS",
+    "ingredient": "Omeprazole (MUPS tablet)",
+    "strength": "20 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 11408,
+    "name": "Losectil MUPS",
+    "ingredient": "Omeprazole (MUPS tablet)",
+    "strength": "40 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11409,
+    "name": "Losectil DR",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 11410,
+    "name": "Losart Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "100 mg+12.5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 12.03
+  },
+  {
+    "id": 11411,
+    "name": "Losart Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 11412,
+    "name": "Losart",
+    "ingredient": "Losartan Potassium",
+    "strength": "100 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 12.03
+  },
+  {
+    "id": 11413,
+    "name": "Losart",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 11414,
+    "name": "Losart",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 4.51
+  },
+  {
+    "id": 11415,
+    "name": "Losarpex Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11416,
+    "name": "Losarpex",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11417,
+    "name": "Lotemic",
+    "ingredient": "Loteprednol Etabonate",
+    "strength": "0.50%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11418,
+    "name": "Lotem",
+    "ingredient": "Montelukast Sodium",
+    "strength": "10 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 11419,
+    "name": "Lotem",
+    "ingredient": "Montelukast Sodium",
+    "strength": "5 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11420,
+    "name": "Lotem",
+    "ingredient": "Montelukast Sodium",
+    "strength": "4 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 11421,
+    "name": "Loteflam T",
+    "ingredient": "Loteprednol Etabonate + Tobramycin",
+    "strength": "0.5%+0.3%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11422,
+    "name": "Loteflam G",
+    "ingredient": "Loteprednol Etabonate + Gatifloxacin",
+    "strength": "0.5%+0.3%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11423,
+    "name": "Loteflam",
+    "ingredient": "Loteprednol Etabonate",
+    "strength": "0.50%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11424,
+    "name": "Loteflam",
+    "ingredient": "Loteprednol Etabonate",
+    "strength": "0.50%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11425,
+    "name": "Loteba",
+    "ingredient": "Loteprednol Etabonate + Tobramycin",
+    "strength": "0.5%+0.3%",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11426,
+    "name": "Lotas",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 5.69
+  },
+  {
+    "id": 11427,
+    "name": "Losucon M",
+    "ingredient": "Glimepiride + Metformin",
+    "strength": "2 mg+500 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11428,
+    "name": "Losucon M",
+    "ingredient": "Glimepiride + Metformin",
+    "strength": "1 mg+500 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 11429,
+    "name": "Losucon",
+    "ingredient": "Glimepiride",
+    "strength": "4 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 11430,
+    "name": "Losucon",
+    "ingredient": "Glimepiride",
+    "strength": "3 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11431,
+    "name": "Losucon",
+    "ingredient": "Glimepiride",
+    "strength": "2 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 11432,
+    "name": "Losucon",
+    "ingredient": "Glimepiride",
+    "strength": "1 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11433,
+    "name": "Lotenate",
+    "ingredient": "Loteprednol Etabonate",
+    "strength": "0.50%",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11434,
+    "name": "Lotemycin",
+    "ingredient": "Loteprednol Etabonate + Tobramycin",
+    "strength": "0.5%+0.3%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11435,
+    "name": "Lotemic T",
+    "ingredient": "Loteprednol Etabonate + Tobramycin",
+    "strength": "0.5%+0.3%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11436,
+    "name": "Lospre",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11437,
+    "name": "Lospil Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11438,
+    "name": "Lospil",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11439,
+    "name": "Lospan",
+    "ingredient": "Baclofen",
+    "strength": "25 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 11440,
+    "name": "Lospan",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11441,
+    "name": "Losium Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "100 mg+12.5 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11442,
+    "name": "Losium Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 8.5
+  },
+  {
+    "id": 11443,
+    "name": "Losium",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 8.5
+  },
+  {
+    "id": 11444,
+    "name": "Losita",
+    "ingredient": "Escitalopram Oxalate",
+    "strength": "20 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 11445,
+    "name": "Losita",
+    "ingredient": "Escitalopram Oxalate",
+    "strength": "10 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11446,
+    "name": "Losita",
+    "ingredient": "Escitalopram Oxalate",
+    "strength": "5 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11447,
+    "name": "Lotrix",
+    "ingredient": "Permethrin",
+    "strength": "5% w/w",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11448,
+    "name": "Lotrel T",
+    "ingredient": "Loteprednol Etabonate + Tobramycin",
+    "strength": "0.5%+0.3%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11449,
+    "name": "Lotrel G",
+    "ingredient": "Loteprednol Etabonate + Gatifloxacin",
+    "strength": "0.5%+0.3%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11450,
+    "name": "Lotrel",
+    "ingredient": "Loteprednol Etabonate",
+    "strength": "0.50%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11451,
+    "name": "Lotor",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 11452,
+    "name": "Loterex-T",
+    "ingredient": "Loteprednol Etabonate + Tobramycin",
+    "strength": "0.5%+0.3%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11453,
+    "name": "Loterex-G",
+    "ingredient": "Loteprednol Etabonate + Gatifloxacin",
+    "strength": "0.5%+0.3%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11454,
+    "name": "Loterex",
+    "ingredient": "Loteprednol Etabonate",
+    "strength": "0.50%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11455,
+    "name": "Lotepro Plus",
+    "ingredient": "Loteprednol Etabonate + Tobramycin",
+    "strength": "0.5%+0.3%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11456,
+    "name": "Lotepro G",
+    "ingredient": "Loteprednol Etabonate + Gatifloxacin",
+    "strength": "0.5%+0.3%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11457,
+    "name": "Lotepro DS",
+    "ingredient": "Loteprednol Etabonate",
+    "strength": "1%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11458,
+    "name": "Lotepro",
+    "ingredient": "Loteprednol Etabonate",
+    "strength": "0.50%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11459,
+    "name": "Lotepred Plus",
+    "ingredient": "Loteprednol Etabonate + Tobramycin",
+    "strength": "0.5%+0.3%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11460,
+    "name": "Lotepred DS",
+    "ingredient": "Loteprednol Etabonate",
+    "strength": "1%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11461,
+    "name": "Lotepred",
+    "ingredient": "Loteprednol Etabonate",
+    "strength": "0.50%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11462,
+    "name": "Lotepred",
+    "ingredient": "Loteprednol Etabonate",
+    "strength": "0.50%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11463,
+    "name": "Lovask-A",
+    "ingredient": "Amlodipine Besilate + Atenolol",
+    "strength": "5 mg+25 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11464,
+    "name": "Lovask",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "5 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 11465,
+    "name": "Lovapres",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "5 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 11466,
+    "name": "Lovanzo",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 11467,
+    "name": "Lovanzo",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 11468,
+    "name": "Loval",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11469,
+    "name": "Loval",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 2.01
+  },
+  {
+    "id": 11470,
+    "name": "Lotensyl",
+    "ingredient": "Lercanidipine Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 5.56
+  },
+  {
+    "id": 11471,
+    "name": "Lotenol T",
+    "ingredient": "Loteprednol Etabonate + Tobramycin",
+    "strength": "0.5%+0.3%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11472,
+    "name": "Lotenol G",
+    "ingredient": "Loteprednol Etabonate + Gatifloxacin",
+    "strength": "0.5%+0.3%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11473,
+    "name": "Lotenol",
+    "ingredient": "Loteprednol Etabonate",
+    "strength": "0.50%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11474,
+    "name": "Lotenol",
+    "ingredient": "Loteprednol Etabonate",
+    "strength": "0.50%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11475,
+    "name": "Lotenib",
+    "ingredient": "Larotrectinib",
+    "strength": "100 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11476,
+    "name": "Lotenate Plus",
+    "ingredient": "Loteprednol Etabonate + Tobramycin",
+    "strength": "0.5%+0.3%",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11477,
+    "name": "Lubicon",
+    "ingredient": "Lubiprostone",
+    "strength": "24 mcg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 11478,
+    "name": "Lubicon",
+    "ingredient": "Lubiprostone",
+    "strength": "8 mcg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 11479,
+    "name": "Lubgel",
+    "ingredient": "Carboxymethylcellulose Sodium",
+    "strength": "1%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11480,
+    "name": "Luban DS",
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 3.3
+  },
+  {
+    "id": 11481,
+    "name": "Ltdin",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "manufacturer": "Modern Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 11482,
+    "name": "Lozin",
+    "ingredient": "Levocetirizine Dihydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 11483,
+    "name": "Lozide",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 11484,
+    "name": "Lozicum",
+    "ingredient": "Lorazepam",
+    "strength": "4 mg/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11485,
+    "name": "Lozicum",
+    "ingredient": "Lorazepam",
+    "strength": "1 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 11486,
+    "name": "Lozana",
+    "ingredient": "Danazol",
+    "strength": "200 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 38.0
+  },
+  {
+    "id": 11487,
+    "name": "Lozana",
+    "ingredient": "Danazol",
+    "strength": "100 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 11488,
+    "name": "Loxyl",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 6.76
+  },
+  {
+    "id": 11489,
+    "name": "Loxodol",
+    "ingredient": "Lornoxicam",
+    "strength": "4 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 6.5
+  },
+  {
+    "id": 11490,
+    "name": "Loxin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 11.93
+  },
+  {
+    "id": 11491,
+    "name": "Loxetine",
+    "ingredient": "Duloxetine Hydrochloride",
+    "strength": "30 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11492,
+    "name": "Loxetine",
+    "ingredient": "Duloxetine Hydrochloride",
+    "strength": "20 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 11493,
+    "name": "Lubrex",
+    "ingredient": "Glycerol + Hypromellose + Polyethylene Glycol 400",
+    "strength": "0.2%+0.36%+1%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11494,
+    "name": "Lubistone",
+    "ingredient": "Lubiprostone",
+    "strength": "8 mcg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 11495,
+    "name": "Lubistone",
+    "ingredient": "Lubiprostone",
+    "strength": "24 mcg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 11496,
+    "name": "Lubilax",
+    "ingredient": "Lubiprostone",
+    "strength": "24 mcg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 40.12
+  },
+  {
+    "id": 11497,
+    "name": "Lubilax",
+    "ingredient": "Lubiprostone",
+    "strength": "8 mcg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 15.05
+  },
+  {
+    "id": 11498,
+    "name": "Lubigut",
+    "ingredient": "Lubiprostone",
+    "strength": "24 mcg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 11499,
+    "name": "Lubigut",
+    "ingredient": "Lubiprostone",
+    "strength": "8 mcg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 11500,
+    "name": "Lox-D",
+    "ingredient": "Ciprofloxacin + Dexamethasone",
+    "strength": "0.3%+0.1%",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11501,
+    "name": "Lox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11502,
+    "name": "Lox",
+    "ingredient": "Ciprofloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11503,
+    "name": "Lowet",
+    "ingredient": "Orlistat",
+    "strength": "120 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 70.84
+  },
+  {
+    "id": 11504,
+    "name": "Lovicin",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11505,
+    "name": "Lovicin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 11506,
+    "name": "Loverin",
+    "ingredient": "Dicycloverine Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 2.01
+  },
+  {
+    "id": 11507,
+    "name": "Lucrin Depot",
+    "ingredient": "Leuprorelin Acetate",
+    "strength": "11.25 mg",
+    "manufacturer": "Abbott Laboratories",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11508,
+    "name": "Lucrin Depot",
+    "ingredient": "Leuprorelin Acetate",
+    "strength": "3.75 mg",
+    "manufacturer": "Abbott Laboratories",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11509,
+    "name": "Lucon",
+    "ingredient": "Fluconazole",
+    "strength": "150 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 22.15
+  },
+  {
+    "id": 11510,
+    "name": "Lucon",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 8.06
+  },
+  {
+    "id": 11511,
+    "name": "Lucidol",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "100 mg/2 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11512,
+    "name": "Lucidol",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 11513,
+    "name": "Lucidol",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "50 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 7.5
+  },
+  {
+    "id": 11514,
+    "name": "Lucetum",
+    "ingredient": "Piracetam",
+    "strength": "1200 mg",
+    "manufacturer": "EGIS Pharmaceuticals Ltd.",
+    "unitPrice": 15.75
+  },
+  {
+    "id": 11515,
+    "name": "Lucetam",
+    "ingredient": "Piracetam",
+    "strength": "1200 mg",
+    "manufacturer": "City Overseas Ltd.",
+    "unitPrice": 15.75
+  },
+  {
+    "id": 11516,
+    "name": "Lucentis",
+    "ingredient": "Ranibizumab",
+    "strength": "0.5 mg/0.05 ml",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11517,
+    "name": "Lucent",
+    "ingredient": "Calcitriol",
+    "strength": "0.25 mcg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11518,
+    "name": "Lucazol",
+    "ingredient": "Luliconazole",
+    "strength": "1%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11519,
+    "name": "Lucan-R",
+    "ingredient": "Fluconazole",
+    "strength": "200 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 11520,
+    "name": "Lucan-R",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg/5 ml",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11521,
+    "name": "Lucan-R",
+    "ingredient": "Fluconazole",
+    "strength": "150 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 22.08
+  },
+  {
+    "id": 11522,
+    "name": "Lucan-R",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 11523,
+    "name": "Luf",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11524,
+    "name": "Luf",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11525,
+    "name": "Luf",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "250 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 5.5
+  },
+  {
+    "id": 11526,
+    "name": "Ludiomil",
+    "ingredient": "Maprotiline Hydrochloride",
+    "strength": "25 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 6.5
+  },
+  {
+    "id": 11527,
+    "name": "Lucza",
+    "ingredient": "Fluconazole",
+    "strength": "150 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 22.15
+  },
+  {
+    "id": 11528,
+    "name": "Lucza",
+    "ingredient": "Fluconazole",
+    "strength": "200 mg/100 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11529,
+    "name": "Lucza",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 8.05
+  },
+  {
+    "id": 11530,
+    "name": "Lubtear",
+    "ingredient": "Dextran + Hypromellose",
+    "strength": "0.1%+0.3%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11531,
+    "name": "Lubrimax",
+    "ingredient": "Carboxymethylcellulose Sodium",
+    "strength": "1%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11532,
+    "name": "Lubrigel",
+    "ingredient": "Polyethylene Glycol + Propylene Glycol",
+    "strength": "0.4%+0.3%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11533,
+    "name": "Lubric Gel",
+    "ingredient": "Hydroxypropyl Methylcellulose",
+    "strength": "2%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11534,
+    "name": "Lubric Extra",
+    "ingredient": "Carboxymethylcellulose Sodium + Hypromellose",
+    "strength": "0.25%+0.3%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11535,
+    "name": "Lubric D",
+    "ingredient": "Dextran + Hypromellose",
+    "strength": "0.1%+0.3%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11536,
+    "name": "Lubric",
+    "ingredient": "Hypromellose",
+    "strength": "0.50%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11537,
+    "name": "Lupelac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11538,
+    "name": "Lunox",
+    "ingredient": "Vitamin C, Vitamin E, Lutein, Copper & Zinc",
+    "strength": NaN,
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 8.05
+  },
+  {
+    "id": 11539,
+    "name": "Lunarzin",
+    "ingredient": "Flunarizine",
+    "strength": "5 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 11540,
+    "name": "Lunarzin",
+    "ingredient": "Flunarizine",
+    "strength": "10 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 11541,
+    "name": "Lumona FT",
+    "ingredient": "Montelukast Sodium",
+    "strength": "5 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11542,
+    "name": "Lumona FT",
+    "ingredient": "Montelukast Sodium",
+    "strength": "4 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11543,
+    "name": "Lumona",
+    "ingredient": "Montelukast Sodium",
+    "strength": "4 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 11544,
+    "name": "Lumona",
+    "ingredient": "Montelukast Sodium",
+    "strength": "5 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 11545,
+    "name": "Lumona",
+    "ingredient": "Montelukast Sodium",
+    "strength": "4 mg/3.5 gm",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11546,
+    "name": "Lumona",
+    "ingredient": "Montelukast Sodium",
+    "strength": "10 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 11547,
+    "name": "Luminus",
+    "ingredient": "Montelukast Sodium",
+    "strength": "10 mg",
+    "manufacturer": "DBL Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 11548,
+    "name": "Luminor",
+    "ingredient": "Brimonidine Tartrate",
+    "strength": "0.03%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11549,
+    "name": "Lumigan",
+    "ingredient": "Bimatoprost",
+    "strength": "0.03%",
+    "manufacturer": "Allergan, Inc.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11550,
+    "name": "Lumexit",
+    "ingredient": "Flupentixol + Melitracen",
+    "strength": "0.5 mg+10 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 11551,
+    "name": "Lumex",
+    "ingredient": "Lomefloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11552,
+    "name": "Lumertam",
+    "ingredient": "Artemether + Lumefantrine",
+    "strength": "20 mg+120 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 20.13
+  },
+  {
+    "id": 11553,
+    "name": "Luraprex",
+    "ingredient": "Lurasidone Hydrochloride",
+    "strength": "20 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 11554,
+    "name": "Luraprex",
+    "ingredient": "Lurasidone Hydrochloride",
+    "strength": "40 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 11555,
+    "name": "Luradox",
+    "ingredient": "Lurasidone Hydrochloride",
+    "strength": "40 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 11556,
+    "name": "Luradox",
+    "ingredient": "Lurasidone Hydrochloride",
+    "strength": "20 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 11557,
+    "name": "Lupron",
+    "ingredient": "Levocetirizine Dihydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 11558,
+    "name": "Lupred",
+    "ingredient": "Difluprednate",
+    "strength": "0.05%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11559,
+    "name": "Lupravir",
+    "ingredient": "Molnupiravir",
+    "strength": "200 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 11560,
+    "name": "Lumenta",
+    "ingredient": "Montelukast Sodium",
+    "strength": "10 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 11561,
+    "name": "Lumenta",
+    "ingredient": "Montelukast Sodium",
+    "strength": "5 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 11562,
+    "name": "Lulizol",
+    "ingredient": "Luliconazole",
+    "strength": "1%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11563,
+    "name": "Lulitop",
+    "ingredient": "Luliconazole",
+    "strength": "1%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11564,
+    "name": "Lulider",
+    "ingredient": "Luliconazole",
+    "strength": "1%",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11565,
+    "name": "Lulexa",
+    "ingredient": "Luliconazole",
+    "strength": "1%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11566,
+    "name": "Lukas",
+    "ingredient": "Montelukast Sodium",
+    "strength": "10 mg",
+    "manufacturer": "Premier Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11567,
+    "name": "Lyrinex CR",
+    "ingredient": "Pregabalin",
+    "strength": "82.5 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11568,
+    "name": "Lyrinex",
+    "ingredient": "Pregabalin",
+    "strength": "150 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 11569,
+    "name": "Lyrinex",
+    "ingredient": "Pregabalin",
+    "strength": "75 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 11570,
+    "name": "Lyrinex",
+    "ingredient": "Pregabalin",
+    "strength": "50 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11571,
+    "name": "Lyric",
+    "ingredient": "Pregabalin",
+    "strength": "150 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 11572,
+    "name": "Lyric",
+    "ingredient": "Pregabalin",
+    "strength": "75 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 11573,
+    "name": "Lyric",
+    "ingredient": "Pregabalin",
+    "strength": "50 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 11574,
+    "name": "Lyric",
+    "ingredient": "Pregabalin",
+    "strength": "25 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 11575,
+    "name": "Lyovit",
+    "ingredient": "Multivitamin with L-Lysine",
+    "strength": NaN,
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 11576,
+    "name": "Lynotril",
+    "ingredient": "Lynestrenol",
+    "strength": "5 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 11577,
+    "name": "Lynes",
+    "ingredient": "Ethinyl Estradiol + Lynestrenol (0.05 mg)",
+    "strength": "0.05 mg+2.5 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11578,
+    "name": "Lymeclin",
+    "ingredient": "Lymecycline",
+    "strength": "408 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 11579,
+    "name": "Lyfovit",
+    "ingredient": "Multivitamin with L-Lysine",
+    "strength": NaN,
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 11580,
+    "name": "Lyflox",
+    "ingredient": "Lomefloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11581,
+    "name": "LVC",
+    "ingredient": "Levocetirizine Dihydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 11582,
+    "name": "Lutisone",
+    "ingredient": "Fluticasone Propionate (Nebuliser Suspension)",
+    "strength": "2 mg/2 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11583,
+    "name": "Lysovita-B",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 0.44
+  },
+  {
+    "id": 11584,
+    "name": "Lysovita",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11585,
+    "name": "Lysovita",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 0.57
+  },
+  {
+    "id": 11586,
+    "name": "Lysivin",
+    "ingredient": "Multivitamin with L-Lysine",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 11587,
+    "name": "Lyroxen",
+    "ingredient": "Pregabalin",
+    "strength": "50 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 13.0
+  },
+  {
+    "id": 11588,
+    "name": "Lyroxen",
+    "ingredient": "Pregabalin",
+    "strength": "25 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 11589,
+    "name": "Lyrinex CR",
+    "ingredient": "Pregabalin",
+    "strength": "165 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 11590,
+    "name": "Lutisone",
+    "ingredient": "Fluticasone Propionate (Nebuliser Suspension)",
+    "strength": "0.5 mg/2 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11591,
+    "name": "Lutisone",
+    "ingredient": "Fluticasone Propionate (Nasal Spray)",
+    "strength": "50 mcg/spray",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11592,
+    "name": "Lutisone",
+    "ingredient": "Fluticasone Propionate (Topical)",
+    "strength": "0.01%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11593,
+    "name": "Lutin Plus",
+    "ingredient": "Vitamin C, Vitamin E, Lutein, Copper & Zinc",
+    "strength": NaN,
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 11594,
+    "name": "Lurex",
+    "ingredient": "Pseudoephedrine + Guaiphenasine + Triprolidine",
+    "strength": "(30 mg+100 mg+1.25 mg)/5 ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11595,
+    "name": "Luretic",
+    "ingredient": "Torasemide",
+    "strength": "5 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 11596,
+    "name": "Luretic",
+    "ingredient": "Torasemide",
+    "strength": "2.5 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 11622,
+    "name": "Lytex SR",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "75 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 5.5
+  },
+  {
+    "id": 11623,
+    "name": "Lytex",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "6 mg/ml",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11624,
+    "name": "Lytex",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "15 mg/5 ml",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11625,
+    "name": "Lyta 28",
+    "ingredient": "Ethinyl Estradiol + Levonorgestrel + Ferrous Fumarate",
+    "strength": "0.03 mg+0.15 mg+75 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 11626,
+    "name": "Lysozinc",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  }
+]

@@ -1,0 +1,7802 @@
+[
+  {
+    "id": 261,
+    "name": "Oxi-Q",
+    "ingredient": "Coenzyme Q10 [Ubidecarenone]",
+    "strength": "60 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 18.05
+  },
+  {
+    "id": 262,
+    "name": "Oxi-Q",
+    "ingredient": "Coenzyme Q10 [Ubidecarenone]",
+    "strength": "30 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 12.04
+  },
+  {
+    "id": 263,
+    "name": "Ovit-E",
+    "ingredient": "Vitamin E [Alpha Tocopherol Acetate]",
+    "strength": "400 IU",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 264,
+    "name": "Ovit-E",
+    "ingredient": "Vitamin E [Alpha Tocopherol Acetate]",
+    "strength": "200 IU",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 265,
+    "name": "Ostylon",
+    "ingredient": "Devil's Claw",
+    "strength": "400 mg",
+    "manufacturer": "Empiric Laboratories Ltd.",
+    "unitPrice": 19.83
+  },
+  {
+    "id": 266,
+    "name": "Ocubil",
+    "ingredient": "Bilberry fruit [Vaccinium myrtillus L]",
+    "strength": "160 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 267,
+    "name": "Ocuberry",
+    "ingredient": "Bilberry fruit [Vaccinium myrtillus L]",
+    "strength": "160 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13907,
+    "name": "Ocaliva",
+    "ingredient": "Obeticholic Acid",
+    "strength": "10 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 55.0
+  },
+  {
+    "id": 13908,
+    "name": "Ocaliva",
+    "ingredient": "Obeticholic Acid",
+    "strength": "5 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 13909,
+    "name": "OC-20",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Central Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 13910,
+    "name": "Obid",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 13911,
+    "name": "Obid",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 13912,
+    "name": "Obetic",
+    "ingredient": "Obeticholic Acid",
+    "strength": "10 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 55.0
+  },
+  {
+    "id": 13913,
+    "name": "Obetic",
+    "ingredient": "Obeticholic Acid",
+    "strength": "5 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 13914,
+    "name": "Obemet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 13915,
+    "name": "Obemet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 13916,
+    "name": "Obeliva",
+    "ingredient": "Obeticholic Acid",
+    "strength": "10 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 55.0
+  },
+  {
+    "id": 13917,
+    "name": "Obeliva",
+    "ingredient": "Obeticholic Acid",
+    "strength": "5 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 13918,
+    "name": "Obecol",
+    "ingredient": "Obeticholic Acid",
+    "strength": "10 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 55.0
+  },
+  {
+    "id": 13919,
+    "name": "Obecol",
+    "ingredient": "Obeticholic Acid",
+    "strength": "5 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 13920,
+    "name": "Obactin",
+    "ingredient": "Ofloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13921,
+    "name": "O3",
+    "ingredient": "Omega-3 Acid Ethyl Esters [Salmon Fish Oil]",
+    "strength": "1000 mg",
+    "manufacturer": "Purnava Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 13922,
+    "name": "O-Morphon",
+    "ingredient": "Oxymorphone Hydrochloride",
+    "strength": "1 mg/ml",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13923,
+    "name": "Oceancal-D",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 13924,
+    "name": "Ocarnix",
+    "ingredient": "Levocarnitine",
+    "strength": "500 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13925,
+    "name": "Ocarnix",
+    "ingredient": "Levocarnitine",
+    "strength": "330 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 13926,
+    "name": "O-Morphon",
+    "ingredient": "Oxymorphone Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 13927,
+    "name": "O-Cal Kit",
+    "ingredient": "Ibandronic Acid & Calcium Orotate",
+    "strength": "150 mg & 740 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13928,
+    "name": "O-Cal",
+    "ingredient": "Calcium Orotate",
+    "strength": "740 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 13929,
+    "name": "O-40",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 13930,
+    "name": "O-20",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 13931,
+    "name": "O Saline N",
+    "ingredient": "Oral Rehydration Salt [Powder]",
+    "strength": "10.25 gm",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 3.22
+  },
+  {
+    "id": 13932,
+    "name": "O Fruity Saline",
+    "ingredient": "Oral Rehydration Salt [Flavored]",
+    "strength": NaN,
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 13937,
+    "name": "Oculant",
+    "ingredient": "Polyethylene Glycol + Propylene Glycol",
+    "strength": "0.4%+0.3%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13938,
+    "name": "Ocugel",
+    "ingredient": "Hydroxypropyl Methylcellulose",
+    "strength": "2%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13939,
+    "name": "Ocuflox",
+    "ingredient": "Lomefloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13940,
+    "name": "Ocudex",
+    "ingredient": "Dexamethasone (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13941,
+    "name": "Ocuclor",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "1%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13942,
+    "name": "Ocuclor",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13943,
+    "name": "Ocubrom",
+    "ingredient": "Bromfenac Sodium",
+    "strength": "0.07%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13944,
+    "name": "Ocubrin",
+    "ingredient": "Brinzolamide",
+    "strength": "1%",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13945,
+    "name": "Ocubac-D",
+    "ingredient": "Dexamethasone + Chloramphenicol",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13946,
+    "name": "Ocubac",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13947,
+    "name": "Octreotide",
+    "ingredient": "Octreotide Acetate",
+    "strength": "50 mcg/ml",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13948,
+    "name": "Octreotide",
+    "ingredient": "Octreotide Acetate",
+    "strength": "100 mcg/ml",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13949,
+    "name": "Octon",
+    "ingredient": "Nitrazepam",
+    "strength": "5 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 1.01
+  },
+  {
+    "id": 13950,
+    "name": "Octabid",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 13951,
+    "name": "Ocoral D",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 13952,
+    "name": "Ocoral",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 13953,
+    "name": "Ocuram",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13954,
+    "name": "Ocupres",
+    "ingredient": "Timolol Maleate",
+    "strength": "0.50%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13955,
+    "name": "Ocumox",
+    "ingredient": "Moxifloxacin Hydrochloride (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Reman Drug Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13956,
+    "name": "Oculogen",
+    "ingredient": "Naphazoline + Zinc Sulfate",
+    "strength": "0.005%+0.02%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13957,
+    "name": "Oculax",
+    "ingredient": "Glycerol + Hypromellose + Polyethylene Glycol 400",
+    "strength": "0.2%+0.36%+1%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13958,
+    "name": "Ocof",
+    "ingredient": "Dextromethorphan + Phenylephrine + Triprolidine",
+    "strength": "(20 mg+10 mg+2.5 mg)/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13959,
+    "name": "Ocluma B",
+    "ingredient": "Brinzolamide + Brimonidine Tartrate",
+    "strength": "1%+0.2%",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13960,
+    "name": "Oclube",
+    "ingredient": "Polyethylene Glycol + Propylene Glycol",
+    "strength": "0.4%+0.3%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13961,
+    "name": "Oclazid MR",
+    "ingredient": "Gliclazide",
+    "strength": "30 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 6.04
+  },
+  {
+    "id": 13962,
+    "name": "Oclazid",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 13963,
+    "name": "Ocin",
+    "ingredient": "Oxytocin",
+    "strength": "5 IU/ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13964,
+    "name": "Ocimax",
+    "ingredient": "Ciprofloxacin",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13965,
+    "name": "Ocimax",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 13966,
+    "name": "Oceancal-DX",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "600 mg+400 IU",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 13967,
+    "name": "Odeson",
+    "ingredient": "Dexamethasone",
+    "strength": "0.5 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 1.15
+  },
+  {
+    "id": 13968,
+    "name": "Odeson",
+    "ingredient": "Dexamethasone",
+    "strength": "4 mg/ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13969,
+    "name": "Odazyth",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "250 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 25.08
+  },
+  {
+    "id": 13970,
+    "name": "Odazyth",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13971,
+    "name": "Odazyth",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 35.11
+  },
+  {
+    "id": 13972,
+    "name": "Odazin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Bengal drugs Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 13973,
+    "name": "Odaz",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13974,
+    "name": "Odaz",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 13975,
+    "name": "Odatron",
+    "ingredient": "Ondansetron",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13976,
+    "name": "Odatron",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg/4 ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13977,
+    "name": "Odatron",
+    "ingredient": "Ondansetron",
+    "strength": "2 mg/ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13978,
+    "name": "Odatron",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 13979,
+    "name": "Odatron",
+    "ingredient": "Ondansetron",
+    "strength": "4 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 13980,
+    "name": "Odatrix",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "2 gm/vial",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13981,
+    "name": "Odatrix",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13982,
+    "name": "Odatrix",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13983,
+    "name": "Odafen",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "30 mg/5 ml",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13984,
+    "name": "Odafen",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "180 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 8.5
+  },
+  {
+    "id": 13985,
+    "name": "Odafen",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "120 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 6.5
+  },
+  {
+    "id": 13986,
+    "name": "Odacef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13987,
+    "name": "Odacef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "400 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 13988,
+    "name": "Odacef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 13989,
+    "name": "Ocuvit",
+    "ingredient": "Vitamin C, Vitamin E, Lutein, Copper & Zinc",
+    "strength": NaN,
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 13990,
+    "name": "Ocutrex",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13991,
+    "name": "Ocutob",
+    "ingredient": "Tobramycin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13992,
+    "name": "Ocutifen",
+    "ingredient": "Ketotifen Fumarate (Ophthalmic)",
+    "strength": "0.03%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13993,
+    "name": "Ocutif",
+    "ingredient": "Ketotifen Fumarate (Ophthalmic)",
+    "strength": "0.03%",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13994,
+    "name": "Ocutear",
+    "ingredient": "Hypromellose",
+    "strength": "0.30%",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13995,
+    "name": "Ocustin",
+    "ingredient": "Bepotastine Besilate",
+    "strength": "1.50%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13996,
+    "name": "Ocusol",
+    "ingredient": "Prednisolone Acetate",
+    "strength": "1%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13997,
+    "name": "Ofpain",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 13998,
+    "name": "Ofmit",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg/4 ml",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 13999,
+    "name": "Ofmit",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 14000,
+    "name": "Oflacin",
+    "ingredient": "Ofloxacin (Oral & Injection)",
+    "strength": "400 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 22.1
+  },
+  {
+    "id": 14001,
+    "name": "Oflacin",
+    "ingredient": "Ofloxacin (Oral & Injection)",
+    "strength": "200 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 12.05
+  },
+  {
+    "id": 14002,
+    "name": "Ofkof",
+    "ingredient": "Dextromethorphan + Pseudoephedrine + Triprolidine",
+    "strength": "(10 mg+30 mg+1.25 mg)/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14003,
+    "name": "Off-H",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 2.51
+  },
+  {
+    "id": 14004,
+    "name": "Ofex",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14005,
+    "name": "Ofex",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 14006,
+    "name": "Ofex",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 14007,
+    "name": "Odycin D",
+    "ingredient": "Moxifloxacin Hydrochloride + Dexamethasone",
+    "strength": "0.5%+0.1%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14008,
+    "name": "Odycin",
+    "ingredient": "Moxifloxacin Hydrochloride (Tablet)",
+    "strength": "400 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 14009,
+    "name": "Odycin",
+    "ingredient": "Moxifloxacin Hydrochloride (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14010,
+    "name": "Odrel Plus",
+    "ingredient": "Clopidogrel + Aspirin",
+    "strength": "75 mg+75 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 14011,
+    "name": "Odrel",
+    "ingredient": "Clopidogrel Bisulphate",
+    "strength": "75 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 14012,
+    "name": "Odofex",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "120 mg",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14013,
+    "name": "Ofuran SR",
+    "ingredient": "Nitrofurantoin",
+    "strength": "100 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 14014,
+    "name": "Ofran",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg/4 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14015,
+    "name": "Ofran",
+    "ingredient": "Ondansetron",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14016,
+    "name": "Ofran",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 10.07
+  },
+  {
+    "id": 14017,
+    "name": "Ofpain",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "60 mg/2 ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14018,
+    "name": "Ofpain",
+    "ingredient": "Ketorolac Tromethamine (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14019,
+    "name": "Ofpain",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14020,
+    "name": "Odmon",
+    "ingredient": "Montelukast Sodium",
+    "strength": "10 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14021,
+    "name": "Odmon",
+    "ingredient": "Montelukast Sodium",
+    "strength": "4 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 14022,
+    "name": "Odmon",
+    "ingredient": "Montelukast Sodium",
+    "strength": "5 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14023,
+    "name": "Oditen",
+    "ingredient": "Ceftibuten Dihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 70.0
+  },
+  {
+    "id": 14024,
+    "name": "Oditen",
+    "ingredient": "Ceftibuten Dihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 120.37
+  },
+  {
+    "id": 14025,
+    "name": "Oditen",
+    "ingredient": "Ceftibuten Dihydrate",
+    "strength": "90 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14026,
+    "name": "Odessy",
+    "ingredient": "Ketoconazole (Shampoo)",
+    "strength": "2%",
+    "manufacturer": "Ethical Drug Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14027,
+    "name": "Olay",
+    "ingredient": "Olanzapine",
+    "strength": "10 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 14028,
+    "name": "Olarigen",
+    "ingredient": "Olaparib",
+    "strength": "50 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 535.71
+  },
+  {
+    "id": 14029,
+    "name": "Olarigen",
+    "ingredient": "Olaparib",
+    "strength": "150 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 833.33
+  },
+  {
+    "id": 14030,
+    "name": "Olarif DS",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.20%",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14031,
+    "name": "Olarif",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14032,
+    "name": "Olapar",
+    "ingredient": "Olaparib",
+    "strength": "150 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 1700.0
+  },
+  {
+    "id": 14033,
+    "name": "Olapar",
+    "ingredient": "Olaparib",
+    "strength": "100 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 1150.0
+  },
+  {
+    "id": 14034,
+    "name": "Olanza",
+    "ingredient": "Olanzapine",
+    "strength": "5 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 3.07
+  },
+  {
+    "id": 14035,
+    "name": "Olanza",
+    "ingredient": "Olanzapine",
+    "strength": "10 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 5.43
+  },
+  {
+    "id": 14036,
+    "name": "Olanor",
+    "ingredient": "Olanzapine",
+    "strength": "10 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 14037,
+    "name": "Olanor",
+    "ingredient": "Olanzapine",
+    "strength": "5 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 14038,
+    "name": "Olanib",
+    "ingredient": "Olaparib",
+    "strength": "150 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 833.33
+  },
+  {
+    "id": 14039,
+    "name": "Olanap ODT",
+    "ingredient": "Olanzapine",
+    "strength": "5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 14040,
+    "name": "Olanap ODT",
+    "ingredient": "Olanzapine",
+    "strength": "10 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 14041,
+    "name": "Olanap",
+    "ingredient": "Olanzapine",
+    "strength": "10 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 14042,
+    "name": "Olanap",
+    "ingredient": "Olanzapine",
+    "strength": "5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 14043,
+    "name": "Olistat",
+    "ingredient": "Orlistat",
+    "strength": "120 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 14044,
+    "name": "Olif",
+    "ingredient": "Fluconazole",
+    "strength": "150 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 22.06
+  },
+  {
+    "id": 14045,
+    "name": "Olif",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 8.02
+  },
+  {
+    "id": 14046,
+    "name": "Oleanz",
+    "ingredient": "Olanzapine",
+    "strength": "10 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 4.56
+  },
+  {
+    "id": 14047,
+    "name": "Oleanz",
+    "ingredient": "Olanzapine",
+    "strength": "5 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 2.56
+  },
+  {
+    "id": 14048,
+    "name": "Olcin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14049,
+    "name": "Olay",
+    "ingredient": "Olanzapine",
+    "strength": "5 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 14050,
+    "name": "Olacing DS",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.20%",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14051,
+    "name": "Olacent",
+    "ingredient": "Olaparib",
+    "strength": "150 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 350.0
+  },
+  {
+    "id": 14052,
+    "name": "Olacent",
+    "ingredient": "Olaparib",
+    "strength": "100 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 250.0
+  },
+  {
+    "id": 14053,
+    "name": "Okical-DX",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "600 mg+400 IU",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14054,
+    "name": "Okical-D",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "500 mg+400 IU",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14055,
+    "name": "Ogli",
+    "ingredient": "Pioglitazone",
+    "strength": "15 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 14056,
+    "name": "Ogivri",
+    "ingredient": "Trastuzumab",
+    "strength": "440 mg/20 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14057,
+    "name": "Olmenor",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "40 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14058,
+    "name": "Olmenor",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14059,
+    "name": "Olmefast-AM",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+40 mg",
+    "manufacturer": "Goodman Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14060,
+    "name": "Olmefast-AM",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Goodman Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14061,
+    "name": "Olmefast H",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "20 mg+12.5 mg",
+    "manufacturer": "Goodman Pharmaceuticals Ltd.",
+    "unitPrice": 8.5
+  },
+  {
+    "id": 14062,
+    "name": "Olmedip",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+40 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14063,
+    "name": "Olmedip",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14064,
+    "name": "Olmecar Plus",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "20 mg+12.5 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14065,
+    "name": "Olmecar",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "10 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 14066,
+    "name": "Olmecar",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "40 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 14067,
+    "name": "Olmecar",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14068,
+    "name": "Olmeben Plus",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "20 mg+12.5 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14069,
+    "name": "Olmeben",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "40 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14070,
+    "name": "Olmeben",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14071,
+    "name": "Olme-H",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "20 mg+12.5 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 10.63
+  },
+  {
+    "id": 14072,
+    "name": "Olme-AM",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 11.81
+  },
+  {
+    "id": 14073,
+    "name": "Olmepres",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14074,
+    "name": "Olmepin",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+40 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14075,
+    "name": "Olmepin",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14076,
+    "name": "Olmenor Plus",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+40 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14077,
+    "name": "Olmenor Plus",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14078,
+    "name": "Olme",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "10 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 5.9
+  },
+  {
+    "id": 14079,
+    "name": "Olme",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "40 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 17.71
+  },
+  {
+    "id": 14080,
+    "name": "Olme",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 9.44
+  },
+  {
+    "id": 14081,
+    "name": "Olixar",
+    "ingredient": "Olanzapine",
+    "strength": "20 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14082,
+    "name": "Olixar",
+    "ingredient": "Olanzapine",
+    "strength": "10 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 14083,
+    "name": "Olixar",
+    "ingredient": "Olanzapine",
+    "strength": "5 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 14084,
+    "name": "Oliver",
+    "ingredient": "L-Ornithine L-Aspartate",
+    "strength": "150 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14085,
+    "name": "Olivan TS",
+    "ingredient": "Nepafenac",
+    "strength": "0.30%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14086,
+    "name": "Olistat",
+    "ingredient": "Orlistat",
+    "strength": "60 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 14087,
+    "name": "Olmetic Plus",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "20 mg+12.5 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 14088,
+    "name": "Olmetic",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 14089,
+    "name": "Olmetab Plus",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "20 mg+12.5 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14090,
+    "name": "Olmetab Plus",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "40 mg+12.5 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 14091,
+    "name": "Olmetab",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "40 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 14092,
+    "name": "Olmetab",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 14093,
+    "name": "Olmetab",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "10 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14094,
+    "name": "Olmesta Plus",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "20 mg+12.5 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14095,
+    "name": "Olmesta M",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+40 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 14096,
+    "name": "Olmesta M",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14097,
+    "name": "Olmesta",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "40 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14098,
+    "name": "Olmesta",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14099,
+    "name": "Olmesta",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "10 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14100,
+    "name": "Olmesan Plus",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "20 mg+12.5 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14101,
+    "name": "Olmesan",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "10 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 14102,
+    "name": "Olmesan",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "40 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 14103,
+    "name": "Olmetor-AM",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+40 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14104,
+    "name": "Olmetor-AM",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14105,
+    "name": "Olmetor Plus",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "40 mg+12.5 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14106,
+    "name": "Olmetor Plus",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "20 mg+12.5 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14107,
+    "name": "Olmetor",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "40 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14108,
+    "name": "Olmetor",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14109,
+    "name": "Olmetor",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "10 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14110,
+    "name": "Olmesan",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14111,
+    "name": "Olmesafe-HT",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "20 mg+12.5 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14112,
+    "name": "Olmesafe AM",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14113,
+    "name": "Olmesafe",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14114,
+    "name": "Olmepres AM",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+40 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14115,
+    "name": "Olmepres AM",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14116,
+    "name": "Olmepres",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "40 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14117,
+    "name": "Olpadin 7",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.70%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14118,
+    "name": "Olpadin",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14119,
+    "name": "Olorid",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14120,
+    "name": "Olopta DS",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.20%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14121,
+    "name": "Olopta",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14122,
+    "name": "Olopan Pro",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.70%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14123,
+    "name": "Olopan DS",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.20%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14124,
+    "name": "Olopan",
+    "ingredient": "Olopatadine Hydrochloride (Nasal Spray)",
+    "strength": "600 mcg/spray",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14125,
+    "name": "Olopan",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14126,
+    "name": "Olon-DS",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.20%",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14127,
+    "name": "Ologen Max",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.70%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14128,
+    "name": "Ologen DS",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.20%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14129,
+    "name": "Ologen",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14130,
+    "name": "Olofix DS",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.20%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14131,
+    "name": "Olofix",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14132,
+    "name": "Olodin DS",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.20%",
+    "manufacturer": "Reman Drug Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14133,
+    "name": "Olpres",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "40 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14134,
+    "name": "Olpres",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14135,
+    "name": "Olpres",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "10 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14136,
+    "name": "Olpadin DS",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.20%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14137,
+    "name": "Olodin",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Reman Drug Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14138,
+    "name": "Olmezest H",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "20 mg+12.5 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 8.52
+  },
+  {
+    "id": 14139,
+    "name": "Olmezest AM",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14140,
+    "name": "Olmezest AM",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+40 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 14141,
+    "name": "Olmezest",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "40 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 15.05
+  },
+  {
+    "id": 14142,
+    "name": "Olmezest",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 9.05
+  },
+  {
+    "id": 14143,
+    "name": "Olmezest",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "10 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 14144,
+    "name": "Olmevas AM",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+40 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 14145,
+    "name": "Olmevas AM",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14146,
+    "name": "Olmevas",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 14147,
+    "name": "Omastin",
+    "ingredient": "Fluconazole",
+    "strength": "200 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 14148,
+    "name": "Omastin",
+    "ingredient": "Fluconazole",
+    "strength": "150 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 14149,
+    "name": "Omastin",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14150,
+    "name": "Omaprin",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14151,
+    "name": "Omag-DR",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 14152,
+    "name": "OM",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 14153,
+    "name": "OM",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 3.02
+  },
+  {
+    "id": 14154,
+    "name": "Olzep",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Arges Life Science Limited",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14155,
+    "name": "Olzap",
+    "ingredient": "Olanzapine",
+    "strength": "10 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 4.54
+  },
+  {
+    "id": 14156,
+    "name": "Olzap",
+    "ingredient": "Olanzapine",
+    "strength": "5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 2.51
+  },
+  {
+    "id": 14157,
+    "name": "Olvance-AM",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14158,
+    "name": "Olvance",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14159,
+    "name": "Oltan-A",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+40 mg",
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 14160,
+    "name": "Oltan-A",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Silco Pharmaceutical Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 14161,
+    "name": "Olsart Plus",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "40 mg+12.5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 15.06
+  },
+  {
+    "id": 14162,
+    "name": "Olsart Plus",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "20 mg+12.5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 14163,
+    "name": "Omeben",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14164,
+    "name": "OME",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14165,
+    "name": "OME",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14166,
+    "name": "Omazif-CI",
+    "ingredient": "Carbonyl Iron + Folic Acid + Zinc Sulfate",
+    "strength": "50 mg+0.50 mg+61.80 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 14167,
+    "name": "Omazif",
+    "ingredient": "Folic Acid + Zinc Sulfate Monohydrate",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 2.3
+  },
+  {
+    "id": 14168,
+    "name": "Omastin",
+    "ingredient": "Fluconazole",
+    "strength": "200 mg/100 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14169,
+    "name": "Omastin",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg/5 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14170,
+    "name": "Olsart",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "10 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14171,
+    "name": "Olsart",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "40 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 14172,
+    "name": "Olsart",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 14173,
+    "name": "Olpres HZ",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "20 mg+12.5 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14174,
+    "name": "Olpres HZ",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "40 mg+12.5 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14175,
+    "name": "Olpres A",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+40 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 14176,
+    "name": "Olpres A",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14177,
+    "name": "Omenaaf",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Naafco Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14178,
+    "name": "Omemed",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "MedRx Life Science Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14179,
+    "name": "Omemed",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "MedRx Life Science Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14180,
+    "name": "Omelock",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14181,
+    "name": "Omelock",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14182,
+    "name": "Omelet",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Amulet Pharmaceuticals Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 14183,
+    "name": "Omelet",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Amulet Pharmaceuticals Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 14184,
+    "name": "Omel",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 7.07
+  },
+  {
+    "id": 14185,
+    "name": "Omel",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 4.55
+  },
+  {
+    "id": 14186,
+    "name": "Omegut",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14187,
+    "name": "Omegut",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 7.03
+  },
+  {
+    "id": 14188,
+    "name": "Omegut",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14189,
+    "name": "Omegaven",
+    "ingredient": "Intravenous Fat Emulsion",
+    "strength": "10%",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14190,
+    "name": "Omectil",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "United Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14191,
+    "name": "Omecron",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 8.02
+  },
+  {
+    "id": 14192,
+    "name": "Omecron",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14193,
+    "name": "Omenta",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14194,
+    "name": "Omenta",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14195,
+    "name": "Omenix",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14196,
+    "name": "Omenix",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/sachet",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14197,
+    "name": "Omenix",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg/sachet",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14198,
+    "name": "Omenix",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14199,
+    "name": "Omenix",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14200,
+    "name": "Omecent",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Centeon Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14201,
+    "name": "Omecent",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Centeon Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 14202,
+    "name": "Omecare",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 14203,
+    "name": "Omecap",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14204,
+    "name": "Omecap",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14205,
+    "name": "Omeben MUPS",
+    "ingredient": "Omeprazole (MUPS tablet)",
+    "strength": "20 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14206,
+    "name": "Omeben",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14207,
+    "name": "Ometor",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14208,
+    "name": "Ometor",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14209,
+    "name": "Ometor",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14210,
+    "name": "Ometop",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Novus Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14211,
+    "name": "Ometid MUPS",
+    "ingredient": "Omeprazole (MUPS tablet)",
+    "strength": "40 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14212,
+    "name": "Ometid MUPS",
+    "ingredient": "Omeprazole (MUPS tablet)",
+    "strength": "20 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14213,
+    "name": "Ometid",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14214,
+    "name": "Ometid",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 7.03
+  },
+  {
+    "id": 14215,
+    "name": "Ometid",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 14216,
+    "name": "Ometem",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 7.5
+  },
+  {
+    "id": 14217,
+    "name": "Ometem",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 4.75
+  },
+  {
+    "id": 14218,
+    "name": "Ometac",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14219,
+    "name": "Ometac",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14220,
+    "name": "Omet",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 14221,
+    "name": "Omesoft",
+    "ingredient": "Omega-3 Acid Ethyl Esters [Salmon Fish Oil]",
+    "strength": "1000 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14222,
+    "name": "Omesil",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14223,
+    "name": "Omex",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14224,
+    "name": "Omex",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 14225,
+    "name": "Omex",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 14226,
+    "name": "Omevir",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14227,
+    "name": "Omesil",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 14228,
+    "name": "Omeprol",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14229,
+    "name": "Omeprol",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 6.13
+  },
+  {
+    "id": 14230,
+    "name": "Omeprol",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14231,
+    "name": "Omepra",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 14232,
+    "name": "Omepra",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 4.01
+  },
+  {
+    "id": 14233,
+    "name": "Omep",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14234,
+    "name": "Omep",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14235,
+    "name": "Omep",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14236,
+    "name": "Omep",
+    "ingredient": "Omeprazole",
+    "strength": "10 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 14237,
+    "name": "Omnitrope",
+    "ingredient": "Somatropin",
+    "strength": "5 mg/1.5 ml",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14238,
+    "name": "Omnitrope",
+    "ingredient": "Somatropin",
+    "strength": "5 mg/1.5 ml",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14239,
+    "name": "Omnisef",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 14240,
+    "name": "Omnisef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14241,
+    "name": "Omnimycin",
+    "ingredient": "Tetracycline Hydrochloride (Oral)",
+    "strength": "500 mg",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 2.15
+  },
+  {
+    "id": 14242,
+    "name": "Omniderm",
+    "ingredient": "Econazole Nitrate + Triamcinolone Acetonide",
+    "strength": "1%+0.1%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14243,
+    "name": "Omniclear",
+    "ingredient": "Iohexol",
+    "strength": "350 mg/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14244,
+    "name": "Omizit",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14245,
+    "name": "Omixen",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Allied Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14246,
+    "name": "Omitin",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14247,
+    "name": "Omitin",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14248,
+    "name": "Omitac",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14249,
+    "name": "Omirex",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 8.02
+  },
+  {
+    "id": 14250,
+    "name": "Omirex",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 5.01
+  },
+  {
+    "id": 14251,
+    "name": "Omiloc",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14252,
+    "name": "Omilux",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Quality Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14253,
+    "name": "Omrazol",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14254,
+    "name": "Omrazol",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 14255,
+    "name": "Ompa",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Seema Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14256,
+    "name": "Omnivit",
+    "ingredient": "Carbonyl Iron + Folic Acid + Zinc Sulfate + Vitamin B Complex + Vitamin C",
+    "strength": NaN,
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 14257,
+    "name": "Omilant",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Guardian Healthcare Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 14258,
+    "name": "Omidon D",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 14259,
+    "name": "Omidon",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14260,
+    "name": "Omidon",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14261,
+    "name": "Omidon",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 14262,
+    "name": "Omidex",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Modern Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14263,
+    "name": "Omid",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14264,
+    "name": "Omid",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 14265,
+    "name": "OMG-3",
+    "ingredient": "Omega-3 Acid Ethyl Esters [Salmon Fish Oil]",
+    "strength": "1000 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 6.05
+  },
+  {
+    "id": 14266,
+    "name": "Omezole",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14267,
+    "name": "Onecal-D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14268,
+    "name": "One Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 14269,
+    "name": "One Alpha",
+    "ingredient": "Alfacalcidol",
+    "strength": "0.25 mcg",
+    "manufacturer": "Leo Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14270,
+    "name": "Ondason",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 10.05
+  },
+  {
+    "id": 14271,
+    "name": "Ondason",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg/4 ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14272,
+    "name": "Ondason",
+    "ingredient": "Ondansetron",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14273,
+    "name": "Ondan",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 14274,
+    "name": "Ondamax",
+    "ingredient": "Ondansetron",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14275,
+    "name": "Ondamax",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14276,
+    "name": "Ondagen",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg/4 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14277,
+    "name": "Oncodex",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg/4 ml",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14278,
+    "name": "Oncodex",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 8.06
+  },
+  {
+    "id": 14279,
+    "name": "Oncodex",
+    "ingredient": "Ondansetron",
+    "strength": "4 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 4.54
+  },
+  {
+    "id": 14280,
+    "name": "Onclav",
+    "ingredient": "Amoxicillin + Clavulanic Acid",
+    "strength": "500 mg+125 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 14281,
+    "name": "Onclav",
+    "ingredient": "Amoxicillin + Clavulanic Acid",
+    "strength": "(125 mg+31.25 mg)/5 ml",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14282,
+    "name": "Onbrez Breezhaler",
+    "ingredient": "Indacaterol Maleate",
+    "strength": "150 mcg",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 93.55
+  },
+  {
+    "id": 14283,
+    "name": "Onecal-M",
+    "ingredient": "Calcium Carbonate + Vitamin D3 + Multimineral",
+    "strength": NaN,
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 6.5
+  },
+  {
+    "id": 14284,
+    "name": "Onaxen",
+    "ingredient": "Ondansetron",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14285,
+    "name": "Onatron",
+    "ingredient": "Ondansetron",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14286,
+    "name": "Onatron",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 14287,
+    "name": "Onasia",
+    "ingredient": "Ondansetron",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14288,
+    "name": "Onasia",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg/4 ml",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14289,
+    "name": "Onasia",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14290,
+    "name": "Onaseron ODT",
+    "ingredient": "Ondansetron",
+    "strength": "4 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14291,
+    "name": "Onaseron",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg/4 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14292,
+    "name": "Onaseron",
+    "ingredient": "Ondansetron",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14293,
+    "name": "Onaseron",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14294,
+    "name": "Onamis",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14295,
+    "name": "Omsec",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14296,
+    "name": "Omsec",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 4.98
+  },
+  {
+    "id": 14297,
+    "name": "Onriva Plus",
+    "ingredient": "Indacaterol + Glycopyrronium",
+    "strength": "110 mcg+50 mcg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 70.0
+  },
+  {
+    "id": 14298,
+    "name": "Onriva",
+    "ingredient": "Indacaterol Maleate",
+    "strength": "150 mcg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 14299,
+    "name": "Onriva",
+    "ingredient": "Indacaterol Maleate",
+    "strength": "75 mcg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 14300,
+    "name": "Onmet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 14301,
+    "name": "Onmet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14302,
+    "name": "Onlac",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14303,
+    "name": "Onium",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14304,
+    "name": "Onium",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "5 mg/2 ml",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14305,
+    "name": "Onium",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "50 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 14306,
+    "name": "Onida",
+    "ingredient": "Metronidazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Mystic Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14307,
+    "name": "Onida",
+    "ingredient": "Metronidazole",
+    "strength": "400 mg",
+    "manufacturer": "Mystic Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 14308,
+    "name": "Onicon",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg/5 ml",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14309,
+    "name": "Onicon",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 14310,
+    "name": "Onevit",
+    "ingredient": "Thiamine Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 0.74
+  },
+  {
+    "id": 14311,
+    "name": "Onesol Advance",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14312,
+    "name": "Onesol",
+    "ingredient": "Ethanol + Isopropyl alcohol",
+    "strength": "66%+3.5%",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14313,
+    "name": "Onsat OSF",
+    "ingredient": "Ondansetron",
+    "strength": "4 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 14314,
+    "name": "Onsat",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg/4 ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14315,
+    "name": "Onsat",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14316,
+    "name": "Onriva Trio",
+    "ingredient": "Indacaterol + Glycopyrronium + Mometasone Furoate",
+    "strength": "150 mcg+50 mcg+160 mcg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14317,
+    "name": "Onepro",
+    "ingredient": "Esomeprazole",
+    "strength": "40 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14318,
+    "name": "Onepro",
+    "ingredient": "Esomeprazole",
+    "strength": "40 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 14319,
+    "name": "Onepro",
+    "ingredient": "Esomeprazole",
+    "strength": "20 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14320,
+    "name": "Onepro",
+    "ingredient": "Esomeprazole",
+    "strength": "20 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14321,
+    "name": "Onefix",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14322,
+    "name": "Onefix",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "400 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 14323,
+    "name": "Onefix",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 14324,
+    "name": "Onedex",
+    "ingredient": "Dexlansoprazole",
+    "strength": "60 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 17.0
+  },
+  {
+    "id": 14325,
+    "name": "Onedex",
+    "ingredient": "Dexlansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14326,
+    "name": "Onecof",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "15 mg/5 ml",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14327,
+    "name": "Opanac",
+    "ingredient": "Nepafenac",
+    "strength": "0.10%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14328,
+    "name": "Opalgic",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "50 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14329,
+    "name": "Opal",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14330,
+    "name": "Opal",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14331,
+    "name": "Opal",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14332,
+    "name": "OP-40",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14333,
+    "name": "OP-40",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14334,
+    "name": "OP-20",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 4.75
+  },
+  {
+    "id": 14335,
+    "name": "OP max",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 14336,
+    "name": "OP max",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 14337,
+    "name": "Onzid",
+    "ingredient": "Gliclazide",
+    "strength": "30 mg",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 14338,
+    "name": "Onzid",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Leon Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14339,
+    "name": "Onvicon Plus",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+267 mg+160 mg)/10 ml",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14340,
+    "name": "Onvicon",
+    "ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "strength": "(500 mg+100 mg)/5 ml",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14341,
+    "name": "Onvas",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 14342,
+    "name": "Onvas",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14343,
+    "name": "Open",
+    "ingredient": "Phenoxymethyl Penicillin [Penicillin V]",
+    "strength": "250 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 2.28
+  },
+  {
+    "id": 14344,
+    "name": "Opegus",
+    "ingredient": "Ribavirin",
+    "strength": "200 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 14345,
+    "name": "Opdex",
+    "ingredient": "Ciprofloxacin + Dexamethasone",
+    "strength": "0.3%+0.1%",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14346,
+    "name": "Opcol",
+    "ingredient": "Polyethylene Glycol + Propylene Glycol",
+    "strength": "0.4%+0.3%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14347,
+    "name": "Opcet",
+    "ingredient": "Cetirizine Hydrochloride (Ophthalmic)",
+    "strength": "0.24%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14348,
+    "name": "Opcare",
+    "ingredient": "Dexamethasone + Chloramphenicol",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14349,
+    "name": "Opatin DS",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.20%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14350,
+    "name": "Opatin",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14351,
+    "name": "Ontin",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14352,
+    "name": "Ontin",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 14353,
+    "name": "Ontaxel",
+    "ingredient": "Paclitaxel",
+    "strength": "6 mg/ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14354,
+    "name": "Onstar ODT",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14355,
+    "name": "Onstar",
+    "ingredient": "Ondansetron",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14356,
+    "name": "Onsat OSF",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 14357,
+    "name": "Opsovit Z",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14358,
+    "name": "Opsovit Z",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 14359,
+    "name": "Opsovit MM",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 1.51
+  },
+  {
+    "id": 14360,
+    "name": "Opsovit C",
+    "ingredient": "Vitamin B complex + Vitamin C",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 14361,
+    "name": "Opsovit",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14362,
+    "name": "Opsovit",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14363,
+    "name": "Opsovit",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.62
+  },
+  {
+    "id": 14364,
+    "name": "Opsophenicol",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "1%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14365,
+    "name": "Opsophenicol",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14366,
+    "name": "Opsonil",
+    "ingredient": "Chlorpromazine Hydrochloride",
+    "strength": "50 mg/2 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14367,
+    "name": "Opsonil",
+    "ingredient": "Chlorpromazine Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 1.01
+  },
+  {
+    "id": 14368,
+    "name": "Opsonil",
+    "ingredient": "Chlorpromazine Hydrochloride",
+    "strength": "50 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.6
+  },
+  {
+    "id": 14369,
+    "name": "Opsomycetin",
+    "ingredient": "Chloramphenicol (Oral)",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14370,
+    "name": "Opsocrom",
+    "ingredient": "Sodium Cromoglicate [2%]",
+    "strength": "2%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14371,
+    "name": "Opso-Rinse",
+    "ingredient": "Balanced Salt Solution",
+    "strength": NaN,
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14372,
+    "name": "Opra",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Cosmo Pharma Ltd.",
+    "unitPrice": 4.03
+  },
+  {
+    "id": 14373,
+    "name": "Optacarpine",
+    "ingredient": "Pilocarpine Hydrochloride (Ophthalmic)",
+    "strength": "2%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14374,
+    "name": "Optabac",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14375,
+    "name": "Opsovit ZI",
+    "ingredient": "Iron Polymaltose Complex + Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14376,
+    "name": "Opler",
+    "ingredient": "Dexamethasone (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14377,
+    "name": "Opiren",
+    "ingredient": "Dexlansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Arges Life Science Limited",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 14378,
+    "name": "Opifen",
+    "ingredient": "Fentanyl Citrate",
+    "strength": "100 mcg/2 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14379,
+    "name": "Opifen",
+    "ingredient": "Fentanyl Citrate",
+    "strength": "100 mcg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 14380,
+    "name": "Opidol",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "50 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 14381,
+    "name": "Opezen-S",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg/sachet",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14382,
+    "name": "Opezen",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14383,
+    "name": "Opezen",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14384,
+    "name": "Opexa",
+    "ingredient": "Bilastine",
+    "strength": "20 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14385,
+    "name": "Open",
+    "ingredient": "Phenoxymethyl Penicillin [Penicillin V]",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14386,
+    "name": "Open",
+    "ingredient": "Phenoxymethyl Penicillin [Penicillin V]",
+    "strength": "500 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 4.59
+  },
+  {
+    "id": 14387,
+    "name": "Optimox",
+    "ingredient": "Moxifloxacin Hydrochloride (Tablet)",
+    "strength": "400 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 14388,
+    "name": "Optimin",
+    "ingredient": "Meclizine + Pyridoxine",
+    "strength": "25 mg+50 mg",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 3.1
+  },
+  {
+    "id": 14389,
+    "name": "Optimide",
+    "ingredient": "Sulfacetamide sodium",
+    "strength": "20%",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14390,
+    "name": "Optilom",
+    "ingredient": "Lomefloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14391,
+    "name": "Optiflox",
+    "ingredient": "Lomefloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14392,
+    "name": "Optifen",
+    "ingredient": "Bromfenac Sodium",
+    "strength": "0.09%",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14393,
+    "name": "Opticol-D",
+    "ingredient": "Dexamethasone + Chloramphenicol",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14394,
+    "name": "Opticol",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14395,
+    "name": "Optichlor",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "1%",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14396,
+    "name": "Optichlor",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14397,
+    "name": "Optibet",
+    "ingredient": "Betaxolol Hydrochloride",
+    "strength": "0.25%",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14398,
+    "name": "Opti Fusion",
+    "ingredient": "Sodium Hyaluronate + Carboxymethylcellulose Sodium",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14399,
+    "name": "Opthamet",
+    "ingredient": "Antazoline + Tetryzoline",
+    "strength": "0.05%+0.04%",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14400,
+    "name": "Opthaflox",
+    "ingredient": "Lomefloxacin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14401,
+    "name": "Opthacol",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14402,
+    "name": "Optear",
+    "ingredient": "Povidone Iodine",
+    "strength": "5% v/v",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14403,
+    "name": "Optavit",
+    "ingredient": "Vitamin C, Vitamin E, Lutein, Copper & Zinc",
+    "strength": NaN,
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14404,
+    "name": "Optaphenicol",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "1%",
+    "manufacturer": "Reman Drug Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14405,
+    "name": "Optaphenicol",
+    "ingredient": "Chloramphenicol (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Reman Drug Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14406,
+    "name": "Optaloc",
+    "ingredient": "Betaxolol Hydrochloride",
+    "strength": "0.50%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14407,
+    "name": "Optagold",
+    "ingredient": "Vitamin C, Vitamin E, Lutein, Copper & Zinc",
+    "strength": NaN,
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14408,
+    "name": "Optagel",
+    "ingredient": "Hydroxypropyl Methylcellulose",
+    "strength": "2%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14409,
+    "name": "Optafresh",
+    "ingredient": "Dextran + Hypromellose",
+    "strength": "0.2%+0.2%",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14410,
+    "name": "Optafenac TS",
+    "ingredient": "Nepafenac",
+    "strength": "0.30%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14411,
+    "name": "Optafenac",
+    "ingredient": "Nepafenac",
+    "strength": "0.10%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14412,
+    "name": "Optadin-DS",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.20%",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14413,
+    "name": "Optadin",
+    "ingredient": "Olopatadine Hydrochloride (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14414,
+    "name": "Optadex",
+    "ingredient": "Dexamethasone + Chloramphenicol",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Reman Drug Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14415,
+    "name": "Optacrom",
+    "ingredient": "Sodium Cromoglicate [2%]",
+    "strength": "2%",
+    "manufacturer": "Reman Drug Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14416,
+    "name": "Optacid",
+    "ingredient": "Sulfacetamide sodium",
+    "strength": "20%",
+    "manufacturer": "Reman Drug Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14417,
+    "name": "Ora K",
+    "ingredient": "Phenoxymethyl Penicillin [Penicillin V]",
+    "strength": "250 mg",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 1.7
+  },
+  {
+    "id": 14418,
+    "name": "Or-C",
+    "ingredient": "Vitamin C [Ascorbic acid]",
+    "strength": "250 mg",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 1.31
+  },
+  {
+    "id": 14419,
+    "name": "OR",
+    "ingredient": "Ornidazole",
+    "strength": "500 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 6.52
+  },
+  {
+    "id": 14420,
+    "name": "Opzin",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14421,
+    "name": "Opzin",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 14422,
+    "name": "Opton",
+    "ingredient": "Esomeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14423,
+    "name": "Opton",
+    "ingredient": "Esomeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14424,
+    "name": "Opton",
+    "ingredient": "Esomeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14425,
+    "name": "Opton",
+    "ingredient": "Esomeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14426,
+    "name": "Opton",
+    "ingredient": "Esomeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14427,
+    "name": "Optivir",
+    "ingredient": "Acyclovir (Ophthalmic)",
+    "strength": "3%",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14428,
+    "name": "Optivas",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 18.05
+  },
+  {
+    "id": 14429,
+    "name": "Optivas",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 14430,
+    "name": "Optison-N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (E/E)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14431,
+    "name": "Optison-N",
+    "ingredient": "Betamethasone + Neomycin Sulphate (E/E)",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14432,
+    "name": "Optirex",
+    "ingredient": "Povidone Iodine",
+    "strength": "5% v/v",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14433,
+    "name": "Orabis",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "5 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14434,
+    "name": "Orabis",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "2.5 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 14435,
+    "name": "Orabex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14436,
+    "name": "Orabex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14437,
+    "name": "Orabex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.62
+  },
+  {
+    "id": 14438,
+    "name": "Orabex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 14439,
+    "name": "Ora K",
+    "ingredient": "Phenoxymethyl Penicillin [Penicillin V]",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14440,
+    "name": "Optipeg-A",
+    "ingredient": "Peginterferon alfa-2a [Pegylated Interferon alfa-2a]",
+    "strength": "180 mcg/0.5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14441,
+    "name": "Optipeg-A",
+    "ingredient": "Peginterferon alfa-2a [Pegylated Interferon alfa-2a]",
+    "strength": "135 mcg/0.5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14442,
+    "name": "Optipan",
+    "ingredient": "Sodium Cromoglicate [2%]",
+    "strength": "2%",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14443,
+    "name": "Optimox XG",
+    "ingredient": "Moxifloxacin Hydrochloride + Xanthan Gum",
+    "strength": "0.5%+0.4%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14444,
+    "name": "Optimox",
+    "ingredient": "Moxifloxacin Hydrochloride (Injection)",
+    "strength": "400 mg/250 ml",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14445,
+    "name": "Optimox",
+    "ingredient": "Moxifloxacin Hydrochloride (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14446,
+    "name": "Optimox",
+    "ingredient": "Moxifloxacin Hydrochloride (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14447,
+    "name": "Oral ZB",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14448,
+    "name": "Oral Varelon",
+    "ingredient": "Oral Polio Vaccine",
+    "strength": "1 dose=2 drop=0.1 ml",
+    "manufacturer": "CSL Behring",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14449,
+    "name": "Oragon",
+    "ingredient": "Elagolix",
+    "strength": "150 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 170.0
+  },
+  {
+    "id": 14450,
+    "name": "Oragel-M",
+    "ingredient": "Miconazole Nitrate (Oral Gel)",
+    "strength": "2% w/w",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14451,
+    "name": "Orafen SR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 14452,
+    "name": "Orafen Plus",
+    "ingredient": "Diclofenac Sodium + Lidocaine Hydrochloride",
+    "strength": "(75 mg+20 mg)/2 ml",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14453,
+    "name": "Oraf",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg/5 ml",
+    "manufacturer": "Hallmark Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14454,
+    "name": "Oraf",
+    "ingredient": "Fluconazole",
+    "strength": "150 mg",
+    "manufacturer": "Hallmark Pharmaceuticals Ltd.",
+    "unitPrice": 20.06
+  },
+  {
+    "id": 14455,
+    "name": "Oraf",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg",
+    "manufacturer": "Hallmark Pharmaceuticals Ltd.",
+    "unitPrice": 8.02
+  },
+  {
+    "id": 14456,
+    "name": "Oradol",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "60 mg/2 ml",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14457,
+    "name": "Oradol",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14458,
+    "name": "Oradol",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14459,
+    "name": "Oradin Plus",
+    "ingredient": "Loratadine + Pseudoephedrine",
+    "strength": "10 mg+240 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14460,
+    "name": "Oradin FT",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14461,
+    "name": "Oradin",
+    "ingredient": "Loratadine",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14462,
+    "name": "Oradin",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14463,
+    "name": "Oralis",
+    "ingredient": "Menthol + Thymol + Eucalyptol  + Methyl Salicylate",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14464,
+    "name": "Oralis",
+    "ingredient": "TTO Thermal Toothpaste",
+    "strength": NaN,
+    "manufacturer": "JEO MED, Turkey",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14465,
+    "name": "Oralfresh",
+    "ingredient": "Menthol + Thymol + Eucalyptol  + Methyl Salicylate",
+    "strength": NaN,
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14466,
+    "name": "Oralax",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14467,
+    "name": "Oral-Z",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 1.51
+  },
+  {
+    "id": 14468,
+    "name": "Oral-Z",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14469,
+    "name": "Oral-C",
+    "ingredient": "Chlorhexidine Gluconate [0.2%]",
+    "strength": "0.20%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14470,
+    "name": "Oradexon",
+    "ingredient": "Dexamethasone",
+    "strength": "0.5 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 1.15
+  },
+  {
+    "id": 14471,
+    "name": "Oracyn-K",
+    "ingredient": "Phenoxymethyl Penicillin [Penicillin V]",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14472,
+    "name": "Oracyn-K",
+    "ingredient": "Phenoxymethyl Penicillin [Penicillin V]",
+    "strength": "500 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 4.44
+  },
+  {
+    "id": 14473,
+    "name": "Oracyn-K",
+    "ingredient": "Phenoxymethyl Penicillin [Penicillin V]",
+    "strength": "250 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 2.3
+  },
+  {
+    "id": 14474,
+    "name": "Oracal M",
+    "ingredient": "Calcium Carbonate + Vitamin D3 + Multimineral",
+    "strength": NaN,
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14475,
+    "name": "Oracal D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14476,
+    "name": "Oracal",
+    "ingredient": "Calcium Carbonate",
+    "strength": "500 mg",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 14477,
+    "name": "Orbas",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 14478,
+    "name": "Orbapin",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+40 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14479,
+    "name": "Orbapin",
+    "ingredient": "Amlodipine Besilate + Olmesartan Medoxomil",
+    "strength": "5 mg+20 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 9.5
+  },
+  {
+    "id": 14480,
+    "name": "Orazinc-B",
+    "ingredient": "Iron Polymaltose Complex + Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14481,
+    "name": "Orazinc",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14482,
+    "name": "Orazinc",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 1.52
+  },
+  {
+    "id": 14483,
+    "name": "Orazid",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14484,
+    "name": "Oratics",
+    "ingredient": "Benzocaine",
+    "strength": "20% w/w",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14485,
+    "name": "Orasquin",
+    "ingredient": "Gemifloxacin",
+    "strength": "320 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 65.0
+  },
+  {
+    "id": 14486,
+    "name": "Orasol Saline",
+    "ingredient": "Oral Rehydration Salt [Powder]",
+    "strength": "13.95 gm",
+    "manufacturer": "Sonear Laboratories Ltd.",
+    "unitPrice": 3.2
+  },
+  {
+    "id": 14487,
+    "name": "Oranex",
+    "ingredient": "Tranexamic Acid",
+    "strength": "500 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 15.04
+  },
+  {
+    "id": 14488,
+    "name": "Oramycin",
+    "ingredient": "Oxytetracycline",
+    "strength": "250 mg",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 1.4
+  },
+  {
+    "id": 14489,
+    "name": "Oramycin",
+    "ingredient": "Oxytetracycline",
+    "strength": "500 mg",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 14490,
+    "name": "Oramet-SR",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "1000 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 7.05
+  },
+  {
+    "id": 14491,
+    "name": "Oramet-SR",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 14492,
+    "name": "Oramet Plus",
+    "ingredient": "Rosiglitazone + Metformin Hydrochloride",
+    "strength": "2 mg+500 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14493,
+    "name": "Orbidex G",
+    "ingredient": "Gatifloxacin + Dexamethasone",
+    "strength": "0.3%+0.1%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14494,
+    "name": "Orbidex C",
+    "ingredient": "Dexamethasone + Chloramphenicol",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14495,
+    "name": "Orbidex",
+    "ingredient": "Dexamethasone (Ophthalmic)",
+    "strength": "0.05%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14496,
+    "name": "Orbidex",
+    "ingredient": "Dexamethasone (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14497,
+    "name": "Orbical",
+    "ingredient": "Calcium Carbonate",
+    "strength": "500 mg",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 2.1
+  },
+  {
+    "id": 14498,
+    "name": "Orben",
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 3.76
+  },
+  {
+    "id": 14499,
+    "name": "Orbas Plus",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "20 mg+12.5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 14500,
+    "name": "Orbas",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "40 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 15.04
+  },
+  {
+    "id": 14501,
+    "name": "Oramet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 14502,
+    "name": "Oramet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14503,
+    "name": "Oralon",
+    "ingredient": "Chlorhexidine Gluconate [1%]",
+    "strength": "1%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14504,
+    "name": "Oralon",
+    "ingredient": "Chlorhexidine Gluconate [0.2%]",
+    "strength": "0.20%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14505,
+    "name": "Oralis TTO",
+    "ingredient": "Tea tree oil + Echinacea + Geothermal water",
+    "strength": NaN,
+    "manufacturer": "JEO MED, Turkey",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14506,
+    "name": "Oralis Cavicare",
+    "ingredient": "Sodium Fluoride (Mouthwash)",
+    "strength": "0.02%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14507,
+    "name": "Orcon",
+    "ingredient": "Fluconazole",
+    "strength": "150 mg",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 14508,
+    "name": "Orcon",
+    "ingredient": "Fluconazole",
+    "strength": "50 mg",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 7.5
+  },
+  {
+    "id": 14509,
+    "name": "Orcipro",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 14.05
+  },
+  {
+    "id": 14510,
+    "name": "Orcical",
+    "ingredient": "Calcium Orotate",
+    "strength": "740 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14511,
+    "name": "Orcical",
+    "ingredient": "Calcium Orotate",
+    "strength": "400 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14512,
+    "name": "Orcenac",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 4.02
+  },
+  {
+    "id": 14513,
+    "name": "Orcef DS",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14514,
+    "name": "Orcef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "25 mg/ml",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14515,
+    "name": "Orcef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 14516,
+    "name": "Orcef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14517,
+    "name": "Orcef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 14518,
+    "name": "Orcef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 50.19
+  },
+  {
+    "id": 14519,
+    "name": "Orcef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 14520,
+    "name": "Orc",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "60 mg/2 ml",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14521,
+    "name": "Orc",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14522,
+    "name": "Orc",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 10.07
+  },
+  {
+    "id": 14523,
+    "name": "Orfix DS",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Mystic Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14524,
+    "name": "Orfix",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Mystic Pharmaceuticals Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 14525,
+    "name": "Orfenac TR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 14526,
+    "name": "Orfenac Plus",
+    "ingredient": "Diclofenac Sodium + Lidocaine Hydrochloride",
+    "strength": "(75 mg+20 mg)/2 ml",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14527,
+    "name": "Orextil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 14528,
+    "name": "Orextil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 14529,
+    "name": "Orbuten",
+    "ingredient": "Ceftibuten Dihydrate",
+    "strength": "90 mg/5 ml",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14530,
+    "name": "Orbuten",
+    "ingredient": "Ceftibuten Dihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 120.0
+  },
+  {
+    "id": 14531,
+    "name": "Orbizol",
+    "ingredient": "Metronidazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14532,
+    "name": "Orbizol",
+    "ingredient": "Metronidazole",
+    "strength": "400 mg",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 14533,
+    "name": "Orbixim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14534,
+    "name": "Orbixim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 14535,
+    "name": "Orbidex T",
+    "ingredient": "Dexamethasone + Tobramycin",
+    "strength": "0.1%+0.3%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14536,
+    "name": "Orbidex T",
+    "ingredient": "Dexamethasone + Tobramycin",
+    "strength": "0.1%+0.3%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14537,
+    "name": "Oricef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "250 mg/vial",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14538,
+    "name": "Oricef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14539,
+    "name": "Oricef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14540,
+    "name": "Oricef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "250 mg/vial",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14541,
+    "name": "Orgy",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14542,
+    "name": "Orgy",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 14543,
+    "name": "Orgic",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14544,
+    "name": "Orgazith",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 34.0
+  },
+  {
+    "id": 14545,
+    "name": "Orgazith",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14546,
+    "name": "Orgazith",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 20.06
+  },
+  {
+    "id": 14547,
+    "name": "Orgazinc",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14548,
+    "name": "Orgaxim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14549,
+    "name": "Orgaxim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "400 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 50.15
+  },
+  {
+    "id": 14550,
+    "name": "Orgaxim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 14551,
+    "name": "Orgatril",
+    "ingredient": "Lynestrenol",
+    "strength": "5 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 11.58
+  },
+  {
+    "id": 14552,
+    "name": "Orgamox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 6.76
+  },
+  {
+    "id": 14553,
+    "name": "Oricox",
+    "ingredient": "Etoricoxib",
+    "strength": "90 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 14554,
+    "name": "Oricox",
+    "ingredient": "Etoricoxib",
+    "strength": "60 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14555,
+    "name": "Oricef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "2 gm/vial",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14556,
+    "name": "Oricef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14557,
+    "name": "Oricef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14558,
+    "name": "Orgamox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 3.54
+  },
+  {
+    "id": 14559,
+    "name": "Orgalev",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 15.05
+  },
+  {
+    "id": 14560,
+    "name": "Orgaflu",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 10.53
+  },
+  {
+    "id": 14561,
+    "name": "Orgaflu",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "250 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 5.58
+  },
+  {
+    "id": 14562,
+    "name": "Orgafen TR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 14563,
+    "name": "Orgacef",
+    "ingredient": "Cephradine",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14564,
+    "name": "Orgacef",
+    "ingredient": "Cephradine",
+    "strength": "500 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 12.54
+  },
+  {
+    "id": 14565,
+    "name": "Orgacef",
+    "ingredient": "Cephradine",
+    "strength": "250 mg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 6.52
+  },
+  {
+    "id": 14566,
+    "name": "Orgabion",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Organic Health Care Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14567,
+    "name": "Orlo",
+    "ingredient": "Loratadine",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14568,
+    "name": "Orlo",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 2.6
+  },
+  {
+    "id": 14569,
+    "name": "Orlifit",
+    "ingredient": "Orlistat",
+    "strength": "60 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 14570,
+    "name": "Orlifit",
+    "ingredient": "Orlistat",
+    "strength": "120 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 14571,
+    "name": "Orlev",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 15.1
+  },
+  {
+    "id": 14572,
+    "name": "Orlev",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Orion Infusion Ltd.",
+    "unitPrice": 15.01
+  },
+  {
+    "id": 14573,
+    "name": "Orlev",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Orion Infusion Ltd.",
+    "unitPrice": 7.99
+  },
+  {
+    "id": 14574,
+    "name": "Orlev",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg/100 ml",
+    "manufacturer": "Orion Infusion Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14575,
+    "name": "Orizone",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "2 gm/vial",
+    "manufacturer": "Pharmacil Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14576,
+    "name": "Orizone",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Pharmacil Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14577,
+    "name": "Orizone",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Pharmacil Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14578,
+    "name": "Orioplex-M",
+    "ingredient": "Multivitamin & Multimineral",
+    "strength": NaN,
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 1.81
+  },
+  {
+    "id": 14579,
+    "name": "Orioplex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14580,
+    "name": "Orioplex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.51
+  },
+  {
+    "id": 14581,
+    "name": "Oriodox",
+    "ingredient": "Doxycycline Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 2.12
+  },
+  {
+    "id": 14582,
+    "name": "Orinil",
+    "ingredient": "Diazepam",
+    "strength": "5 mg",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 0.21
+  },
+  {
+    "id": 14583,
+    "name": "Ormin",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 14584,
+    "name": "Ormico",
+    "ingredient": "Miconazole Nitrate (Oral Gel)",
+    "strength": "2% w/w",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14585,
+    "name": "Ormet",
+    "ingredient": "Metronidazole",
+    "strength": "400 mg",
+    "manufacturer": "Belsen Pharmaceuticals Ltd.",
+    "unitPrice": 1.12
+  },
+  {
+    "id": 14586,
+    "name": "Ormet",
+    "ingredient": "Metronidazole",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Belsen Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14587,
+    "name": "Orinex",
+    "ingredient": "Desloratadine",
+    "strength": "5 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 2.52
+  },
+  {
+    "id": 14588,
+    "name": "Orin",
+    "ingredient": "Loratadine",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14589,
+    "name": "Orin",
+    "ingredient": "Loratadine",
+    "strength": "10 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 14590,
+    "name": "Orili",
+    "ingredient": "Elagolix",
+    "strength": "200 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 235.0
+  },
+  {
+    "id": 14591,
+    "name": "Origolix",
+    "ingredient": "Elagolix",
+    "strength": "150 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 180.0
+  },
+  {
+    "id": 14592,
+    "name": "Origolix",
+    "ingredient": "Elagolix",
+    "strength": "200 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 235.0
+  },
+  {
+    "id": 14593,
+    "name": "Origano DR",
+    "ingredient": "Mycophenolic acid",
+    "strength": "360 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 90.0
+  },
+  {
+    "id": 14594,
+    "name": "Origano DR",
+    "ingredient": "Mycophenolic acid",
+    "strength": "180 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 14595,
+    "name": "Orifen",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 2.51
+  },
+  {
+    "id": 14596,
+    "name": "Oricox",
+    "ingredient": "Etoricoxib",
+    "strength": "120 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 14597,
+    "name": "Orostar Cool Mint",
+    "ingredient": "Menthol + Thymol + Eucalyptol  + Methyl Salicylate",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14598,
+    "name": "Ororinse",
+    "ingredient": "Chlorhexidine Gluconate [0.2%]",
+    "strength": "0.20%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14599,
+    "name": "Oropem",
+    "ingredient": "Meropenem Trihydrate",
+    "strength": "1 gm/vial",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14600,
+    "name": "Oromax",
+    "ingredient": "Miconazole Nitrate (Oral Gel)",
+    "strength": "2% w/w",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14601,
+    "name": "Orogurd",
+    "ingredient": "Miconazole Nitrate (Oral Gel)",
+    "strength": "2% w/w",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14602,
+    "name": "Orogel",
+    "ingredient": "Benzocaine",
+    "strength": "20%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14603,
+    "name": "Orofresh OS",
+    "ingredient": "Rhubarb Extract + Salicylic Acid",
+    "strength": "5%+1%",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14604,
+    "name": "Orofer",
+    "ingredient": "Iron Polymaltose Complex + Folic Acid + Zinc Sulfate",
+    "strength": "47 mg+0.5 mg+22.5 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 14605,
+    "name": "Orofer",
+    "ingredient": "Iron Polymaltose Complex + Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14606,
+    "name": "Orocure",
+    "ingredient": "Simethicone",
+    "strength": "67 mg/ml",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14607,
+    "name": "Oroconazol",
+    "ingredient": "Miconazole Nitrate (Oral Gel)",
+    "strength": "2% w/w",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14608,
+    "name": "Oroclean Original",
+    "ingredient": "Menthol + Thymol + Eucalyptol  + Methyl Salicylate",
+    "strength": NaN,
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14609,
+    "name": "Oroclean Coolmint",
+    "ingredient": "Menthol + Thymol + Eucalyptol  + Methyl Salicylate",
+    "strength": NaN,
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14610,
+    "name": "Orocare",
+    "ingredient": "Miconazole Nitrate (Oral Gel)",
+    "strength": "2% w/w",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14611,
+    "name": "Orocal Kit",
+    "ingredient": "Ibandronic Acid & Calcium Orotate",
+    "strength": "150 mg & 740 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14612,
+    "name": "Orocal Kit",
+    "ingredient": "Ibandronic Acid & Calcium Orotate",
+    "strength": "150 mg & 400 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14613,
+    "name": "Orpra",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14614,
+    "name": "Orpa Plus",
+    "ingredient": "Paracetamol + Caffeine",
+    "strength": "500 mg+65 mg",
+    "manufacturer": "Belsen Pharmaceuticals Ltd.",
+    "unitPrice": 1.9
+  },
+  {
+    "id": 14615,
+    "name": "Orozole",
+    "ingredient": "Metronidazole",
+    "strength": "400 mg",
+    "manufacturer": "Quality Pharmaceuticals Ltd.",
+    "unitPrice": 1.27
+  },
+  {
+    "id": 14616,
+    "name": "Orotifen",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg/5 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14617,
+    "name": "Orotifen",
+    "ingredient": "Ketotifen Fumarate (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 1.51
+  },
+  {
+    "id": 14618,
+    "name": "Orostar Plus",
+    "ingredient": "Eucalyptol + Menthol + Methyl Salicylate + Thymol + Sodium Fluoride",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14619,
+    "name": "Orostar Original",
+    "ingredient": "Menthol + Thymol + Eucalyptol  + Methyl Salicylate",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14620,
+    "name": "Orobac",
+    "ingredient": "Cefditoren",
+    "strength": "200 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 150.0
+  },
+  {
+    "id": 14621,
+    "name": "Ornys",
+    "ingredient": "Nystatin (Oral)",
+    "strength": "100000 unit/ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14622,
+    "name": "Ornizol",
+    "ingredient": "Ornidazole",
+    "strength": "500 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 6.02
+  },
+  {
+    "id": 14623,
+    "name": "Ornil",
+    "ingredient": "Ornidazole",
+    "strength": "500 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14624,
+    "name": "Ornid",
+    "ingredient": "Ornidazole",
+    "strength": "500 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14625,
+    "name": "Ornical",
+    "ingredient": "Orlistat",
+    "strength": "120 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 55.0
+  },
+  {
+    "id": 14626,
+    "name": "Ormin",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 5.01
+  },
+  {
+    "id": 14627,
+    "name": "Orvatin",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 14628,
+    "name": "Orvatin",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 14629,
+    "name": "Orva",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 20.01
+  },
+  {
+    "id": 14630,
+    "name": "Orva",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 12.04
+  },
+  {
+    "id": 14631,
+    "name": "Ortical",
+    "ingredient": "Calcium Orotate",
+    "strength": "740 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14632,
+    "name": "Ortical",
+    "ingredient": "Calcium Orotate",
+    "strength": "400 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 14633,
+    "name": "Orthorate",
+    "ingredient": "Calcium Orotate",
+    "strength": "400 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14634,
+    "name": "Orthogen",
+    "ingredient": "Undenatured Type II Collagen + Glucosamine sulfate + Boswellia serrata + Boron",
+    "strength": "20 mg+750 mg+50 mg+0.75 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 14635,
+    "name": "Orthocal-D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 14636,
+    "name": "Orthocal",
+    "ingredient": "Calcium Carbonate",
+    "strength": "500 mg",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14637,
+    "name": "Ortho-D3",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "2000 IU",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 14638,
+    "name": "Ortho-D3",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "1000 IU/5 ml",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14639,
+    "name": "Ortho-D3",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "1000 IU",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 14640,
+    "name": "Ortho-D3",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "40000 IU",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 14641,
+    "name": "Ortac",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "50 mg/2 ml",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14642,
+    "name": "Ortac",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 2.01
+  },
+  {
+    "id": 14643,
+    "name": "Oryx",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14644,
+    "name": "Oryx",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14645,
+    "name": "Oryx",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "250 mg/vial",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14646,
+    "name": "Orxen",
+    "ingredient": "Naproxen Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14647,
+    "name": "Orxen",
+    "ingredient": "Naproxen Sodium",
+    "strength": "250 mg",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14648,
+    "name": "Orsema",
+    "ingredient": "Semaglutide (Injection)",
+    "strength": "0.25 mg/dose",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14649,
+    "name": "Orsema",
+    "ingredient": "Semaglutide (Injection)",
+    "strength": "0.50 mg/dose",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14650,
+    "name": "ORSaline-N",
+    "ingredient": "Oral Rehydration Salt [Powder]",
+    "strength": "10.25 gm",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14651,
+    "name": "Orsaline-N",
+    "ingredient": "Oral Rehydration Salt [Powder]",
+    "strength": "13.95 gm",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 14652,
+    "name": "ORSaline Fruity",
+    "ingredient": "Oral Rehydration Salt [Flavored]",
+    "strength": NaN,
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14653,
+    "name": "Orsal",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14654,
+    "name": "ORS-Jayson",
+    "ingredient": "Oral Rehydration Salt [Powder]",
+    "strength": "10.25 gm",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14655,
+    "name": "ORS",
+    "ingredient": "Oral Rehydration Salt [Powder]",
+    "strength": "10.25 gm",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 4.59
+  },
+  {
+    "id": 14656,
+    "name": "Orpra",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14657,
+    "name": "Osecton",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Salton Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 14658,
+    "name": "Oscard",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 6.01
+  },
+  {
+    "id": 14659,
+    "name": "Oscal-M",
+    "ingredient": "Calcium Carbonate + Vitamin D3 + Multimineral",
+    "strength": NaN,
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14660,
+    "name": "Oscal-D Forte",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "600 mg+400 IU",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 14661,
+    "name": "Oscal-D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+400 IU",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14662,
+    "name": "Oscal",
+    "ingredient": "Calcium Carbonate",
+    "strength": "500 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 14663,
+    "name": "Osartil Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "100 mg+25 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 14664,
+    "name": "Osartil Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "100 mg+12.5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 14665,
+    "name": "Osartil Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14666,
+    "name": "Osartil",
+    "ingredient": "Losartan Potassium",
+    "strength": "100 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 14667,
+    "name": "Osartil",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14668,
+    "name": "Osartil",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 14669,
+    "name": "Osartek",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14670,
+    "name": "Osartek",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 14671,
+    "name": "Osartan-HZ",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14672,
+    "name": "Osartan",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14673,
+    "name": "Osetron",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg/4 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14674,
+    "name": "Osetron",
+    "ingredient": "Ondansetron",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14675,
+    "name": "Osetron",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 10.07
+  },
+  {
+    "id": 14676,
+    "name": "Oseflu",
+    "ingredient": "Oseltamivir",
+    "strength": "75 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 150.0
+  },
+  {
+    "id": 14677,
+    "name": "Osedan",
+    "ingredient": "Ondansetron",
+    "strength": "8 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14678,
+    "name": "Osartan",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 14679,
+    "name": "Orzolol",
+    "ingredient": "Dorzolamide + Timolol",
+    "strength": "2%+0.5%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14680,
+    "name": "Orzith",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 14681,
+    "name": "Orzith",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Orbit Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14682,
+    "name": "Oryza",
+    "ingredient": "Benzydamine Hydrochloride",
+    "strength": "0.15%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14683,
+    "name": "Oryx",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "2 gm/vial",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14684,
+    "name": "Oryx",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14685,
+    "name": "Oryx",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14686,
+    "name": "Oryx",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "250 mg/vial",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14687,
+    "name": "Ostelin-D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14688,
+    "name": "Ostelac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Supreme Pharmaceutical Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14689,
+    "name": "Ostel-D",
+    "ingredient": "Alendronic Acid + Vitamin D3",
+    "strength": "70 mg+2800 IU",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 30.2
+  },
+  {
+    "id": 14690,
+    "name": "Ostan Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "100 mg+25 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 14691,
+    "name": "Ostan Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14692,
+    "name": "Ostan",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14693,
+    "name": "Ostan",
+    "ingredient": "Losartan Potassium",
+    "strength": "25 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 14694,
+    "name": "Ostacid-D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 14695,
+    "name": "Ostacid",
+    "ingredient": "Calcium Carbonate",
+    "strength": "500 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14696,
+    "name": "OST",
+    "ingredient": "Vitamin B1, B6 & B12",
+    "strength": "100 mg+200 mg+200 mcg",
+    "manufacturer": "Central Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14697,
+    "name": "Ossi D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14698,
+    "name": "Ossi",
+    "ingredient": "Calcium Carbonate",
+    "strength": "500 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 14699,
+    "name": "Osovast",
+    "ingredient": "Rosuvastatin",
+    "strength": "10 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 14700,
+    "name": "Osmotic",
+    "ingredient": "Mannitol",
+    "strength": "20%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14701,
+    "name": "Osmosol",
+    "ingredient": "Mannitol",
+    "strength": "20%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14702,
+    "name": "Osmolax",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14703,
+    "name": "Ostiban",
+    "ingredient": "Ibandronic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14704,
+    "name": "Osteonil",
+    "ingredient": "Ibandronic Acid",
+    "strength": "150 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14705,
+    "name": "Osteo-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "40000 IU",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 14706,
+    "name": "Osteo-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "20000 IU",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 14707,
+    "name": "Osteo-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "1000 IU",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 14708,
+    "name": "Osteo-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "200000 IU/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14709,
+    "name": "Osteo-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "200 IU/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14710,
+    "name": "Osmina",
+    "ingredient": "Ospemifene",
+    "strength": "60 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 14711,
+    "name": "Osmin-D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Marker Pharma Ltd.",
+    "unitPrice": 3.33
+  },
+  {
+    "id": 14712,
+    "name": "Osmigen",
+    "ingredient": "Osimertinib",
+    "strength": "80 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 425.0
+  },
+  {
+    "id": 14713,
+    "name": "Osmifen",
+    "ingredient": "Ospemifene",
+    "strength": "60 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 14714,
+    "name": "Osinib",
+    "ingredient": "Osimertinib",
+    "strength": "80 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 425.0
+  },
+  {
+    "id": 14715,
+    "name": "Osimert",
+    "ingredient": "Osimertinib",
+    "strength": "80 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 425.0
+  },
+  {
+    "id": 14716,
+    "name": "Osicent",
+    "ingredient": "Osimertinib",
+    "strength": "80 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 500.0
+  },
+  {
+    "id": 14717,
+    "name": "Ostogen D Forte",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "600 mg+400 IU",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14718,
+    "name": "Ostogen D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14719,
+    "name": "Ostogen C Plus",
+    "ingredient": "Calcium Lactate Gluconate + Calcium Carbonate + Vitamin C + Vitamin D3",
+    "strength": "1000 mg+327 mg+500 mg+400 IU",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14720,
+    "name": "Ostogen C",
+    "ingredient": "Calcium Lactate Gluconate + Calcium Carbonate + Vitamin C",
+    "strength": "1000 mg+327 mg+500 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14721,
+    "name": "Ostogen Bone",
+    "ingredient": "Calcium + Vitamin D3 + Vitamin C + Vitamin E + Multimineral",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 14722,
+    "name": "Ostogen",
+    "ingredient": "Calcium Carbonate",
+    "strength": "500 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 3.26
+  },
+  {
+    "id": 14723,
+    "name": "Ostoflex",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14724,
+    "name": "Ostofid Plus",
+    "ingredient": "Glucosamine Sulfate + Chondroitin",
+    "strength": "250 mg+200 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14725,
+    "name": "Ostocurb",
+    "ingredient": "Calcium Carbonate",
+    "strength": "500 mg",
+    "manufacturer": "Aexim Pharmaceuticals Ltd.",
+    "unitPrice": 1.6
+  },
+  {
+    "id": 14726,
+    "name": "Ostocin",
+    "ingredient": "Capsaicin",
+    "strength": "0.025% w/w",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14727,
+    "name": "Ostocal-C",
+    "ingredient": "Calcium Lactate Gluconate + Calcium Carbonate + Vitamin C",
+    "strength": "1000 mg+327 mg+500 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14728,
+    "name": "Ostocal Vita",
+    "ingredient": "Calcium Lactate Gluconate + Calcium Carbonate + Vitamin D3",
+    "strength": "1358.196 mg+600 mg+400 IU",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 17.0
+  },
+  {
+    "id": 14729,
+    "name": "Ostocal M",
+    "ingredient": "Calcium Carbonate + Vitamin D3 + Multimineral",
+    "strength": NaN,
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14730,
+    "name": "Ostocal JR",
+    "ingredient": "Calcium Carbonate",
+    "strength": "250 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 14731,
+    "name": "Ostocal GX",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "600 mg+400 IU",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14732,
+    "name": "Ostocal G",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14733,
+    "name": "Ostomax",
+    "ingredient": "Alendronic acid",
+    "strength": "10 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14734,
+    "name": "Ostogen Plus",
+    "ingredient": "Calcium Carbonate + Vitamin D3 + Multimineral",
+    "strength": NaN,
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 5.03
+  },
+  {
+    "id": 14735,
+    "name": "Ostogen Jr.",
+    "ingredient": "Calcium Carbonate",
+    "strength": "250 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 2.01
+  },
+  {
+    "id": 14736,
+    "name": "Ostocal DX",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "600 mg+400 IU",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14737,
+    "name": "Ostocal DX",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "600 mg+400 IU",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14738,
+    "name": "Ostocal D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14739,
+    "name": "Ostocal D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14740,
+    "name": "Ostocal",
+    "ingredient": "Calcium Carbonate",
+    "strength": "500 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14741,
+    "name": "Ostium Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "APC Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 14742,
+    "name": "Ostimet-D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14743,
+    "name": "Ostimet",
+    "ingredient": "Calcium Carbonate",
+    "strength": "500 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 14744,
+    "name": "Ostim-D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Hallmark Pharmaceuticals Ltd.",
+    "unitPrice": 5.01
+  },
+  {
+    "id": 14745,
+    "name": "Ostim",
+    "ingredient": "Calcium Carbonate",
+    "strength": "500 mg",
+    "manufacturer": "Hallmark Pharmaceuticals Ltd.",
+    "unitPrice": 2.52
+  },
+  {
+    "id": 14746,
+    "name": "Osticare",
+    "ingredient": "Glucosamine Sulfate + Diacerein",
+    "strength": "750 mg+50 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 14747,
+    "name": "Otholon",
+    "ingredient": "Fluorometholone Acetate",
+    "strength": "0.10%",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14748,
+    "name": "Othera",
+    "ingredient": "Esomeprazole (MUPS tablet)",
+    "strength": "40 mg/vial",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14749,
+    "name": "Othera",
+    "ingredient": "Esomeprazole (MUPS tablet)",
+    "strength": "40 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 15.5
+  },
+  {
+    "id": 14750,
+    "name": "Othera",
+    "ingredient": "Esomeprazole (MUPS tablet)",
+    "strength": "20 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 14751,
+    "name": "Otelast",
+    "ingredient": "Apremilast",
+    "strength": "30 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 60.0
+  },
+  {
+    "id": 14752,
+    "name": "Otelast",
+    "ingredient": "Apremilast",
+    "strength": "10 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 14753,
+    "name": "Osyn-20",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "MST Pharma",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14754,
+    "name": "Ostriol",
+    "ingredient": "Calcitriol",
+    "strength": "0.25 mcg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 14755,
+    "name": "Ostovit D",
+    "ingredient": "Calcium Lactate Gluconate + Calcium Carbonate + Vitamin C + Vitamin D3",
+    "strength": "1000 mg+327 mg+500 mg+400 IU",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14756,
+    "name": "Ostovit D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "40000 IU",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 14757,
+    "name": "Ostovit D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "20000 IU",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 14758,
+    "name": "Ostovit D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "1000 IU",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 14759,
+    "name": "Ostorin",
+    "ingredient": "Glucosamine Sulfate + Diacerein",
+    "strength": "750 mg+50 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 14760,
+    "name": "Ostoref DX",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "600 mg+400 IU",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14761,
+    "name": "Ostoref D",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14762,
+    "name": "Ostorate",
+    "ingredient": "Calcium Orotate",
+    "strength": "740 mg",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14763,
+    "name": "OTO-Plus",
+    "ingredient": "Chloramphenicol + Lidocaine Hydrochloride",
+    "strength": "5%+1%",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14764,
+    "name": "Oticlor",
+    "ingredient": "Cefaclor Monohydrate",
+    "strength": "500 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 14765,
+    "name": "Oticlor",
+    "ingredient": "Cefaclor Monohydrate",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14766,
+    "name": "Oticlor",
+    "ingredient": "Cefaclor Monohydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14767,
+    "name": "Oticef",
+    "ingredient": "Cefaclor Monohydrate",
+    "strength": "500 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 40.12
+  },
+  {
+    "id": 14768,
+    "name": "Oticef",
+    "ingredient": "Cefaclor Monohydrate",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14769,
+    "name": "Oticef",
+    "ingredient": "Cefaclor Monohydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14770,
+    "name": "Ostorate",
+    "ingredient": "Calcium Orotate",
+    "strength": "400 mg",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14771,
+    "name": "Ostoplus-D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 14772,
+    "name": "Ostoplus-Coral DX",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "600 mg+400 IU",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 14773,
+    "name": "Ostoplus",
+    "ingredient": "Calcium Carbonate",
+    "strength": "500 mg",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 14774,
+    "name": "Ostometa",
+    "ingredient": "Zoledronic Acid [For hypercalcemia]",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14775,
+    "name": "Ostomax D",
+    "ingredient": "Alendronic Acid + Vitamin D3",
+    "strength": "70 mg+2800 IU",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 14776,
+    "name": "Ostomax",
+    "ingredient": "Alendronic acid",
+    "strength": "70 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 14777,
+    "name": "Ovuclon",
+    "ingredient": "Clomiphene Citrate",
+    "strength": "100 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 14778,
+    "name": "Ovuclon",
+    "ingredient": "Clomiphene Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14779,
+    "name": "Ovostat Gold",
+    "ingredient": "Ethinyl Estradiol + Lynestrenol (0.0375 mg)",
+    "strength": "0.0375 mg+0.75 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14780,
+    "name": "Ovocal-DX",
+    "ingredient": "Calcium Carbonate [Eggshell Source] + Vitamin D3",
+    "strength": "600 mg+400 IU",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14781,
+    "name": "Ovocal-D",
+    "ingredient": "Calcium Carbonate [Eggshell Source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14782,
+    "name": "Ovit-A",
+    "ingredient": "Vitamin A",
+    "strength": "200000 IU",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 6.33
+  },
+  {
+    "id": 14783,
+    "name": "Ovit-A",
+    "ingredient": "Vitamin A",
+    "strength": "50000 IU",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 1.93
+  },
+  {
+    "id": 14784,
+    "name": "Ovidrel",
+    "ingredient": "Choriogonadotropin Alpha",
+    "strength": "250 mcg/0.5 ml",
+    "manufacturer": "Merck",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14785,
+    "name": "Ovestin",
+    "ingredient": "Estriol (Vaginal)",
+    "strength": "0.10%",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14786,
+    "name": "Ovestin",
+    "ingredient": "Estriol (Oral)",
+    "strength": "1 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 9.93
+  },
+  {
+    "id": 14787,
+    "name": "Ovel TS",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "1.50%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14788,
+    "name": "Ovel",
+    "ingredient": "Levofloxacin (Ophthalmic)",
+    "strength": "0.50%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14789,
+    "name": "Ovel",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14790,
+    "name": "Ovazol",
+    "ingredient": "Letrozole",
+    "strength": "2.5 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 14791,
+    "name": "Ovaxa",
+    "ingredient": "Niraparib",
+    "strength": "100 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14792,
+    "name": "Ovanil",
+    "ingredient": "Levamisole",
+    "strength": "40 mg/5 ml",
+    "manufacturer": "Pharmik Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14793,
+    "name": "Oxagon",
+    "ingredient": "Carbetocin",
+    "strength": "100 mcg/ml",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14794,
+    "name": "Oxacol",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 14795,
+    "name": "Oxacin",
+    "ingredient": "Oxytetracycline",
+    "strength": "250 mg",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 5.5
+  },
+  {
+    "id": 14796,
+    "name": "Oxaban",
+    "ingredient": "Rivaroxaban",
+    "strength": "10 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 14797,
+    "name": "Ovulet",
+    "ingredient": "Clomiphene Citrate",
+    "strength": "100 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 18.06
+  },
+  {
+    "id": 14798,
+    "name": "Ovulet",
+    "ingredient": "Clomiphene Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 10.04
+  },
+  {
+    "id": 14799,
+    "name": "Ovacon Gold",
+    "ingredient": "Ethinyl Estradiol + Lynestrenol (0.0375 mg)",
+    "strength": "0.0375 mg+0.75 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14800,
+    "name": "OTsol",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14801,
+    "name": "Otosporin",
+    "ingredient": "Hydrocortisone + Neomycin Sulphate + Polymixin B",
+    "strength": "(10 mg+3400 Units+10000 Units)/ml",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14802,
+    "name": "Otosil",
+    "ingredient": "Promethazine Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.31
+  },
+  {
+    "id": 14803,
+    "name": "Otosil",
+    "ingredient": "Promethazine Hydrochloride",
+    "strength": "25 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.44
+  },
+  {
+    "id": 14804,
+    "name": "Otosil",
+    "ingredient": "Promethazine Hydrochloride",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14805,
+    "name": "Otonix",
+    "ingredient": "Pantoprazole Sodium Sesquihydrate",
+    "strength": "40 mg",
+    "manufacturer": "Peoples Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 14806,
+    "name": "Otonix",
+    "ingredient": "Pantoprazole Sodium Sesquihydrate",
+    "strength": "20 mg",
+    "manufacturer": "Peoples Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 14807,
+    "name": "Oxifun",
+    "ingredient": "Oxiconazole Nitrate",
+    "strength": "1%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14808,
+    "name": "Oxiflam",
+    "ingredient": "Tenoxicam",
+    "strength": "20 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 14809,
+    "name": "Oxid",
+    "ingredient": "Betacarotene + Vitamin C + Vitamin E",
+    "strength": "6 mg+200 mg+50 mg",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 14810,
+    "name": "Oxicam",
+    "ingredient": "Tenoxicam",
+    "strength": "20 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 8.05
+  },
+  {
+    "id": 14811,
+    "name": "Oxfort",
+    "ingredient": "Betacarotene + Vitamin C + Vitamin E",
+    "strength": "6 mg+200 mg+50 mg",
+    "manufacturer": "Reman Drug Laboratories Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 14812,
+    "name": "Oxetol",
+    "ingredient": "Oxcarbazepine",
+    "strength": "300 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 11.83
+  },
+  {
+    "id": 14813,
+    "name": "Oxetol",
+    "ingredient": "Oxcarbazepine",
+    "strength": "150 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 14814,
+    "name": "Oxetin",
+    "ingredient": "Fluoxetine Hydrochloride",
+    "strength": "20 mg",
+    "manufacturer": "Decent Pharma Laboratories Ltd.",
+    "unitPrice": 2.9
+  },
+  {
+    "id": 14815,
+    "name": "Oxecylin",
+    "ingredient": "Oxytetracycline",
+    "strength": "250 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 14816,
+    "name": "Oxecone-S",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide + Simethicone",
+    "strength": "(400 mg+400 mg+30 mg)/5 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14817,
+    "name": "Oxecone-MS",
+    "ingredient": "Magaldrate + Simethicone",
+    "strength": "(480 mg+20 mg)/5 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14818,
+    "name": "Oxecone-M",
+    "ingredient": "Magaldrate",
+    "strength": "400 mg/5 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14819,
+    "name": "Oxecone",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide",
+    "strength": "(250 mg+400 mg)/5 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14820,
+    "name": "Oxcarb XR",
+    "ingredient": "Oxcarbazepine",
+    "strength": "600 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 14821,
+    "name": "Oxcarb XR",
+    "ingredient": "Oxcarbazepine",
+    "strength": "300 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 14822,
+    "name": "Oxcarb XR",
+    "ingredient": "Oxcarbazepine",
+    "strength": "150 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14823,
+    "name": "Oxima",
+    "ingredient": "Indacaterol Maleate",
+    "strength": "150 mcg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 14824,
+    "name": "Oxigel Wash",
+    "ingredient": "Benzoyl Peroxide",
+    "strength": "5%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14825,
+    "name": "Oxigel",
+    "ingredient": "Benzoyl Peroxide",
+    "strength": "5%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14826,
+    "name": "Oxigel",
+    "ingredient": "Benzoyl Peroxide",
+    "strength": "2.50%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14827,
+    "name": "Oxifyl CR",
+    "ingredient": "Pentoxifylline",
+    "strength": "400 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 7.04
+  },
+  {
+    "id": 14828,
+    "name": "Oxifun",
+    "ingredient": "Oxiconazole Nitrate",
+    "strength": "1%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14829,
+    "name": "Oxator",
+    "ingredient": "Oxaliplatin",
+    "strength": "5 mg/ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14830,
+    "name": "Oxat",
+    "ingredient": "Paroxetine Hydrochloride",
+    "strength": "20 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 12.03
+  },
+  {
+    "id": 14831,
+    "name": "Oxapro",
+    "ingredient": "Escitalopram Oxalate",
+    "strength": "10 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 14832,
+    "name": "Oxapro",
+    "ingredient": "Escitalopram Oxalate",
+    "strength": "5 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14833,
+    "name": "Oxalotin",
+    "ingredient": "Oxaliplatin",
+    "strength": "5 mg/ml",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14834,
+    "name": "Oxaliplatin SANDOZ",
+    "ingredient": "Oxaliplatin",
+    "strength": "5 mg/ml",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14835,
+    "name": "Oxaliplatin AqVida",
+    "ingredient": "Oxaliplatin",
+    "strength": "5 mg/ml",
+    "manufacturer": "AqVida GmbH",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14836,
+    "name": "Oxaliplat",
+    "ingredient": "Oxaliplatin",
+    "strength": "5 mg/ml",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14837,
+    "name": "Oxyface",
+    "ingredient": "Oxymetazoline Hydrochloride (Cream)",
+    "strength": "1%",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14838,
+    "name": "Oxydrop",
+    "ingredient": "Oxymetazoline Hydrochloride (Nasal Preparation)",
+    "strength": "0.03%",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14839,
+    "name": "Oxydrop",
+    "ingredient": "Oxymetazoline Hydrochloride (Nasal Preparation)",
+    "strength": "0.05%",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14840,
+    "name": "Oxycol",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "300 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 36.0
+  },
+  {
+    "id": 14841,
+    "name": "Oxycol",
+    "ingredient": "Ursodeoxycholic Acid",
+    "strength": "150 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 14842,
+    "name": "Oxycaine",
+    "ingredient": "Oxybuprocaine Hydrochloride",
+    "strength": "0.40%",
+    "manufacturer": "Reman Drug Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14843,
+    "name": "Oxrin",
+    "ingredient": "Oxymetazoline Hydrochloride (Nasal Preparation)",
+    "strength": "0.03%",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14844,
+    "name": "Oxrin",
+    "ingredient": "Oxymetazoline Hydrochloride (Nasal Preparation)",
+    "strength": "0.05%",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14845,
+    "name": "Oxpro",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "United Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 14846,
+    "name": "Oxpro",
+    "ingredient": "Ciprofloxacin",
+    "strength": "250 mg",
+    "manufacturer": "United Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 14847,
+    "name": "Oxofyline",
+    "ingredient": "Doxophylline",
+    "strength": "400 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 14848,
+    "name": "Oxofyline",
+    "ingredient": "Doxophylline",
+    "strength": "200 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 14849,
+    "name": "Oxizol",
+    "ingredient": "Oxiconazole Nitrate",
+    "strength": "1%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14850,
+    "name": "Oxizol",
+    "ingredient": "Oxiconazole Nitrate",
+    "strength": "1%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14851,
+    "name": "Oxivit",
+    "ingredient": "Betacarotene + Vitamin C + Vitamin E",
+    "strength": "6 mg+200 mg+50 mg",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 3.75
+  },
+  {
+    "id": 14852,
+    "name": "Oxitab",
+    "ingredient": "Betacarotene + Vitamin C + Vitamin E",
+    "strength": "6 mg+200 mg+50 mg",
+    "manufacturer": "MST Pharma",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 14853,
+    "name": "Oxynex",
+    "ingredient": "Oxymetazoline Hydrochloride (Nasal Preparation)",
+    "strength": "0.05%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14854,
+    "name": "Oxymet",
+    "ingredient": "Oxymetazoline Hydrochloride (Nasal Preparation)",
+    "strength": "0.03%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14855,
+    "name": "Oxymet",
+    "ingredient": "Oxymetazoline Hydrochloride (Nasal Preparation)",
+    "strength": "0.05%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14856,
+    "name": "Oxyfer",
+    "ingredient": "Ferric Carboxymaltose",
+    "strength": "1 gm/20 ml",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14857,
+    "name": "Oxyfer",
+    "ingredient": "Ferric Carboxymaltose",
+    "strength": "750 mg/15 ml",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14858,
+    "name": "Oxyfer",
+    "ingredient": "Ferric Carboxymaltose",
+    "strength": "500 mg/10 ml",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14859,
+    "name": "OxyFast",
+    "ingredient": "Oxymetazoline Hydrochloride (Nasal Preparation)",
+    "strength": "0.05%",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14860,
+    "name": "Oxiquin",
+    "ingredient": "Hydroxychloroquine Sulphate",
+    "strength": "400 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 23.0
+  },
+  {
+    "id": 14861,
+    "name": "Oxiquin",
+    "ingredient": "Hydroxychloroquine Sulphate",
+    "strength": "200 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 14862,
+    "name": "Oxiplat",
+    "ingredient": "Oxaliplatin",
+    "strength": "5 mg/ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14863,
+    "name": "Oxipin",
+    "ingredient": "Oxcarbazepine",
+    "strength": "300 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 13.0
+  },
+  {
+    "id": 14864,
+    "name": "Oxima Plus",
+    "ingredient": "Indacaterol + Glycopyrronium",
+    "strength": "110 mcg+50 mcg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 14865,
+    "name": "Oxima",
+    "ingredient": "Indacaterol Maleate",
+    "strength": "75 mcg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 14866,
+    "name": "Oxima",
+    "ingredient": "Indacaterol Maleate",
+    "strength": "300 mcg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 65.0
+  },
+  {
+    "id": 14877,
+    "name": "Ozole",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Peoples Pharma Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 14878,
+    "name": "Ozink-B",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14879,
+    "name": "Ozink",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14880,
+    "name": "Ozil",
+    "ingredient": "Olanzapine",
+    "strength": "10 mg",
+    "manufacturer": "Goodman Pharmaceuticals Ltd.",
+    "unitPrice": 4.5
+  },
+  {
+    "id": 14881,
+    "name": "Ozil",
+    "ingredient": "Olanzapine",
+    "strength": "5 mg",
+    "manufacturer": "Goodman Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 14882,
+    "name": "Oxyzolin",
+    "ingredient": "Oxymetazoline Hydrochloride (Nasal Preparation)",
+    "strength": "0.05%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14891,
+    "name": "Oxyzolin",
+    "ingredient": "Oxymetazoline Hydrochloride (Nasal Preparation)",
+    "strength": "0.03%",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14892,
+    "name": "Oxyton DS",
+    "ingredient": "Oxytocin",
+    "strength": "10 IU/ml",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14893,
+    "name": "Oxyton",
+    "ingredient": "Oxytocin",
+    "strength": "5 IU/ml",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14894,
+    "name": "Oxytetracycline",
+    "ingredient": "Oxytetracycline",
+    "strength": "250 mg",
+    "manufacturer": "Reliance Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 14895,
+    "name": "Oxynex",
+    "ingredient": "Oxymetazoline Hydrochloride (Nasal Preparation)",
+    "strength": "0.05%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 14896,
+    "name": "Oxynex",
+    "ingredient": "Oxymetazoline Hydrochloride (Nasal Preparation)",
+    "strength": "0.03%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  }
+]

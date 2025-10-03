@@ -1,0 +1,498 @@
+[
+  {
+    "id": 287,
+    "name": "Qarhin",
+    "ingredient": "Licorice + Yellow Silk Cotton + Mastic tree",
+    "strength": NaN,
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 288,
+    "name": "Q10",
+    "ingredient": "Coenzyme Q10 [Ubidecarenone]",
+    "strength": "60 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 15.04
+  },
+  {
+    "id": 289,
+    "name": "Q10",
+    "ingredient": "Coenzyme Q10 [Ubidecarenone]",
+    "strength": "30 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 16247,
+    "name": "Q Ben DS",
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 16263,
+    "name": "Q-Fit XR",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "50 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 16264,
+    "name": "Q-Fit",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "100 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 16265,
+    "name": "Q-Fit",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "25 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 16277,
+    "name": "Quetinil",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "25 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 3.54
+  },
+  {
+    "id": 16278,
+    "name": "Queta XR",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "200 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 16279,
+    "name": "Queta XR",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "50 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 16280,
+    "name": "Queta",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "100 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 16281,
+    "name": "Queta",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "25 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 16282,
+    "name": "Queptam",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "100 mg",
+    "manufacturer": "Genvio Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 16283,
+    "name": "Queptam",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "25 mg",
+    "manufacturer": "Genvio Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 16284,
+    "name": "Qrip",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 4.01
+  },
+  {
+    "id": 16285,
+    "name": "Qpine",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "200 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 18.05
+  },
+  {
+    "id": 16286,
+    "name": "Qpine",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "100 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 10.07
+  },
+  {
+    "id": 16287,
+    "name": "Qpine",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "25 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 3.02
+  },
+  {
+    "id": 16288,
+    "name": "QNOL",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Decent Pharma Laboratories Ltd.",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 16289,
+    "name": "Qmax",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "100 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 16290,
+    "name": "Qmax",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "25 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 16291,
+    "name": "Qcin",
+    "ingredient": "Clindamycin",
+    "strength": "300 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 16292,
+    "name": "Qcin",
+    "ingredient": "Clindamycin",
+    "strength": "150 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 16293,
+    "name": "Quiet XR",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "300 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 16294,
+    "name": "Quiet XR",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "200 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 16295,
+    "name": "Quiet XR",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "50 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 16296,
+    "name": "Quiet",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "100 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 16297,
+    "name": "Quiet",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "25 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 16298,
+    "name": "Quidex",
+    "ingredient": "Ciprofloxacin + Dexamethasone",
+    "strength": "0.3%+0.1%",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 16299,
+    "name": "Quetinil",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "100 mg",
+    "manufacturer": "Innovative Pharma (Albion)",
+    "unitPrice": 11.92
+  },
+  {
+    "id": 16300,
+    "name": "Qcet XR",
+    "ingredient": "Paracetamol",
+    "strength": "665 mg",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 1.51
+  },
+  {
+    "id": 16301,
+    "name": "Qcet Cafe",
+    "ingredient": "Paracetamol + Caffeine",
+    "strength": "500 mg+65 mg",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 2.51
+  },
+  {
+    "id": 16302,
+    "name": "Qcet",
+    "ingredient": "Paracetamol",
+    "strength": "80 mg/ml",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 16303,
+    "name": "Qcet",
+    "ingredient": "Paracetamol",
+    "strength": "120 mg/5 ml",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 16304,
+    "name": "Qcet",
+    "ingredient": "Paracetamol",
+    "strength": "120 mg/5 ml",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 16305,
+    "name": "Qcet",
+    "ingredient": "Paracetamol",
+    "strength": "500 mg",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.8
+  },
+  {
+    "id": 16306,
+    "name": "Q-Rash",
+    "ingredient": "Zinc Oxide",
+    "strength": "40%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 16311,
+    "name": "Qutipin SR",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "50 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 16312,
+    "name": "Qutipin SR",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "300 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 16313,
+    "name": "Qutipin SR",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "200 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 16314,
+    "name": "Qutipin",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "100 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 10.09
+  },
+  {
+    "id": 16315,
+    "name": "Qutipin",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "25 mg",
+    "manufacturer": "Sun Pharmaceutical Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 16316,
+    "name": "Qutap",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "100 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 16317,
+    "name": "Qutap",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "25 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 16318,
+    "name": "Qutanex",
+    "ingredient": "Quetiapine Fumarate",
+    "strength": "25 mg",
+    "manufacturer": "Goodman Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 16319,
+    "name": "Quixin",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 15.1
+  },
+  {
+    "id": 16320,
+    "name": "Quiva",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 13.0
+  },
+  {
+    "id": 16321,
+    "name": "Quintor",
+    "ingredient": "Ciprofloxacin",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 16322,
+    "name": "Quintor",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 16324,
+    "name": "Quinox DS",
+    "ingredient": "Ciprofloxacin",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 16325,
+    "name": "Quinox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "200 mg/100 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 16326,
+    "name": "Quinox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "750 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 16327,
+    "name": "Quinox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 16328,
+    "name": "Quinox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "250 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 8.5
+  },
+  {
+    "id": 16329,
+    "name": "Quinolex",
+    "ingredient": "Chloroquine Phosphate",
+    "strength": "80 mg/5 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 16330,
+    "name": "Quinolex",
+    "ingredient": "Chloroquine Phosphate",
+    "strength": "250 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 1.2
+  },
+  {
+    "id": 16331,
+    "name": "Quinoflox",
+    "ingredient": "Sparfloxacin",
+    "strength": "200 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 16332,
+    "name": "Quinocin",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Veritas Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 16333,
+    "name": "Quinobid",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 16.05
+  },
+  {
+    "id": 16334,
+    "name": "Quinivir",
+    "ingredient": "Hydroxychloroquine Sulphate",
+    "strength": "200 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 16335,
+    "name": "Quin",
+    "ingredient": "Quinine Sulfate",
+    "strength": "300 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 3.47
+  },
+  {
+    "id": 16336,
+    "name": "Quilev",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 15.0
+  }
+]

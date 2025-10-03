@@ -16,8 +16,6 @@
             document.documentElement.classList.remove('dark');
         }
     </script>
-    <!-- The new local database file is loaded here -->
-    <script src="medicines.js"></script>
     <style>
         body { font-family: 'Inter', sans-serif; }
         input[type="search"]::-webkit-search-cancel-button { -webkit-appearance:none; }
@@ -34,7 +32,7 @@
         <header class="text-center mb-8 relative">
             <h1 class="text-3xl md:text-4xl font-bold text-teal-600 dark:text-teal-400">Medicine Pricelist Generator</h1>
             <p class="text-gray-600 dark:text-gray-400 mt-2">Search for medicines, add them to your list, and generate a receipt.</p>
-            <p class="text-xs text-gray-500 dark:text-gray-500 mt-1">Data sourced locally, Thus Limitation is huge. Devs are trying to find a reliable solution.</p>
+            <p class="text-xs text-gray-500 dark:text-gray-500 mt-1">Data sourced from the Assorted Medicine Dataset of Bangladesh.</p>
             <div class="absolute top-0 right-0">
                 <button id="theme-toggle" class="p-2 rounded-full text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none">
                     <svg id="theme-toggle-dark-icon" class="w-6 h-6 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
@@ -85,7 +83,7 @@
 
     <footer class="text-center py-4 mt-8 border-t border-gray-200 dark:border-gray-700">
         <p class="text-sm text-gray-500 dark:text-gray-400">
-            Credit: Xed Tech. | Ahmed Shabbib
+            Credit: Ahmed Shahriar Sakib | Ahmed Shabbib | Xed Tech.
         </p>
     </footer>
 
@@ -143,9 +141,10 @@
         const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
 
         let prescription = [];
-        let searchResults = [];
+        let allMedicinesFromSearch = []; // This will hold the medicines from the fetched JSON file
         let searchTimeout;
 
+        // --- THEME TOGGLE LOGIC ---
         function updateThemeIcon() {
             if (document.documentElement.classList.contains('dark')) {
                 themeToggleLightIcon.classList.remove('hidden');
@@ -161,13 +160,16 @@
             updateThemeIcon();
         });
 
+        // --- RENDERING AND LIST MANAGEMENT ---
         function renderMedicines(medicines) {
             medicineListContainer.innerHTML = '';
             searchPrompt.classList.add('hidden');
             noResultsEl.classList.add('hidden');
-            if (medicines.length === 0) {
-                noResultsEl.classList.remove('hidden');
+
+            if (searchBox.value.trim().length > 0 && medicines.length === 0) {
+                 noResultsEl.classList.remove('hidden');
             }
+
             medicines.forEach(med => {
                 const isAdded = prescription.some(item => item.id === med.id);
                 const card = document.createElement('div');
@@ -175,9 +177,9 @@
                 card.innerHTML = `
                     <div>
                         <h3 class="font-bold text-lg">${med.name}</h3>
-                        <p class="text-sm text-gray-600 dark:text-gray-400">${med.ingredient}</p>
+                        <p class="text-sm text-gray-600 dark:text-gray-400">${med.ingredient || 'N/A'}</p>
                         <div class="mt-2 text-sm">
-                            <p>Price (unit): <strong>৳${med.unitPrice.toFixed(2)}</strong></p>
+                            <p>Price (unit): <strong>৳${med.unitPrice ? med.unitPrice.toFixed(2) : '0.00'}</strong></p>
                         </div>
                     </div>
                     <div class="mt-4">
@@ -193,14 +195,16 @@
         
         function addMedicineToPrescription(medId) {
             if (prescription.some(item => item.id === medId)) return;
-            const medToAdd = searchResults.find(m => m.id === medId);
+            const medToAdd = allMedicinesFromSearch.find(m => m.id === medId);
             if (medToAdd) {
                 prescription.push({ ...medToAdd, units: 1, days: 1 });
                 updatePrescriptionList();
-                renderMedicines(searchResults);
+                const searchTerm = searchBox.value.trim().toLowerCase();
+                const filteredMeds = allMedicinesFromSearch.filter(med => med.name.toLowerCase().includes(searchTerm));
+                renderMedicines(filteredMeds);
             }
         }
-
+        
         function updatePrescriptionList() {
             if (prescription.length === 0) {
                 prescriptionListContainer.innerHTML = '<p class="text-gray-500 dark:text-gray-400 text-center">Your selected medicines will appear here.</p>';
@@ -209,7 +213,7 @@
             } else {
                 prescriptionListContainer.innerHTML = '';
                 prescription.forEach((item, index) => {
-                    const itemTotal = item.unitPrice * item.units * item.days;
+                    const itemTotal = (item.unitPrice || 0) * item.units * item.days;
                     const div = document.createElement('div');
                     div.className = 'border-b border-gray-200 dark:border-gray-700 py-2 first:pt-0 last:border-b-0';
                     div.innerHTML = `
@@ -234,7 +238,7 @@
         }
         
         function updateTotals() {
-            let subtotal = prescription.reduce((acc, item) => acc + (item.unitPrice * item.units * item.days), 0);
+            let subtotal = prescription.reduce((acc, item) => acc + ((item.unitPrice || 0) * item.units * item.days), 0);
             const commissionPercent = parseFloat(commissionInput.value) || 0;
             const commissionDeduction = (subtotal * commissionPercent) / 100;
             const total = subtotal - commissionDeduction;
@@ -243,42 +247,55 @@
             totalPriceEl.textContent = `৳${total.toFixed(2)}`;
         }
 
+        // --- NEW SEARCH LOGIC ---
+        let currentLetter = '';
+
         searchBox.addEventListener('input', () => {
             clearTimeout(searchTimeout);
-            const searchTerm = searchBox.value.trim();
-            if (searchTerm.length < 2) { 
-                searchResults = [];
+            const searchTerm = searchBox.value.trim().toLowerCase();
+
+            if (searchTerm.length === 0) {
+                allMedicinesFromSearch = [];
                 medicineListContainer.innerHTML = '';
-                noResultsEl.classList.add('hidden');
                 searchPrompt.classList.remove('hidden');
+                noResultsEl.classList.add('hidden');
                 return;
             }
-            loader.classList.remove('hidden');
-            noResultsEl.classList.add('hidden');
-            searchPrompt.classList.add('hidden');
-            medicineListContainer.innerHTML = '';
             
-            // --- THIS IS THE FIX ---
-            // The fetch call is replaced with a local search on the MEDICINE_DATA array.
-            searchTimeout = setTimeout(() => {
-                try {
-                    // Filter the local database instead of making a web request
-                    const filteredMedicines = MEDICINE_DATA.filter(med => 
-                        med.name.toLowerCase().includes(searchTerm.toLowerCase()) || 
-                        med.ingredient.toLowerCase().includes(searchTerm.toLowerCase())
-                    );
-                    searchResults = filteredMedicines;
-                    renderMedicines(searchResults);
-                } catch (error) {
-                    console.error("Failed to search medicines:", error);
-                    noResultsEl.innerHTML = `<p class="text-red-500">Error: Could not search local data.</p>`;
-                    noResultsEl.classList.remove('hidden');
-                } finally {
-                    loader.classList.add('hidden');
+            searchTimeout = setTimeout(async () => {
+                const firstLetter = searchTerm[0];
+
+                if (firstLetter && firstLetter !== currentLetter) {
+                    currentLetter = firstLetter;
+                    loader.classList.remove('hidden');
+                    noResultsEl.classList.add('hidden');
+                    searchPrompt.classList.add('hidden');
+                    medicineListContainer.innerHTML = '';
+                    
+                    try {
+                        const response = await fetch(`./data/processed/${firstLetter}.json`);
+                        if (!response.ok) {
+                           throw new Error(`Data for '${firstLetter.toUpperCase()}' not found.`);
+                        }
+                        allMedicinesFromSearch = await response.json();
+                    } catch (error) {
+                        console.error("Failed to fetch medicine data:", error);
+                        allMedicinesFromSearch = [];
+                        noResultsEl.innerHTML = `<p class="text-red-500">Could not load data. Please try a different search.</p>`;
+                    } finally {
+                        loader.classList.add('hidden');
+                    }
                 }
-            }, 300); // Shorter delay for faster local search
+                
+                const filteredMeds = allMedicinesFromSearch.filter(med => 
+                    med.name.toLowerCase().includes(searchTerm)
+                );
+                renderMedicines(filteredMeds);
+
+            }, 300); 
         });
 
+        // --- EVENT LISTENERS AND MODAL LOGIC ---
         prescriptionListContainer.addEventListener('change', (e) => {
             const index = e.target.dataset.index;
             if (index === undefined) return;
@@ -292,7 +309,11 @@
                 const idToRemove = parseInt(e.target.dataset.id);
                 prescription = prescription.filter(item => item.id !== idToRemove);
                 updatePrescriptionList();
-                renderMedicines(searchResults);
+                const searchTerm = searchBox.value.trim().toLowerCase();
+                if(searchTerm) {
+                    const filteredMeds = allMedicinesFromSearch.filter(med => med.name.toLowerCase().includes(searchTerm));
+                    renderMedicines(filteredMeds);
+                }
             }
         });
 
@@ -303,7 +324,11 @@
                 prescription = [];
                 commissionInput.value = 0;
                 updatePrescriptionList();
-                renderMedicines(searchResults);
+                 const searchTerm = searchBox.value.trim().toLowerCase();
+                 if(searchTerm) {
+                    const filteredMeds = allMedicinesFromSearch.filter(med => med.name.toLowerCase().includes(searchTerm));
+                    renderMedicines(filteredMeds);
+                 }
             });
         });
 
@@ -323,19 +348,20 @@
         }
 
         generateReceiptBtn.addEventListener('click', () => {
-            document.getElementById('receipt-items').innerHTML = `<table class="w-full text-sm"><thead><tr class="border-b"><th class="text-left py-1">Item</th><th class="text-center py-1">Qty</th><th class="text-center py-1">Days</th><th class="text-right py-1">Total</th></tr></thead><tbody>${prescription.map(item => `<tr><td class="py-1">${item.name}</td><td class="text-center py-1">${item.units}</td><td class="text-center py-1">${item.days}</td><td class="text-right py-1">৳${(item.unitPrice * item.units * item.days).toFixed(2)}</td></tr>`).join('')}</tbody></table>`;
+            document.getElementById('receipt-items').innerHTML = `<table class="w-full text-sm"><thead><tr class="border-b"><th class="text-left py-1">Item</th><th class="text-center py-1">Qty</th><th class="text-center py-1">Days</th><th class="text-right py-1">Total</th></tr></thead><tbody>${prescription.map(item => `<tr><td class="py-1">${item.name}</td><td class="text-center py-1">${item.units}</td><td class="text-center py-1">${item.days}</td><td class="text-right py-1">৳${((item.unitPrice || 0) * item.units * item.days).toFixed(2)}</td></tr>`).join('')}</tbody></table>`;
             document.getElementById('receipt-date').textContent = new Date().toLocaleDateString();
             document.getElementById('receipt-subtotal').textContent = subtotalEl.textContent;
             document.getElementById('receipt-commission-percent').textContent = commissionInput.value;
             document.getElementById('receipt-commission-deduction').textContent = commissionDeductionEl.textContent;
             document.getElementById('receipt-total').textContent = totalPriceEl.textContent;
             receiptModal.classList.remove('hidden');
-});
+        });
 
         closeReceiptBtn.addEventListener('click', () => receiptModal.classList.add('hidden'));
         printReceiptBtn.addEventListener('click', () => window.print());
 
         updateThemeIcon();
+        updatePrescriptionList(); // Initial call to set button states
     });
     </script>
 </body>

@@ -1,0 +1,34 @@
+[
+  {
+    "id": 336,
+    "name": "Yorex",
+    "ingredient": "Yohimbine Hydrochloride",
+    "strength": "5.4 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 337,
+    "name": "Yohim",
+    "ingredient": "Yohimbine Hydrochloride",
+    "strength": "5.4 mg",
+    "manufacturer": "Radiant Nutraceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 21341,
+    "name": "Yogra",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "100 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 21342,
+    "name": "Yogra",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "50 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 30.0
+  }
+]

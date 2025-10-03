@@ -1,0 +1,2962 @@
+[
+  {
+    "id": 20927,
+    "name": "X Dol",
+    "ingredient": "Etoricoxib",
+    "strength": "120 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 14.04
+  },
+  {
+    "id": 20928,
+    "name": "X Dol",
+    "ingredient": "Etoricoxib",
+    "strength": "90 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 12.04
+  },
+  {
+    "id": 20929,
+    "name": "X Dol",
+    "ingredient": "Etoricoxib",
+    "strength": "60 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 20943,
+    "name": "X-Cold",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "15 mg/5 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20944,
+    "name": "X-Cite",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "100 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 50.15
+  },
+  {
+    "id": 20945,
+    "name": "X-Cite",
+    "ingredient": "Sildenafil Citrate",
+    "strength": "50 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 30.09
+  },
+  {
+    "id": 20957,
+    "name": "Xanax",
+    "ingredient": "Alprazolam",
+    "strength": "0.5 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 2.51
+  },
+  {
+    "id": 20958,
+    "name": "Xanax",
+    "ingredient": "Alprazolam",
+    "strength": "0.25 mg",
+    "manufacturer": "Navana Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 20959,
+    "name": "Xamic",
+    "ingredient": "Tranexamic Acid",
+    "strength": "500 mg/5 ml",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20960,
+    "name": "Xamic",
+    "ingredient": "Tranexamic Acid",
+    "strength": "500 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 20961,
+    "name": "Xaloplat",
+    "ingredient": "Oxaliplatin",
+    "strength": "5 mg/ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20962,
+    "name": "Xalcort",
+    "ingredient": "Deflazacort",
+    "strength": "30 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 32.0
+  },
+  {
+    "id": 20963,
+    "name": "Xalcort",
+    "ingredient": "Deflazacort",
+    "strength": "24 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 20964,
+    "name": "Xalcort",
+    "ingredient": "Deflazacort",
+    "strength": "6 mg/5 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20965,
+    "name": "Xalcort",
+    "ingredient": "Deflazacort",
+    "strength": "6 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 8.02
+  },
+  {
+    "id": 20966,
+    "name": "Xalatan",
+    "ingredient": "Latanoprost",
+    "strength": "0.01%",
+    "manufacturer": "Pfizer",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20967,
+    "name": "Xalaprost",
+    "ingredient": "Latanoprost",
+    "strength": "0.01%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20968,
+    "name": "Xalanol",
+    "ingredient": "Latanoprost + Timolol",
+    "strength": "0.005%+0.5%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20969,
+    "name": "Xalacom",
+    "ingredient": "Latanoprost + Timolol",
+    "strength": "0.005%+0.5%",
+    "manufacturer": "Pfizer",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20970,
+    "name": "Xablin",
+    "ingredient": "Pregabalin",
+    "strength": "50 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 20971,
+    "name": "Xablin",
+    "ingredient": "Pregabalin",
+    "strength": "75 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 17.15
+  },
+  {
+    "id": 20972,
+    "name": "Xa Fast",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Desh Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 20973,
+    "name": "Xanra",
+    "ingredient": "Dexlansoprazole",
+    "strength": "60 mg",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 20974,
+    "name": "Xanra",
+    "ingredient": "Dexlansoprazole",
+    "strength": "30 mg",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 20975,
+    "name": "Xanita",
+    "ingredient": "Nitazoxanide",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20976,
+    "name": "Xanita",
+    "ingredient": "Nitazoxanide",
+    "strength": "500 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 10.04
+  },
+  {
+    "id": 20977,
+    "name": "Xanide",
+    "ingredient": "Nitazoxanide",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20978,
+    "name": "Xanide",
+    "ingredient": "Nitazoxanide",
+    "strength": "500 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 20979,
+    "name": "Xanbac",
+    "ingredient": "Baclofen",
+    "strength": "10 mg",
+    "manufacturer": "MST Pharma",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20980,
+    "name": "X-Pectoran",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "8 mg",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 2.01
+  },
+  {
+    "id": 20981,
+    "name": "X-Pectoran",
+    "ingredient": "Bromhexine Hydrochloride",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20982,
+    "name": "X-Jelly",
+    "ingredient": "Hydroxyethyl Cellulose + Glycerin",
+    "strength": "(1 gm + 1.3 gm)/50 gm",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20983,
+    "name": "X-Din",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "30 mg/5 ml",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20984,
+    "name": "X-Din",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "180 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 20985,
+    "name": "X-Din",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "120 mg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 20986,
+    "name": "X-Cold",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "6 mg/ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20987,
+    "name": "Xcel Max",
+    "ingredient": "Paracetamol\u00a0+\u00a0Tramadol\u00a0Hydrochloride",
+    "strength": "325 mg+37.5 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 8.02
+  },
+  {
+    "id": 20988,
+    "name": "Xcel ER",
+    "ingredient": "Paracetamol",
+    "strength": "665 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 20989,
+    "name": "Xcel",
+    "ingredient": "Paracetamol",
+    "strength": "500 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 20990,
+    "name": "Xcel",
+    "ingredient": "Paracetamol",
+    "strength": "125 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 20991,
+    "name": "Xcel",
+    "ingredient": "Paracetamol",
+    "strength": "250 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 20992,
+    "name": "Xcel",
+    "ingredient": "Paracetamol",
+    "strength": "80 mg/ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20993,
+    "name": "Xcel",
+    "ingredient": "Paracetamol",
+    "strength": "120 mg/5 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20994,
+    "name": "Xcel",
+    "ingredient": "Paracetamol",
+    "strength": "120 mg/5 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20995,
+    "name": "Xcel",
+    "ingredient": "Paracetamol",
+    "strength": "500 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.8
+  },
+  {
+    "id": 20996,
+    "name": "Xbac",
+    "ingredient": "Ciprofloxacin",
+    "strength": "200 mg/100 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20997,
+    "name": "Xbac",
+    "ingredient": "Ciprofloxacin",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 20998,
+    "name": "Xbac",
+    "ingredient": "Ciprofloxacin",
+    "strength": "750 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 18.11
+  },
+  {
+    "id": 20999,
+    "name": "Xbac",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 14.09
+  },
+  {
+    "id": 21000,
+    "name": "Xarelta",
+    "ingredient": "Rivaroxaban",
+    "strength": "20 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 21001,
+    "name": "Xarelta",
+    "ingredient": "Rivaroxaban",
+    "strength": "15 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 21002,
+    "name": "Xarelta",
+    "ingredient": "Rivaroxaban",
+    "strength": "10 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 21003,
+    "name": "Xderm N",
+    "ingredient": "Clobetasol Propionate + Neomycin Sulphate + Nystatin",
+    "strength": "(0.5 mg+5 mg+1 Lac IU)/gm",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21004,
+    "name": "Xderm N",
+    "ingredient": "Clobetasol Propionate + Neomycin Sulphate + Nystatin",
+    "strength": "(0.5 mg+5 mg+1 Lac IU)/gm",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21005,
+    "name": "Xderm",
+    "ingredient": "Clobetasol Propionate (Topical Preparation)",
+    "strength": "0.05%",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21006,
+    "name": "Xderm",
+    "ingredient": "Clobetasol Propionate (Topical Preparation)",
+    "strength": "0.05%",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21007,
+    "name": "Xclor",
+    "ingredient": "Cefaclor Monohydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21008,
+    "name": "Xcid",
+    "ingredient": "Calcium Carbonate",
+    "strength": "1000 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 2.01
+  },
+  {
+    "id": 21009,
+    "name": "Xcel Plus",
+    "ingredient": "Paracetamol + Caffeine",
+    "strength": "500 mg+65 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 2.35
+  },
+  {
+    "id": 21010,
+    "name": "Xarelta",
+    "ingredient": "Rivaroxaban",
+    "strength": "2.5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 21011,
+    "name": "Xardin",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 1.51
+  },
+  {
+    "id": 21012,
+    "name": "Xanuric",
+    "ingredient": "Febuxostat",
+    "strength": "120 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 34.0
+  },
+  {
+    "id": 21013,
+    "name": "Xanuric",
+    "ingredient": "Febuxostat",
+    "strength": "80 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 21014,
+    "name": "Xanuric",
+    "ingredient": "Febuxostat",
+    "strength": "40 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 21015,
+    "name": "Xantid",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "50 mg/2 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21016,
+    "name": "Xantid",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 2.51
+  },
+  {
+    "id": 21017,
+    "name": "Xeloda",
+    "ingredient": "Capecitabine",
+    "strength": "500 mg",
+    "manufacturer": "Roche Bangladesh Ltd.",
+    "unitPrice": 155.0
+  },
+  {
+    "id": 21018,
+    "name": "Xelocin",
+    "ingredient": "Capecitabine",
+    "strength": "500 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 150.0
+  },
+  {
+    "id": 21019,
+    "name": "Xelobine",
+    "ingredient": "Capecitabine",
+    "strength": "500 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 150.0
+  },
+  {
+    "id": 21020,
+    "name": "Xelnib XR",
+    "ingredient": "Tofacitinib",
+    "strength": "11 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 80.0
+  },
+  {
+    "id": 21021,
+    "name": "Xelnib",
+    "ingredient": "Tofacitinib",
+    "strength": "5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 48.0
+  },
+  {
+    "id": 21022,
+    "name": "Xelmet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 21023,
+    "name": "Xelmet",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 6.5
+  },
+  {
+    "id": 21024,
+    "name": "Xelix SR",
+    "ingredient": "Indapamide",
+    "strength": "1.5 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 21025,
+    "name": "Xelitor",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 18.05
+  },
+  {
+    "id": 21026,
+    "name": "Xelitor",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 21027,
+    "name": "Xelevo",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 21028,
+    "name": "Xeldrin",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21029,
+    "name": "Xeldrin",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 8.5
+  },
+  {
+    "id": 21030,
+    "name": "Xeldrin",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 21031,
+    "name": "Xeldrin",
+    "ingredient": "Omeprazole",
+    "strength": "10 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 2.02
+  },
+  {
+    "id": 21032,
+    "name": "Xelcoral-DX",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "600 mg+400 IU",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 21033,
+    "name": "Xelotan",
+    "ingredient": "Losartan Potassium",
+    "strength": "50 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 21034,
+    "name": "Xelosil",
+    "ingredient": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate",
+    "strength": "(500 mg+213 mg+325 mg)/10 ml",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21035,
+    "name": "Xelopes",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21036,
+    "name": "Xelopes",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 7.02
+  },
+  {
+    "id": 21037,
+    "name": "Xelopes",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 21038,
+    "name": "Xelcoral-D",
+    "ingredient": "Calcium Carbonate [Coral source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "One Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21039,
+    "name": "Xelcom",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "50 mg",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 21040,
+    "name": "Xelcom",
+    "ingredient": "Tiemonium Methylsulphate",
+    "strength": "5 mg/2 ml",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21041,
+    "name": "Xelcard",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "10 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 6.5
+  },
+  {
+    "id": 21042,
+    "name": "Xelcard",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "5 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 21043,
+    "name": "Xefer",
+    "ingredient": "Ferric Carboxymaltose",
+    "strength": "1 gm/20 ml",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21044,
+    "name": "Xefer",
+    "ingredient": "Ferric Carboxymaltose",
+    "strength": "100 mg/2 ml",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21045,
+    "name": "Xefer",
+    "ingredient": "Ferric Carboxymaltose",
+    "strength": "500 mg/10 ml",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21046,
+    "name": "Xderm S",
+    "ingredient": "Clobetasol Propionate + Salicylic Acid",
+    "strength": "0.05%+3%",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21047,
+    "name": "Xenim",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "1 gm/vial",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21048,
+    "name": "Xenim",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "500 mg/vial",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21049,
+    "name": "Xenapro Plus",
+    "ingredient": "Naproxen Sodium + Esomeprazole Magnesium",
+    "strength": "375 mg+20 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 21050,
+    "name": "Xenapro Plus",
+    "ingredient": "Naproxen Sodium + Esomeprazole Magnesium",
+    "strength": "500 mg+20 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21051,
+    "name": "Xenapro",
+    "ingredient": "Naproxen Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 21052,
+    "name": "Xemocid Gold",
+    "ingredient": "Amino Acid + Glucose + Electrolytes",
+    "strength": "7%+10%",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21053,
+    "name": "Xemocid",
+    "ingredient": "Amino Acid + D-Sorbitol + Electrolytes",
+    "strength": "5%",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21054,
+    "name": "Xemimax",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "1 gm/vial",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21055,
+    "name": "Xemimax",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "500 mg/vial",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21056,
+    "name": "Xemi",
+    "ingredient": "Gemifloxacin",
+    "strength": "320 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 50.15
+  },
+  {
+    "id": 21057,
+    "name": "Xelpro MUPS",
+    "ingredient": "Esomeprazole (MUPS tablet)",
+    "strength": "20 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21058,
+    "name": "Xelpro",
+    "ingredient": "Esomeprazole",
+    "strength": "40 mg/vial",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21059,
+    "name": "Xelpro",
+    "ingredient": "Esomeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 21060,
+    "name": "Xelpro",
+    "ingredient": "Esomeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 21061,
+    "name": "Xelpro",
+    "ingredient": "Esomeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 21062,
+    "name": "Xelpro",
+    "ingredient": "Esomeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 21063,
+    "name": "Xenogrow",
+    "ingredient": "Minoxidil",
+    "strength": "5%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21064,
+    "name": "Xenogrow",
+    "ingredient": "Minoxidil",
+    "strength": "2%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21065,
+    "name": "Xenofer",
+    "ingredient": "Iron Sucrose Injection [Elemental Iron]",
+    "strength": "50 mg/2.5 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21066,
+    "name": "Xenofer",
+    "ingredient": "Iron Sucrose Injection [Elemental Iron]",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21067,
+    "name": "Xenoderm",
+    "ingredient": "Clobetasol Propionate + Neomycin Sulphate + Nystatin",
+    "strength": "(0.5 mg+5 mg+1 Lac IU)/gm",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21068,
+    "name": "Xenoderm",
+    "ingredient": "Clobetasol Propionate + Neomycin Sulphate + Nystatin",
+    "strength": "(0.5 mg+5 mg+1 Lac IU)/gm",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21069,
+    "name": "Xenocort",
+    "ingredient": "Clobetasol Propionate (Topical Preparation)",
+    "strength": "0.05%",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21070,
+    "name": "Xenocort",
+    "ingredient": "Clobetasol Propionate (Topical Preparation)",
+    "strength": "0.05%",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21071,
+    "name": "Xenobese",
+    "ingredient": "Orlistat",
+    "strength": "120 mg",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 60.18
+  },
+  {
+    "id": 21072,
+    "name": "Xelpid",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "40 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 24.0
+  },
+  {
+    "id": 21073,
+    "name": "Xelpid",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 21074,
+    "name": "Xelpid",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21075,
+    "name": "Xelpac",
+    "ingredient": "Paclitaxel",
+    "strength": "6 mg/ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21076,
+    "name": "Xelotan Plus",
+    "ingredient": "Losartan Potassium + Hydrochlorothiazide",
+    "strength": "50 mg+12.5 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 21077,
+    "name": "Xeridon",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21078,
+    "name": "Xeridon",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 21079,
+    "name": "Xepodox",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "20 mg/ml",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21080,
+    "name": "Xepodox",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "40 mg/5 ml",
+    "manufacturer": "Rangs Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21081,
+    "name": "Xepadon",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/ml",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21082,
+    "name": "Xepadon",
+    "ingredient": "Domperidone Maleate",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21083,
+    "name": "Xepadon",
+    "ingredient": "Domperidone Maleate",
+    "strength": "10 mg",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 21084,
+    "name": "Xentoin",
+    "ingredient": "Phenytoin Sodium",
+    "strength": "100 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 4.01
+  },
+  {
+    "id": 21085,
+    "name": "Xenthol",
+    "ingredient": "Methyl Salicylate + Menthol",
+    "strength": "30%+8%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21086,
+    "name": "Xenovate",
+    "ingredient": "Clobetasol Propionate (Scalp Preparation)",
+    "strength": "0.05%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21087,
+    "name": "Xenovate",
+    "ingredient": "Clobetasol Propionate (Topical Preparation)",
+    "strength": "0.05%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21088,
+    "name": "Xenovate",
+    "ingredient": "Clobetasol Propionate (Topical Preparation)",
+    "strength": "0.05%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21089,
+    "name": "Xenosol",
+    "ingredient": "Sodium Chloride (Intravenous Solution)",
+    "strength": "0.90%",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21090,
+    "name": "Xenosal",
+    "ingredient": "Clobetasol Propionate + Salicylic Acid",
+    "strength": "0.05%+3%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21091,
+    "name": "Xenolev",
+    "ingredient": "Levofloxacin Hemihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Virgo Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 21092,
+    "name": "Xenole",
+    "ingredient": "Naproxen Sodium + Esomeprazole Magnesium",
+    "strength": "500 mg+20 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 13.0
+  },
+  {
+    "id": 21093,
+    "name": "Xetril",
+    "ingredient": "Clonazepam",
+    "strength": "0.5 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 21094,
+    "name": "Xerox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 15.05
+  },
+  {
+    "id": 21095,
+    "name": "Xerova",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "20 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 21096,
+    "name": "Xerova",
+    "ingredient": "Atorvastatin Calcium",
+    "strength": "10 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 21097,
+    "name": "XeroSoft",
+    "ingredient": "White Soft Paraffin + Liquid Paraffin",
+    "strength": "50%+50%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21098,
+    "name": "Xerosec",
+    "ingredient": "Omeprazole",
+    "strength": "40 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 8.02
+  },
+  {
+    "id": 21099,
+    "name": "Xerosec",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 21100,
+    "name": "Xerokof",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "15 mg/5 ml",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21101,
+    "name": "Xerocid",
+    "ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "strength": "(500 mg+100 mg)/5 ml",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21102,
+    "name": "Xerocid",
+    "ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "strength": "500 mg+100 mg",
+    "manufacturer": "Novelta Bestway Pharma Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 21103,
+    "name": "Xeriflam",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 21104,
+    "name": "Xerifen",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Peoples Pharma Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 21105,
+    "name": "Xenole",
+    "ingredient": "Naproxen Sodium + Esomeprazole Magnesium",
+    "strength": "375 mg+20 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 21106,
+    "name": "Xenolac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Marker Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21107,
+    "name": "Xidolac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21108,
+    "name": "Xidolac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg/ml",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21109,
+    "name": "Xidolac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21110,
+    "name": "Xido",
+    "ingredient": "Gliclazide",
+    "strength": "80 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 21111,
+    "name": "Xicotil",
+    "ingredient": "Tenoxicam",
+    "strength": "20 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 21112,
+    "name": "Xiclav",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "(125 mg+31.25 mg)/5 ml",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21113,
+    "name": "Xiclav",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "500 mg+125 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 21114,
+    "name": "Xiclav",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "250 mg+62.5 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 21115,
+    "name": "Xibrofen",
+    "ingredient": "Bromfenac Sodium",
+    "strength": "0.09%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21116,
+    "name": "Xibast",
+    "ingredient": "Ebastine",
+    "strength": "10 mg",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 21117,
+    "name": "Xiamin",
+    "ingredient": "Glucosamine Sulfate + Diacerein",
+    "strength": "750 mg+50 mg",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 21118,
+    "name": "Xflam",
+    "ingredient": "Dexibuprofen",
+    "strength": "400 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 5.03
+  },
+  {
+    "id": 21119,
+    "name": "Xfin",
+    "ingredient": "Terbinafine Hydrochloride",
+    "strength": "250 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 21120,
+    "name": "Xfin",
+    "ingredient": "Terbinafine Hydrochloride",
+    "strength": "1%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21121,
+    "name": "Xevlin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21122,
+    "name": "Xevlin",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 21123,
+    "name": "Ximeclav",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "500 mg+125 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 21124,
+    "name": "Ximeclav",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "250 mg+62.5 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 21125,
+    "name": "Ximeclav",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "(125 mg+31.25 mg)/5 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21126,
+    "name": "Xil",
+    "ingredient": "Pregabalin",
+    "strength": "25 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 21127,
+    "name": "Xil",
+    "ingredient": "Pregabalin",
+    "strength": "75 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 16.05
+  },
+  {
+    "id": 21128,
+    "name": "Xil",
+    "ingredient": "Pregabalin",
+    "strength": "50 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 12.04
+  },
+  {
+    "id": 21129,
+    "name": "Xifos",
+    "ingredient": "Ifosfamide",
+    "strength": "2 gm/vial",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21130,
+    "name": "Xifos",
+    "ingredient": "Ifosfamide",
+    "strength": "1 gm/vial",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21131,
+    "name": "Xifim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21132,
+    "name": "Xifim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 21133,
+    "name": "Xifamin",
+    "ingredient": "Rifaximin",
+    "strength": "200 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 21134,
+    "name": "Xidolac Meltab",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 21135,
+    "name": "Xevirol",
+    "ingredient": "Everolimus",
+    "strength": "5 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 1500.0
+  },
+  {
+    "id": 21136,
+    "name": "Xetril",
+    "ingredient": "Clonazepam",
+    "strength": "2 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21137,
+    "name": "Ximorox",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21138,
+    "name": "Ximorox",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 21139,
+    "name": "Ximorox",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 21140,
+    "name": "Ximoclav",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "500 mg+125 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 21141,
+    "name": "Ximoclav",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "250 mg+62.5 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 21142,
+    "name": "Ximocef",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "20 mg/ml",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21143,
+    "name": "Ximocef",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "40 mg/5 ml",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21144,
+    "name": "Ximocef",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "200 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 21145,
+    "name": "Ximetil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21146,
+    "name": "Ximetil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "1.5 gm/vial",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21147,
+    "name": "Ximetil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "750 mg/vial",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21148,
+    "name": "Ximetil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 21149,
+    "name": "Ximetil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 21150,
+    "name": "Ximeprox DS",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "80 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21151,
+    "name": "Ximeprox",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "20 mg/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21152,
+    "name": "Ximeprox",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "40 mg/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21153,
+    "name": "Xinc",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21154,
+    "name": "Xinc",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 2.75
+  },
+  {
+    "id": 21155,
+    "name": "Xinarox CV",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "500 mg+125 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 21156,
+    "name": "Xinarox CV",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "250 mg+62.5 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 21157,
+    "name": "Xinarox",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "1.5 gm/vial",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21158,
+    "name": "Xinarox",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "750 mg/vial",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21159,
+    "name": "Xinarox",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 45.14
+  },
+  {
+    "id": 21160,
+    "name": "Xinarox",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 25.08
+  },
+  {
+    "id": 21161,
+    "name": "Ximeprox",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "200 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 28.0
+  },
+  {
+    "id": 21162,
+    "name": "Ximeprox",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "100 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 17.0
+  },
+  {
+    "id": 21163,
+    "name": "Ximepime",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "2 gm/vial",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21164,
+    "name": "Ximepime",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "1 gm/vial",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21165,
+    "name": "Ximepime",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "500 mg/vial",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21166,
+    "name": "Ximeclav",
+    "ingredient": "Cefuroxime Axetil + Clavulanic Acid",
+    "strength": "125 mg+31.25 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 21167,
+    "name": "Xiroket",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Al-Madina Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 21168,
+    "name": "Xirofen",
+    "ingredient": "Bromfenac Sodium",
+    "strength": "0.09%",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21169,
+    "name": "Xirocip XR",
+    "ingredient": "Ciprofloxacin",
+    "strength": "1000 mg",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 21170,
+    "name": "Xirocip",
+    "ingredient": "Ciprofloxacin",
+    "strength": "200 mg/100 ml",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21171,
+    "name": "Xirocip",
+    "ingredient": "Ciprofloxacin",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21172,
+    "name": "Xirocip",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 14.04
+  },
+  {
+    "id": 21173,
+    "name": "Xiotic",
+    "ingredient": "Alprazolam",
+    "strength": "0.5 mg",
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 1.75
+  },
+  {
+    "id": 21174,
+    "name": "Xiopam",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 21175,
+    "name": "Xionil",
+    "ingredient": "Bromazepam",
+    "strength": "3 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 5.1
+  },
+  {
+    "id": 21176,
+    "name": "Xiomox",
+    "ingredient": "Moxifloxacin Hydrochloride (Tablet)",
+    "strength": "400 mg",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 40.0
+  },
+  {
+    "id": 21177,
+    "name": "Xioclon",
+    "ingredient": "Clonazepam",
+    "strength": "2 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 21178,
+    "name": "Xioclon",
+    "ingredient": "Clonazepam",
+    "strength": "1 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 21179,
+    "name": "Xioclon",
+    "ingredient": "Clonazepam",
+    "strength": "0.5 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 21180,
+    "name": "Xioclin",
+    "ingredient": "Clindamycin",
+    "strength": "300 mg",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 21181,
+    "name": "Xinoplex I",
+    "ingredient": "Iron Polymaltose Complex + Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21182,
+    "name": "Xinoplex",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Silva Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21183,
+    "name": "Xisol",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21184,
+    "name": "Xirom",
+    "ingredient": "Bromfenac Sodium",
+    "strength": "0.07%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21185,
+    "name": "Xirom",
+    "ingredient": "Bromfenac Sodium",
+    "strength": "0.09%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21186,
+    "name": "Xiroket",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "30 mg/ml",
+    "manufacturer": "Al-Madina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21187,
+    "name": "Xinolax DR",
+    "ingredient": "Duloxetine Hydrochloride",
+    "strength": "60 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 16.05
+  },
+  {
+    "id": 21188,
+    "name": "Xinolax DR",
+    "ingredient": "Duloxetine Hydrochloride",
+    "strength": "30 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21189,
+    "name": "Xinolax DR",
+    "ingredient": "Duloxetine Hydrochloride",
+    "strength": "20 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 21190,
+    "name": "Xindal",
+    "ingredient": "Clindamycin",
+    "strength": "300 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 15.04
+  },
+  {
+    "id": 21191,
+    "name": "Xindal",
+    "ingredient": "Clindamycin",
+    "strength": "150 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 8.02
+  },
+  {
+    "id": 21192,
+    "name": "Xinc OT",
+    "ingredient": "Zinc Orotate",
+    "strength": "60 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 21193,
+    "name": "Xinc DT",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 1.75
+  },
+  {
+    "id": 21194,
+    "name": "Xinc DS",
+    "ingredient": "Zinc Sulfate Monohydrate",
+    "strength": "20 mg/5 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21195,
+    "name": "Xinc B",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21196,
+    "name": "Xinc B",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 21197,
+    "name": "Xolam XR",
+    "ingredient": "Alprazolam",
+    "strength": "0.5 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 21198,
+    "name": "Xolair",
+    "ingredient": "Omalizumab",
+    "strength": "150 mg/vial",
+    "manufacturer": "Novartis (Bangladesh) Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21199,
+    "name": "Xofyl",
+    "ingredient": "Doxophylline",
+    "strength": "400 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 21200,
+    "name": "Xofyl",
+    "ingredient": "Doxophylline",
+    "strength": "200 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 21201,
+    "name": "Xoferon",
+    "ingredient": "Iron Sucrose Injection [Elemental Iron]",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Novo Healthcare and Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21202,
+    "name": "Xofena",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "30 mg/5 ml",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21203,
+    "name": "Xofena",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "180 mg",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 21204,
+    "name": "Xofena",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "120 mg",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 21205,
+    "name": "Xofedin",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "180 mg",
+    "manufacturer": "Amulet Pharmaceuticals Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 21206,
+    "name": "Xofedin",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "120 mg",
+    "manufacturer": "Amulet Pharmaceuticals Ltd.",
+    "unitPrice": 6.52
+  },
+  {
+    "id": 21207,
+    "name": "Xofast",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "120 mg",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 21208,
+    "name": "Xofast",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "60 mg",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 21209,
+    "name": "Xmec",
+    "ingredient": "Meclizine + Pyridoxine",
+    "strength": "25 mg+50 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 3.02
+  },
+  {
+    "id": 21210,
+    "name": "Xiva",
+    "ingredient": "Doxophylline",
+    "strength": "400 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 10.01
+  },
+  {
+    "id": 21211,
+    "name": "Xiva",
+    "ingredient": "Doxophylline",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21212,
+    "name": "Xitob",
+    "ingredient": "Tobramycin (Ophthalmic)",
+    "strength": "0.30%",
+    "manufacturer": "Biopharma Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21213,
+    "name": "Xonad",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "180 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 21214,
+    "name": "Xonad",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "120 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 21215,
+    "name": "Xolitra",
+    "ingredient": "Flupentixol + Melitracen",
+    "strength": "0.5 mg+10 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 5.02
+  },
+  {
+    "id": 21216,
+    "name": "Xoleron",
+    "ingredient": "Zoledronic Acid [For hypercalcemia]",
+    "strength": "4 mg/5 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21217,
+    "name": "Xolamid T",
+    "ingredient": "Brinzolamide + Timolol",
+    "strength": "1%+0.5%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21218,
+    "name": "Xolamid B",
+    "ingredient": "Brinzolamide + Brimonidine Tartrate",
+    "strength": "1%+0.2%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21219,
+    "name": "Xolamid",
+    "ingredient": "Brinzolamide",
+    "strength": "1%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21220,
+    "name": "Xolam XR",
+    "ingredient": "Alprazolam",
+    "strength": "1 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 21221,
+    "name": "Xitil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21222,
+    "name": "Xitil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 21223,
+    "name": "Xitil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 21224,
+    "name": "Xitabin",
+    "ingredient": "Capecitabine",
+    "strength": "150 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 60.0
+  },
+  {
+    "id": 21225,
+    "name": "Xitabin",
+    "ingredient": "Capecitabine",
+    "strength": "500 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 125.0
+  },
+  {
+    "id": 21226,
+    "name": "Xisrol",
+    "ingredient": "Bisoprolol Hemifumarate",
+    "strength": "5 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21227,
+    "name": "Xpa XR",
+    "ingredient": "Paracetamol",
+    "strength": "665 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 21228,
+    "name": "Xpa",
+    "ingredient": "Paracetamol",
+    "strength": "500 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 21229,
+    "name": "Xpa",
+    "ingredient": "Paracetamol",
+    "strength": "250 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 21230,
+    "name": "Xpa",
+    "ingredient": "Paracetamol",
+    "strength": "125 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 21231,
+    "name": "Xpa",
+    "ingredient": "Paracetamol",
+    "strength": "80 mg/ml",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21232,
+    "name": "Xpa",
+    "ingredient": "Paracetamol",
+    "strength": "120 mg/5 ml",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21233,
+    "name": "Xpa",
+    "ingredient": "Paracetamol",
+    "strength": "500 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.8
+  },
+  {
+    "id": 21234,
+    "name": "Xoviral",
+    "ingredient": "Ganciclovir (Ophthalmic)",
+    "strength": "0.15%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21235,
+    "name": "Xovir",
+    "ingredient": "Acyclovir (Oral)",
+    "strength": "400 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 21236,
+    "name": "Xovir",
+    "ingredient": "Acyclovir (Oral)",
+    "strength": "200 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 14.0
+  },
+  {
+    "id": 21237,
+    "name": "Xovir",
+    "ingredient": "Acyclovir (Oral)",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21238,
+    "name": "Xovir",
+    "ingredient": "Acyclovir (Injection)",
+    "strength": "500 mg/vial",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21239,
+    "name": "Xovir",
+    "ingredient": "Acyclovir (Injection)",
+    "strength": "250 mg/vial",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21240,
+    "name": "Xorubin",
+    "ingredient": "Doxorubicin Hydrochloride",
+    "strength": "2 mg/ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21241,
+    "name": "Xorimax",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21242,
+    "name": "Xorimax",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "500 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 55.5
+  },
+  {
+    "id": 21243,
+    "name": "Xorimax",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "SANDOZ (A Novartis Division)",
+    "unitPrice": 30.5
+  },
+  {
+    "id": 21244,
+    "name": "Xoricard",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 21245,
+    "name": "Xorest",
+    "ingredient": "Clonazepam",
+    "strength": "1 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 21246,
+    "name": "Xorest",
+    "ingredient": "Clonazepam",
+    "strength": "0.5 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 21247,
+    "name": "Xorel",
+    "ingredient": "Rabeprazole Sodium",
+    "strength": "10 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 21248,
+    "name": "Xorel",
+    "ingredient": "Rabeprazole Sodium",
+    "strength": "20 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 21249,
+    "name": "Xorel",
+    "ingredient": "Rabeprazole Sodium",
+    "strength": "20 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 21250,
+    "name": "Xonimide",
+    "ingredient": "Zonisamide",
+    "strength": "50 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 21251,
+    "name": "Xonimide",
+    "ingredient": "Zonisamide",
+    "strength": "50 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 21252,
+    "name": "Xone-3",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21253,
+    "name": "Xone-3",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "2 gm/vial",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21254,
+    "name": "Xone-3",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21255,
+    "name": "Xone-3",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21256,
+    "name": "Xonad",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "30 mg/5 ml",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21257,
+    "name": "Xtrapime",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "2 gm/vial",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21258,
+    "name": "Xtrapime",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "1 gm/vial",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21259,
+    "name": "Xtrapime",
+    "ingredient": "Cefepime Hydrochloride",
+    "strength": "500 mg/vial",
+    "manufacturer": "Asiatic Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21260,
+    "name": "Xtrapel SR",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "100 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 12.08
+  },
+  {
+    "id": 21261,
+    "name": "Xtrapel",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "100 mg/2 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21262,
+    "name": "Xtrapel",
+    "ingredient": "Tramadol Hydrochloride",
+    "strength": "50 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 8.05
+  },
+  {
+    "id": 21263,
+    "name": "Xtramox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Bengal drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21264,
+    "name": "Xtramox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Bengal drugs Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 21265,
+    "name": "Xtramox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Bengal drugs Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 21266,
+    "name": "Xtrafen SR",
+    "ingredient": "Aceclofenac",
+    "strength": "200 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 6.67
+  },
+  {
+    "id": 21267,
+    "name": "Xtrafen",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 21268,
+    "name": "Xtradex",
+    "ingredient": "Dexamethasone",
+    "strength": "5 mg/ml",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21269,
+    "name": "Xtracal-M",
+    "ingredient": "Calcium Carbonate + Vitamin D3 + Multimineral",
+    "strength": NaN,
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 21270,
+    "name": "Xtracal-D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 21271,
+    "name": "Xtracal OT",
+    "ingredient": "Calcium Orotate",
+    "strength": "740 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 21272,
+    "name": "Xtracal OT",
+    "ingredient": "Calcium Orotate",
+    "strength": "400 mg",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 21273,
+    "name": "Xvit",
+    "ingredient": "Carbonyl Iron + Folic Acid + Zinc Sulfate + Vitamin B Complex + Vitamin C",
+    "strength": NaN,
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 21274,
+    "name": "Xtrum Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21275,
+    "name": "Xtrum Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Globe Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 21276,
+    "name": "Xtil",
+    "ingredient": "Cefuroxime Axetil",
+    "strength": "250 mg",
+    "manufacturer": "MST Pharma",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 21277,
+    "name": "Xten",
+    "ingredient": "Tenoxicam",
+    "strength": "20 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 8.03
+  },
+  {
+    "id": 21278,
+    "name": "Xtabac",
+    "ingredient": "Cefpodoxime Proxetil + Clavulanic Acid",
+    "strength": "100 mg+62.5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 21279,
+    "name": "Xtabac",
+    "ingredient": "Cefpodoxime Proxetil + Clavulanic Acid",
+    "strength": "200 mg+125 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 21280,
+    "name": "Xride",
+    "ingredient": "Dapoxetine Hydrochloride",
+    "strength": "60 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 21281,
+    "name": "Xride",
+    "ingredient": "Dapoxetine Hydrochloride",
+    "strength": "30 mg",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 21282,
+    "name": "Xpotil",
+    "ingredient": "Cefpodoxime Proxetil",
+    "strength": "40 mg/5 ml",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21283,
+    "name": "Xpos",
+    "ingredient": "Posaconazole",
+    "strength": "100 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 200.0
+  },
+  {
+    "id": 21284,
+    "name": "Xperia Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 21285,
+    "name": "Xpain",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 21286,
+    "name": "Xpa-C",
+    "ingredient": "Paracetamol + Caffeine",
+    "strength": "500 mg+65 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 21287,
+    "name": "Xyotil",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "40 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 21288,
+    "name": "Xyotil",
+    "ingredient": "Olmesartan Medoxomil",
+    "strength": "20 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 21289,
+    "name": "Xynovir",
+    "ingredient": "Tenofovir Disoproxil Fumarate",
+    "strength": "300 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 85.0
+  },
+  {
+    "id": 21290,
+    "name": "Xynor",
+    "ingredient": "Ornidazole",
+    "strength": "500 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 6.5
+  },
+  {
+    "id": 21291,
+    "name": "Xynofen SR",
+    "ingredient": "Ketoprofen (oral & injection)",
+    "strength": "100 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 7.54
+  },
+  {
+    "id": 21292,
+    "name": "Xynocard SR",
+    "ingredient": "Nitroglycerin (Oral preparation)",
+    "strength": "2.6 mg",
+    "manufacturer": "The White Horse Pharma",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 21293,
+    "name": "Xylovin",
+    "ingredient": "Xylometazoline Hydrochloride",
+    "strength": "0.10%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21294,
+    "name": "Xylovin",
+    "ingredient": "Xylometazoline Hydrochloride",
+    "strength": "0.05%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21295,
+    "name": "Xylose",
+    "ingredient": "Lactulose",
+    "strength": "3.35 gm/5 ml",
+    "manufacturer": "Delta Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21296,
+    "name": "Xylomet Plus",
+    "ingredient": "Sodium Cromoglicate + Xylometazoline Hydrochloride",
+    "strength": "(2.6 mg+0.0325 mg)/spray",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21297,
+    "name": "Xylomet",
+    "ingredient": "Xylometazoline Hydrochloride",
+    "strength": "0.10%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21298,
+    "name": "Xyloken",
+    "ingredient": "Lidocaine Hydrochloride (Spray)",
+    "strength": "10 mg/spray",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21299,
+    "name": "Xylogel",
+    "ingredient": "Lidocaine Hydrochloride (Jelly)",
+    "strength": "2%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21300,
+    "name": "Xylocon",
+    "ingredient": "Oxymetazoline Hydrochloride (Nasal Preparation)",
+    "strength": "0.05%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21301,
+    "name": "Xylocon",
+    "ingredient": "Oxymetazoline Hydrochloride (Nasal Preparation)",
+    "strength": "0.03%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21302,
+    "name": "Xylocon",
+    "ingredient": "Oxymetazoline Hydrochloride (Nasal Preparation)",
+    "strength": "0.05%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21303,
+    "name": "Xyril",
+    "ingredient": "Hydroxyzine  Hydrochloride",
+    "strength": "25 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 21304,
+    "name": "Xyril",
+    "ingredient": "Hydroxyzine  Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 1.25
+  },
+  {
+    "id": 21305,
+    "name": "Xyotil Plus",
+    "ingredient": "Olmesartan Medoxomil + Hydrochlorothiazide",
+    "strength": "20 mg+12.5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 21306,
+    "name": "Xylocef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Libra Pharmaceuticls Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21307,
+    "name": "Xylocef",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Libra Pharmaceuticls Ltd.",
+    "unitPrice": 25.1
+  },
+  {
+    "id": 21308,
+    "name": "Xylo Plus",
+    "ingredient": "Sodium Cromoglicate + Xylometazoline Hydrochloride",
+    "strength": "(2.6 mg+0.0325 mg)/spray",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21309,
+    "name": "Xylistin",
+    "ingredient": "Colistimethate Sodium",
+    "strength": "4.5 MIU",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21310,
+    "name": "Xyflo",
+    "ingredient": "Montelukast Sodium",
+    "strength": "4 mg",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 21311,
+    "name": "Xyflo",
+    "ingredient": "Montelukast Sodium",
+    "strength": "10 mg",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 16.0
+  },
+  {
+    "id": 21312,
+    "name": "Xyflo",
+    "ingredient": "Montelukast Sodium",
+    "strength": "5 mg",
+    "manufacturer": "Radiant Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21313,
+    "name": "Xyfen",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Supreme Pharmaceutical Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 21314,
+    "name": "Xyclon",
+    "ingredient": "Clonazepam",
+    "strength": "2 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 21315,
+    "name": "Xyclon",
+    "ingredient": "Clonazepam",
+    "strength": "1 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 21316,
+    "name": "Xyclon",
+    "ingredient": "Clonazepam",
+    "strength": "0.5 mg",
+    "manufacturer": "Ziska Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 21343,
+    "name": "Xzema",
+    "ingredient": "Fucidic Acid + Betamethasone",
+    "strength": "2%+0.1%",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 21344,
+    "name": "Xytrex",
+    "ingredient": "Olanzapine",
+    "strength": "10 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 4.53
+  },
+  {
+    "id": 21345,
+    "name": "Xytrex",
+    "ingredient": "Olanzapine",
+    "strength": "5 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 2.52
+  },
+  {
+    "id": 21346,
+    "name": "Xyril",
+    "ingredient": "Hydroxyzine  Hydrochloride",
+    "strength": "10 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  }
+]

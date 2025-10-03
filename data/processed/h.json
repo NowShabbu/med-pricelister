@@ -1,0 +1,2914 @@
+[
+  {
+    "id": 131,
+    "name": "Hajmo-A",
+    "ingredient": "Vaskar Laban [Piper + Zingiber + Cinnamomum]",
+    "strength": "500 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.8
+  },
+  {
+    "id": 173,
+    "name": "Honeybas",
+    "ingredient": "Herbal cough syrup [Adhatoda Vasica]",
+    "strength": NaN,
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 174,
+    "name": "HollySeed",
+    "ingredient": "Nigella Sativa [Black Seed Oil]",
+    "strength": "500 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 175,
+    "name": "Hermin",
+    "ingredient": "Rehmin",
+    "strength": NaN,
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 176,
+    "name": "Hepatolin",
+    "ingredient": "Rohitakarista",
+    "strength": NaN,
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 177,
+    "name": "Hepanor",
+    "ingredient": "Silymarin [Milk thistle]",
+    "strength": "70 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 178,
+    "name": "Hepanor",
+    "ingredient": "Silymarin [Milk thistle]",
+    "strength": "140 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 179,
+    "name": "Hepamilk",
+    "ingredient": "Silymarin [Milk thistle]",
+    "strength": "70 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 180,
+    "name": "Hepamilk",
+    "ingredient": "Silymarin [Milk thistle]",
+    "strength": "140 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 9.0
+  },
+  {
+    "id": 181,
+    "name": "Hepamarin",
+    "ingredient": "Silymarin [Milk thistle]",
+    "strength": "140 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 11.0
+  },
+  {
+    "id": 182,
+    "name": "Hepalgin",
+    "ingredient": "Kabid Nawshadri",
+    "strength": NaN,
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 183,
+    "name": "Hemorist",
+    "ingredient": "Abhayarista",
+    "strength": NaN,
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 184,
+    "name": "Helax",
+    "ingredient": "Aloe + Black Pepper + Henbane",
+    "strength": "130.43 mg+86.96 mg+18.12mg",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 185,
+    "name": "Hantar",
+    "ingredient": "White Damar + Acacia + Bole Rubra",
+    "strength": "1.66 gm+1.66 gm+1.66 gm",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 186,
+    "name": "Hanrhoid-B",
+    "ingredient": "Guggul + Barberry + Chebulic Myrobalan",
+    "strength": "100 mg+33.33 mg+16.67 mg",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 187,
+    "name": "Hanrhoid",
+    "ingredient": "Chebulic Myrobalan + Barberry",
+    "strength": "125 mg+125 mg",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 188,
+    "name": "Hanpy",
+    "ingredient": "Datura + Rhubarb + Ginger",
+    "strength": "64.28 mg+42.86 mg+21.43 mg",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 5064,
+    "name": "Hamdard Chyabanprash",
+    "ingredient": "Emblic Myrobalan + Aswagandha + Grape",
+    "strength": NaN,
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9390,
+    "name": "H-Selax",
+    "ingredient": "Salbutamol",
+    "strength": "4 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.34
+  },
+  {
+    "id": 9391,
+    "name": "H-Quin",
+    "ingredient": "Hydroxychloroquine Sulphate",
+    "strength": "200 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 9392,
+    "name": "H-Pen",
+    "ingredient": "Phenoxymethyl Penicillin [Penicillin V]",
+    "strength": "250 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 1.35
+  },
+  {
+    "id": 9393,
+    "name": "H-Nap",
+    "ingredient": "Naproxen Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 9394,
+    "name": "H Ben",
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 3.6
+  },
+  {
+    "id": 9404,
+    "name": "Halobet",
+    "ingredient": "Halobetasol Propionate",
+    "strength": "0.05%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9405,
+    "name": "Halobet",
+    "ingredient": "Halobetasol Propionate",
+    "strength": "0.05%",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9406,
+    "name": "Halaven",
+    "ingredient": "Eribulin Mesylate",
+    "strength": "1 mg/2 ml",
+    "manufacturer": "Eisai Pharmaceutical company",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9407,
+    "name": "Hairgrow",
+    "ingredient": "Minoxidil",
+    "strength": "2%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9408,
+    "name": "Hairgrow",
+    "ingredient": "Minoxidil",
+    "strength": "5%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9409,
+    "name": "Hairgain",
+    "ingredient": "Minoxidil",
+    "strength": "5%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9410,
+    "name": "Hairgain",
+    "ingredient": "Minoxidil",
+    "strength": "2%",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9411,
+    "name": "Haemozin TR",
+    "ingredient": "Ferrous Sulfate + Folic Acid + Zinc Sulfate",
+    "strength": "150 mg+0.5 mg+61.8 mg",
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 2.7
+  },
+  {
+    "id": 9412,
+    "name": "Haemaccel",
+    "ingredient": "Polygeline + Electrolytes",
+    "strength": "3.50%",
+    "manufacturer": "Piramal Enterprises Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9413,
+    "name": "Habesol",
+    "ingredient": "Halobetasol Propionate",
+    "strength": "0.05%",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9414,
+    "name": "H2-150",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Apollo Pharmaceutical Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 9415,
+    "name": "H-Trimazole",
+    "ingredient": "Clotrimazole + Hydrocortisone",
+    "strength": "1%+1%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9416,
+    "name": "H-Selax",
+    "ingredient": "Salbutamol",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9420,
+    "name": "Handiwash",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9421,
+    "name": "Handisol",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Greenland Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9422,
+    "name": "HandiSafe",
+    "ingredient": "Ethyl Alcohol + Hydrogen peroxide + Glycerol",
+    "strength": "96%+3%+98%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9423,
+    "name": "Handirub",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9424,
+    "name": "Handigel",
+    "ingredient": "Ethanol + Isopropyl alcohol",
+    "strength": "66%+3.5%",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9425,
+    "name": "Hand Clean",
+    "ingredient": "Ethanol + Isopropyl alcohol",
+    "strength": "66.5%+3.5%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9426,
+    "name": "Hamdard ORS",
+    "ingredient": "Oral Rehydration Salt [Powder]",
+    "strength": "13.95 gm",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9427,
+    "name": "Hamdard Hand Sanitizer",
+    "ingredient": "Isopropyl Alcohol + Hydrogen Peroxide + Glycerol",
+    "strength": "75%+0.125%+1.45%",
+    "manufacturer": "Hamdard Bangladesh",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9428,
+    "name": "Haloxa",
+    "ingredient": "Halobetasol Propionate",
+    "strength": "0.05%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9429,
+    "name": "Haloxa",
+    "ingredient": "Halobetasol Propionate",
+    "strength": "0.05%",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9430,
+    "name": "Halotaz",
+    "ingredient": "Halobetasol Propionate + Tazarotene",
+    "strength": "0.01% + 0.045%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9431,
+    "name": "Halotab",
+    "ingredient": "Halazone",
+    "strength": "50 mg",
+    "manufacturer": "Sonear Laboratories Ltd.",
+    "unitPrice": 1.54
+  },
+  {
+    "id": 9432,
+    "name": "Halotab",
+    "ingredient": "Halazone",
+    "strength": "15 mg",
+    "manufacturer": "Sonear Laboratories Ltd.",
+    "unitPrice": 0.77
+  },
+  {
+    "id": 9433,
+    "name": "Halotab",
+    "ingredient": "Halazone",
+    "strength": "7.5 mg",
+    "manufacturer": "Sonear Laboratories Ltd.",
+    "unitPrice": 0.51
+  },
+  {
+    "id": 9434,
+    "name": "Halosin",
+    "ingredient": "Halothane",
+    "strength": "1.87 gm/ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9435,
+    "name": "Hapytab ER",
+    "ingredient": "Desvenlafaxine",
+    "strength": "50 mg",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9436,
+    "name": "Happysol",
+    "ingredient": "Sodium Chloride (Nasal preparation)",
+    "strength": "0.90%",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9437,
+    "name": "Happynap",
+    "ingredient": "Zinc Oxide",
+    "strength": "40%",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9438,
+    "name": "Happymix-5",
+    "ingredient": "Iron + Folic Acid + Vitamin A + Vitamin C + Zinc",
+    "strength": "1 gm/sachet",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9439,
+    "name": "Happymix",
+    "ingredient": "Multivitamin & Multimineral [A-Z for infanrs & childrens]",
+    "strength": "1 gm/sachet",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9440,
+    "name": "Handsan",
+    "ingredient": "Isopropyl Alcohol + Hydrogen Peroxide + Glycerol",
+    "strength": "75%+0.125%+1.45%",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9441,
+    "name": "Handsafe",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Team Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9442,
+    "name": "Halopid",
+    "ingredient": "Haloperidol",
+    "strength": "5 mg/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9443,
+    "name": "Halopid",
+    "ingredient": "Haloperidol",
+    "strength": "5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 9444,
+    "name": "Halopen",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "250 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 5.55
+  },
+  {
+    "id": 9445,
+    "name": "Halopen",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "500 mg",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 10.03
+  },
+  {
+    "id": 9446,
+    "name": "Halopen",
+    "ingredient": "Flucloxacillin Sodium",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "NIPRO JMI Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9447,
+    "name": "Halop",
+    "ingredient": "Haloperidol",
+    "strength": "5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 1.0
+  },
+  {
+    "id": 9448,
+    "name": "Halocort",
+    "ingredient": "Halobetasol Propionate",
+    "strength": "0.05%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9449,
+    "name": "Halocort",
+    "ingredient": "Halobetasol Propionate",
+    "strength": "0.05%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9450,
+    "name": "Helmisole",
+    "ingredient": "Levamisole",
+    "strength": "40 mg",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.41
+  },
+  {
+    "id": 9451,
+    "name": "Helicon Kit",
+    "ingredient": "Lansoprazole + Amoxicillin + Clarithromycin",
+    "strength": "30 mg+1000 mg+500 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9452,
+    "name": "Helben DS",
+    "ingredient": "Albendazole",
+    "strength": "400 mg",
+    "manufacturer": "Modern Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 9453,
+    "name": "Helben",
+    "ingredient": "Mebendazole",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Ad-din Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9454,
+    "name": "Heel Guard",
+    "ingredient": "Urea (25%)",
+    "strength": "25% w/w",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9455,
+    "name": "Hedex",
+    "ingredient": "Paracetamol + Caffeine",
+    "strength": "500 mg+65 mg",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 9456,
+    "name": "Hectamox DS",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9457,
+    "name": "Hectamox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9458,
+    "name": "Hectamox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 6.7
+  },
+  {
+    "id": 9459,
+    "name": "Hectamox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/1.25 ml",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9460,
+    "name": "Healer",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Amico Laboratories Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 9461,
+    "name": "Hectamox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 3.6
+  },
+  {
+    "id": 9462,
+    "name": "HCQ",
+    "ingredient": "Hydroxychloroquine Sulphate",
+    "strength": "200 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 9463,
+    "name": "HCG",
+    "ingredient": "Human Chorionic Gonadotrophin",
+    "strength": "5000 IU/vial",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9464,
+    "name": "HCG",
+    "ingredient": "Human Chorionic Gonadotrophin",
+    "strength": "10000 IU/vial",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9465,
+    "name": "Hax",
+    "ingredient": "Betacarotene + Vitamin C + Vitamin E",
+    "strength": "6 mg+200 mg+50 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 9466,
+    "name": "Hemax TR",
+    "ingredient": "Iron Polymaltose Complex + Folic Acid + Zinc Sulfate",
+    "strength": "47 mg+0.5 mg+22.5 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 3.01
+  },
+  {
+    "id": 9467,
+    "name": "Hemax PG",
+    "ingredient": "Folic Acid + Zinc Sulfate Monohydrate",
+    "strength": "500 mg+22.5 mg",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 9468,
+    "name": "Hema",
+    "ingredient": "Carbonyl Iron + Folic Acid + Zinc Sulfate",
+    "strength": "50 mg+0.50 mg+61.80 mg",
+    "manufacturer": "Doctor TIMS Pharmaceuticals Ltd.",
+    "unitPrice": 3.51
+  },
+  {
+    "id": 9469,
+    "name": "Helo",
+    "ingredient": "Sodium Hyaluronate (Injection)",
+    "strength": "0.20%",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9470,
+    "name": "Helmox",
+    "ingredient": "Mebendazole",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9471,
+    "name": "Helmox",
+    "ingredient": "Mebendazole",
+    "strength": "100 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.6
+  },
+  {
+    "id": 9472,
+    "name": "Helmisole",
+    "ingredient": "Levamisole",
+    "strength": "40 mg/5 ml",
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9473,
+    "name": "Havrix",
+    "ingredient": "Hepatitis A Vaccine",
+    "strength": "1440 unit/1 ml",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9474,
+    "name": "Havrix",
+    "ingredient": "Hepatitis A Vaccine",
+    "strength": "720 unit/0.5 ml",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9475,
+    "name": "Hartsol Plus",
+    "ingredient": "Dextrose & Hartmann's Solution",
+    "strength": NaN,
+    "manufacturer": "Libra Infusions Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9476,
+    "name": "Hartsol",
+    "ingredient": "Hartmann's Solution",
+    "strength": NaN,
+    "manufacturer": "Libra Infusions Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9477,
+    "name": "Hartmann",
+    "ingredient": "Hartmann's Solution",
+    "strength": NaN,
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9478,
+    "name": "Hartmann",
+    "ingredient": "Hartmann's Solution",
+    "strength": NaN,
+    "manufacturer": "Orion Infusion Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9479,
+    "name": "Har D",
+    "ingredient": "Calcium Carbonate [Elemental source] + Vitamin D3",
+    "strength": "500 mg+200 IU",
+    "manufacturer": "Doctor TIMS Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9480,
+    "name": "Hemotrax",
+    "ingredient": "Tranexamic Acid",
+    "strength": "500 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 9481,
+    "name": "Hemostop",
+    "ingredient": "Tranexamic Acid",
+    "strength": "500 mg",
+    "manufacturer": "Apex Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 9482,
+    "name": "Hemostat",
+    "ingredient": "Tranexamic Acid",
+    "strength": "500 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 9483,
+    "name": "Hemosol-B",
+    "ingredient": "Bicarbonate Component [HCO3 Hemodialysis Solution]",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9484,
+    "name": "Hemosol-A",
+    "ingredient": "Acidic component [HCO3 Hemodialysis Solution]",
+    "strength": NaN,
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9485,
+    "name": "Hemosin",
+    "ingredient": "Aminocaproic acid",
+    "strength": "1 gm/5 ml",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9486,
+    "name": "Hemorise",
+    "ingredient": "Ferric Carboxymaltose",
+    "strength": "1 gm/20 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9487,
+    "name": "Hemorise",
+    "ingredient": "Ferric Carboxymaltose",
+    "strength": "500 mg/10 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9488,
+    "name": "Hemorise",
+    "ingredient": "Ferric Carboxymaltose",
+    "strength": "100 mg/2 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9489,
+    "name": "Hemorif DS",
+    "ingredient": "Micronised Diosmin + Hesperidin",
+    "strength": "900 mg+100 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 9490,
+    "name": "Hemorif",
+    "ingredient": "Micronised Diosmin + Hesperidin",
+    "strength": "450 mg+50 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 8.06
+  },
+  {
+    "id": 9491,
+    "name": "Hemoral",
+    "ingredient": "Micronised Diosmin + Hesperidin",
+    "strength": "450 mg+50 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 9492,
+    "name": "Hemomin",
+    "ingredient": "Homatropine Hydrobromide",
+    "strength": "2%",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9493,
+    "name": "HemoMax",
+    "ingredient": "Iron Sucrose Injection [Elemental Iron]",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9494,
+    "name": "Hemoject",
+    "ingredient": "Ferric Carboxymaltose",
+    "strength": "1 gm/20 ml",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9495,
+    "name": "Hemoject",
+    "ingredient": "Ferric Carboxymaltose",
+    "strength": "500 mg/10 ml",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9496,
+    "name": "Hepa-B",
+    "ingredient": "Hepatitis B Vaccine [rDNA]",
+    "strength": "10 mcg/0.5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9497,
+    "name": "Hepa-B",
+    "ingredient": "Hepatitis B Vaccine [rDNA]",
+    "strength": "20 mcg/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9498,
+    "name": "Hepa",
+    "ingredient": "Paracetamol",
+    "strength": "120 mg/5 ml",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9499,
+    "name": "Hepa",
+    "ingredient": "Paracetamol",
+    "strength": "500 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.55
+  },
+  {
+    "id": 9500,
+    "name": "Henxit",
+    "ingredient": "Flupentixol + Melitracen",
+    "strength": "0.5 mg+10 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 9501,
+    "name": "Henlix",
+    "ingredient": "Rifaximin",
+    "strength": "200 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 9502,
+    "name": "Henlix",
+    "ingredient": "Rifaximin",
+    "strength": "550 mg",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 45.0
+  },
+  {
+    "id": 9503,
+    "name": "Hemofol TR",
+    "ingredient": "Ferrous Fumarate + Folic acid",
+    "strength": "200 mg+200 mcg",
+    "manufacturer": "Benham Pharmaceuticals Ltd.",
+    "unitPrice": 2.36
+  },
+  {
+    "id": 9504,
+    "name": "Hemofix FZ",
+    "ingredient": "Ferrous Ascorbate + Folic Acid + Zinc Sulfate",
+    "strength": "48 mg+0.5 mg+22.5 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9505,
+    "name": "Hemofix",
+    "ingredient": "Ferrous Ascorbate",
+    "strength": "33 mg",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 9506,
+    "name": "Hemofer",
+    "ingredient": "Iron Sucrose Injection [Elemental Iron]",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9507,
+    "name": "Hemobin",
+    "ingredient": "Ferrous Sulfate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9508,
+    "name": "Hemo Z TR",
+    "ingredient": "Ferrous Sulfate + Folic Acid + Zinc Sulfate",
+    "strength": "150 mg+0.5 mg+61.8 mg",
+    "manufacturer": "Astra Biopharmaceuticals Ltd.",
+    "unitPrice": 2.9
+  },
+  {
+    "id": 9509,
+    "name": "Hemo Plus",
+    "ingredient": "Carbonyl Iron + Folic Acid + Zinc Sulfate",
+    "strength": "50 mg+0.50 mg+61.80 mg",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 9510,
+    "name": "Herculix",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9511,
+    "name": "Herceptin",
+    "ingredient": "Trastuzumab",
+    "strength": "600 mg/5 ml",
+    "manufacturer": "Roche Bangladesh Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9512,
+    "name": "Herceptin",
+    "ingredient": "Trastuzumab",
+    "strength": "440 mg/20 ml",
+    "manufacturer": "Roche Bangladesh Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9513,
+    "name": "Heptavit",
+    "ingredient": "Multivitamin [Pediatric preparation]",
+    "strength": NaN,
+    "manufacturer": "Doctor\u2019s Chemical Works Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9514,
+    "name": "Hepta Seas",
+    "ingredient": "Multivitamin & Cod Liver Oil",
+    "strength": NaN,
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9515,
+    "name": "Heplol",
+    "ingredient": "L-Ornithine L-Aspartate",
+    "strength": "150 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 9516,
+    "name": "Hepcee",
+    "ingredient": "Sofosbuvir",
+    "strength": "400 mg",
+    "manufacturer": "Jenphar Bangladesh Ltd.",
+    "unitPrice": 800.0
+  },
+  {
+    "id": 9517,
+    "name": "Hepaximin",
+    "ingredient": "Rifaximin",
+    "strength": "550 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 55.0
+  },
+  {
+    "id": 9518,
+    "name": "Hepaximin",
+    "ingredient": "Rifaximin",
+    "strength": "200 mg",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 22.0
+  },
+  {
+    "id": 9519,
+    "name": "Hepavir",
+    "ingredient": "Lamivudine [For Chronic Hepatitis B]",
+    "strength": "100 mg",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 25.17
+  },
+  {
+    "id": 9520,
+    "name": "Hepavax-B",
+    "ingredient": "Hepatitis B Vaccine [rDNA]",
+    "strength": "20 mcg/ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9521,
+    "name": "Hepatab",
+    "ingredient": "Rifaximin",
+    "strength": "200 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 9522,
+    "name": "Hepatab",
+    "ingredient": "Rifaximin",
+    "strength": "550 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 50.0
+  },
+  {
+    "id": 9523,
+    "name": "Heparon",
+    "ingredient": "Heparin Sodium",
+    "strength": "25000 IU/5 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9524,
+    "name": "Heparin-Rotex",
+    "ingredient": "Heparin Sodium",
+    "strength": "25000 IU/5 ml",
+    "manufacturer": "Rotexmedica GmbH, Germany",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9525,
+    "name": "Heparin Leo",
+    "ingredient": "Heparin Sodium",
+    "strength": "25000 IU/5 ml",
+    "manufacturer": "Leo Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9526,
+    "name": "Hertin",
+    "ingredient": "Trastuzumab",
+    "strength": "440 mg/20 ml",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9527,
+    "name": "Herplex",
+    "ingredient": "Idoxuridine",
+    "strength": "0.10%",
+    "manufacturer": "Opso Saline Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9528,
+    "name": "Herpigel",
+    "ingredient": "Ganciclovir (Ophthalmic)",
+    "strength": "0.15%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9529,
+    "name": "Hernix",
+    "ingredient": "Neratinib",
+    "strength": "40 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 56.99
+  },
+  {
+    "id": 9530,
+    "name": "Herculix",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "2 gm/vial",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9531,
+    "name": "Herculix",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9532,
+    "name": "Herculix",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9533,
+    "name": "Herculix",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9534,
+    "name": "Hepanib",
+    "ingredient": "Sorafenib Tosylate",
+    "strength": "200 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 150.0
+  },
+  {
+    "id": 9535,
+    "name": "HepaMerz",
+    "ingredient": "L-Ornithine L-Aspartate + Pancreatin",
+    "strength": "150 mg+100 mg",
+    "manufacturer": "Mundipharma (BD) Pvt. Ltd.",
+    "unitPrice": 18.0
+  },
+  {
+    "id": 9536,
+    "name": "Hepagurd",
+    "ingredient": "L-Ornithine L-Aspartate",
+    "strength": "3 gm/sachet",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9537,
+    "name": "Hepaclin",
+    "ingredient": "L-Ornithine L-Aspartate",
+    "strength": "3 gm/sachet",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9538,
+    "name": "Hepaclin",
+    "ingredient": "L-Ornithine L-Aspartate",
+    "strength": "5 gm/10 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9539,
+    "name": "Hepa-Plus",
+    "ingredient": "Paracetamol + Caffeine",
+    "strength": "500 mg+65 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 9540,
+    "name": "Hexiphen",
+    "ingredient": "Trihexyphenidyl Hydrochloride",
+    "strength": "2 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 5.5
+  },
+  {
+    "id": 9541,
+    "name": "Hexiphen",
+    "ingredient": "Trihexyphenidyl Hydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9542,
+    "name": "Hexion",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Orion Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9543,
+    "name": "Hexinor",
+    "ingredient": "Trihexyphenidyl Hydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9544,
+    "name": "Hexinor",
+    "ingredient": "Trihexyphenidyl Hydrochloride",
+    "strength": "2 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 5.25
+  },
+  {
+    "id": 9545,
+    "name": "Hexinor",
+    "ingredient": "Trihexyphenidyl Hydrochloride",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9546,
+    "name": "Hexinor",
+    "ingredient": "Trihexyphenidyl Hydrochloride",
+    "strength": "1 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 9547,
+    "name": "Hexinaaf",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Naafco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9548,
+    "name": "Heximax",
+    "ingredient": "Trihexyphenidyl Hydrochloride",
+    "strength": "2 mg",
+    "manufacturer": "Goodman Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9549,
+    "name": "Heximax",
+    "ingredient": "Trihexyphenidyl Hydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "Goodman Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9550,
+    "name": "Hexilab",
+    "ingredient": "Isopropyl Alcohol + Hydrogen Peroxide + Glycerol",
+    "strength": "75%+0.125%+1.45%",
+    "manufacturer": "Labaid Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9551,
+    "name": "Hexil",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Al-Madina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9552,
+    "name": "Hexihygin",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Euro Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9553,
+    "name": "Hexigen",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Biogen Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9554,
+    "name": "Hexigard",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Sharif Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9555,
+    "name": "Hexidine",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Goodman Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9556,
+    "name": "HexyClore",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9557,
+    "name": "Hexizen",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Zenith Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9558,
+    "name": "Hexitane",
+    "ingredient": "Chlorhexidine Gluconate [1%]",
+    "strength": "1%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9559,
+    "name": "Hexisol",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9560,
+    "name": "Hexiscrub",
+    "ingredient": "Chlorhexidine Gluconate [4%]",
+    "strength": "4%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9561,
+    "name": "Hexirub",
+    "ingredient": "Isopropyl Alcohol + Hydrogen Peroxide + Glycerol",
+    "strength": "75%+0.125%+1.45%",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9562,
+    "name": "Hexirest",
+    "ingredient": "Trihexyphenidyl Hydrochloride",
+    "strength": "5 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9563,
+    "name": "Hexirest",
+    "ingredient": "Trihexyphenidyl Hydrochloride",
+    "strength": "2 mg",
+    "manufacturer": "Everest Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 9564,
+    "name": "Hexicord",
+    "ingredient": "Chlorhexidine Gluconate [7.1%]",
+    "strength": "7.10%",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9565,
+    "name": "Hexicon",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9566,
+    "name": "Hexaxim",
+    "ingredient": "Diphtheria, Tetanus, Pertussis, Hepatitis B, Poliomyelitis, Influenzae Vaccine",
+    "strength": "0.5 ml/prefilled syringe",
+    "manufacturer": "Synovia pharma plc",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9567,
+    "name": "Hexasia",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Pharmasia Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9568,
+    "name": "Hexaplex",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9569,
+    "name": "Hertinib",
+    "ingredient": "Neratinib",
+    "strength": "40 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9570,
+    "name": "Hi-mox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9571,
+    "name": "Hi-mox",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 9572,
+    "name": "Hi-met",
+    "ingredient": "Metformin Hydrochloride",
+    "strength": "850 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 9573,
+    "name": "Hi-Lac",
+    "ingredient": "Ketorolac Tromethamine",
+    "strength": "10 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9574,
+    "name": "Hi-Floxin",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9575,
+    "name": "Hi-Flow D",
+    "ingredient": "Tamsulosin Hydrochloride + Dutasteride",
+    "strength": "0.4 mg+0.5 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 9576,
+    "name": "Hi-Flow",
+    "ingredient": "Tamsulosin  Hydrochloride",
+    "strength": "0.4 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9577,
+    "name": "Hi-Fenac TR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 9578,
+    "name": "Hi-Fenac",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "50 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.5
+  },
+  {
+    "id": 9579,
+    "name": "Hi-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "20000 IU",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 9580,
+    "name": "Hi-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "40000 IU",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 35.0
+  },
+  {
+    "id": 9581,
+    "name": "Hi-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "2000 IU",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 9582,
+    "name": "Hi-D",
+    "ingredient": "Colecalciferol [Vitamin D3]",
+    "strength": "200000 IU/ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9583,
+    "name": "Hi-clox",
+    "ingredient": "Cloxacillin Sodium",
+    "strength": "500 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9584,
+    "name": "Hi-clox",
+    "ingredient": "Cloxacillin Sodium",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9585,
+    "name": "Hi-cef",
+    "ingredient": "Cephalexin",
+    "strength": "500 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 10.5
+  },
+  {
+    "id": 9586,
+    "name": "Hiconcil",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9587,
+    "name": "Hiconcil",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9588,
+    "name": "Hiconcil",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "250 mg",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 3.45
+  },
+  {
+    "id": 9589,
+    "name": "Hiberix",
+    "ingredient": "Haemophilus Influenzae Type B Vaccine [Conjugated]",
+    "strength": "10 mcg/0.5 ml",
+    "manufacturer": "GlaxoSmithKline",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9590,
+    "name": "Hi-Vol",
+    "ingredient": "Hydroxyethyl Starch + Sodium Chloride",
+    "strength": "6%+0.9%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9591,
+    "name": "Hi-Trol",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 1.5
+  },
+  {
+    "id": 9592,
+    "name": "Hi-Trol",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9593,
+    "name": "Hi-mox DS",
+    "ingredient": "Amoxicillin Trihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9594,
+    "name": "Hi-cef",
+    "ingredient": "Cephalexin",
+    "strength": "125 mg/5 ml",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9595,
+    "name": "Hi-C",
+    "ingredient": "Vitamin C [Ascorbic acid]",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9596,
+    "name": "Hi Tac",
+    "ingredient": "Ranitidine Hydrochloride",
+    "strength": "150 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 9597,
+    "name": "Hi Gel",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide",
+    "strength": "250 mg+400 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.52
+  },
+  {
+    "id": 9598,
+    "name": "Hi Floxin",
+    "ingredient": "Sulphamethoxazole + Trimethoprim",
+    "strength": "400 mg+80 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9599,
+    "name": "Hi Floxin",
+    "ingredient": "Sulphamethoxazole + Trimethoprim",
+    "strength": "(200 mg+40 mg)/5 ml",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9600,
+    "name": "Histal",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9601,
+    "name": "Histafen",
+    "ingredient": "Fexofenadine Hydrochloride",
+    "strength": "120 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 9602,
+    "name": "Histadyl",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "4 mg",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.2
+  },
+  {
+    "id": 9603,
+    "name": "Histadyl",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9604,
+    "name": "Histaco",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Supreme Pharmaceutical Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9605,
+    "name": "Histacin",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "10 mg/ml",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9606,
+    "name": "Histacin",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9607,
+    "name": "Histacin",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "4 mg",
+    "manufacturer": "Jayson Pharmaceuticals Ltd.",
+    "unitPrice": 0.29
+  },
+  {
+    "id": 9608,
+    "name": "Histacet",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "10 mg",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 2.0
+  },
+  {
+    "id": 9609,
+    "name": "Histacet",
+    "ingredient": "Cetirizine Hydrochloride",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Medimet Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9610,
+    "name": "Hison",
+    "ingredient": "Hydrocortisone",
+    "strength": "100 mg/2 ml",
+    "manufacturer": "ACI Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9611,
+    "name": "Hisnul",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9612,
+    "name": "Hiprex",
+    "ingredient": "Betacarotene + Vitamin C + Vitamin E",
+    "strength": "6 mg+200 mg+50 mg",
+    "manufacturer": "Kumudini Pharma Ltd.",
+    "unitPrice": 2.5
+  },
+  {
+    "id": 9613,
+    "name": "Hipre Plus",
+    "ingredient": "Amlodipine Besilate + Atenolol",
+    "strength": "5 mg+50 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9614,
+    "name": "Hipre",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "10 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 7.0
+  },
+  {
+    "id": 9615,
+    "name": "Hipre",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "5 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9616,
+    "name": "Histalex",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "4 mg",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.3
+  },
+  {
+    "id": 9617,
+    "name": "Histalex",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "ACME Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9618,
+    "name": "Histal",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "4 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.21
+  },
+  {
+    "id": 9619,
+    "name": "Hiprazole",
+    "ingredient": "Pantoprazole Sodium Sesquihydrate",
+    "strength": "20 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9620,
+    "name": "Hiposul",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9621,
+    "name": "Hiposul",
+    "ingredient": "Vitamin B complex",
+    "strength": NaN,
+    "manufacturer": "Gaco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9622,
+    "name": "Hipomax",
+    "ingredient": "Methenamine Hippurate",
+    "strength": "1 gm",
+    "manufacturer": "Nuvista Pharma Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 9623,
+    "name": "Hiflox-XR",
+    "ingredient": "Ciprofloxacin",
+    "strength": "1000 mg",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 20.0
+  },
+  {
+    "id": 9624,
+    "name": "Hiflox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9625,
+    "name": "Hiflox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "500 mg",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 8.7
+  },
+  {
+    "id": 9626,
+    "name": "Hiflox",
+    "ingredient": "Ciprofloxacin",
+    "strength": "750 mg",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 12.05
+  },
+  {
+    "id": 9627,
+    "name": "Hifenac",
+    "ingredient": "Aceclofenac",
+    "strength": "100 mg",
+    "manufacturer": "Doctor TIMS Pharmaceuticals Ltd.",
+    "unitPrice": 4.02
+  },
+  {
+    "id": 9628,
+    "name": "Hidin",
+    "ingredient": "Povidone Iodine",
+    "strength": "5% w/w",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9629,
+    "name": "Hidin",
+    "ingredient": "Povidone Iodine",
+    "strength": "1% w/v",
+    "manufacturer": "Medicon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9630,
+    "name": "HMG",
+    "ingredient": "Human Menopausal Gonadotrophin",
+    "strength": "75 IU/vial",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9631,
+    "name": "HK",
+    "ingredient": "Omeprazole",
+    "strength": "20 mg",
+    "manufacturer": "Apollo Pharmaceutical Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9632,
+    "name": "Hizin",
+    "ingredient": "Vitamin B Complex + Zinc",
+    "strength": NaN,
+    "manufacturer": "Monicopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9633,
+    "name": "Hitflam-SR",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "100 mg",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 3.05
+  },
+  {
+    "id": 9634,
+    "name": "Hitflam",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "75 mg/3 ml",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9635,
+    "name": "Hitflam",
+    "ingredient": "Diclofenac Sodium",
+    "strength": "50 mg",
+    "manufacturer": "Ambee Pharmaceuticals Ltd.",
+    "unitPrice": 0.84
+  },
+  {
+    "id": 9636,
+    "name": "Hitagen",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9637,
+    "name": "Hitagen",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "4 mg",
+    "manufacturer": "General Pharmaceuticals Ltd.",
+    "unitPrice": 0.2
+  },
+  {
+    "id": 9638,
+    "name": "Histosin",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Aexim Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9639,
+    "name": "Histosin",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "4 mg",
+    "manufacturer": "Aexim Pharmaceuticals Ltd.",
+    "unitPrice": 0.16
+  },
+  {
+    "id": 9640,
+    "name": "Histin",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "4 mg",
+    "manufacturer": "Apollo Pharmaceutical Ltd.",
+    "unitPrice": 0.21
+  },
+  {
+    "id": 9641,
+    "name": "Histin",
+    "ingredient": "Promethazine Hydrochloride",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Apollo Pharmaceutical Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9642,
+    "name": "Histerzin",
+    "ingredient": "Promethazine Hydrochloride",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9643,
+    "name": "Histavil",
+    "ingredient": "Promethazine Hydrochloride",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9644,
+    "name": "Histatab",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "4 mg",
+    "manufacturer": "Bristol Pharmaceuticals Ltd.",
+    "unitPrice": 0.2
+  },
+  {
+    "id": 9645,
+    "name": "Histason",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "4 mg",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.18
+  },
+  {
+    "id": 9646,
+    "name": "Holoxan",
+    "ingredient": "Ifosfamide",
+    "strength": "2 gm/vial",
+    "manufacturer": "Baxter",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9647,
+    "name": "Holicef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9648,
+    "name": "Holicef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "1 gm/vial",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9649,
+    "name": "Holicef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "250 mg/vial",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9650,
+    "name": "Holicef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9651,
+    "name": "Holicef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "500 mg/vial",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9652,
+    "name": "Holicef",
+    "ingredient": "Ceftriaxone Sodium",
+    "strength": "2 gm/vial",
+    "manufacturer": "Concord Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9653,
+    "name": "Histason",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Hudson Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9654,
+    "name": "Histasip",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Aztec Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9655,
+    "name": "Histaphen",
+    "ingredient": "Promethazine Hydrochloride",
+    "strength": "5 mg/5 ml",
+    "manufacturer": "Seema Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9656,
+    "name": "Histanol",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9657,
+    "name": "Histanol",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "4 mg",
+    "manufacturer": "Chemist Laboratories  Ltd.",
+    "unitPrice": 0.2
+  },
+  {
+    "id": 9658,
+    "name": "Histamin",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "2 mg/5 ml",
+    "manufacturer": "Reliance Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9659,
+    "name": "Histamin",
+    "ingredient": "Chlorpheniramine Maleate",
+    "strength": "4 mg",
+    "manufacturer": "Reliance Pharmaceuticals Ltd.",
+    "unitPrice": 0.2
+  },
+  {
+    "id": 9660,
+    "name": "Humalog Mix",
+    "ingredient": "Insulin Lispro Protamine + Insulin Lispro",
+    "strength": "75%+25%",
+    "manufacturer": "Eli Lilly and Company",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9661,
+    "name": "Humalog",
+    "ingredient": "Insulin Lispro",
+    "strength": "100 unit/ml",
+    "manufacturer": "Eli Lilly and Company",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9662,
+    "name": "Humalog",
+    "ingredient": "Insulin Lispro",
+    "strength": "100 unit/ml",
+    "manufacturer": "Eli Lilly and Company",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9663,
+    "name": "Humaglobin",
+    "ingredient": "Human Immunoglobulin-G [IgG]",
+    "strength": "250 mg/5 ml",
+    "manufacturer": "City Overseas Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9664,
+    "name": "Humaglobin",
+    "ingredient": "Human Immunoglobulin-G [IgG]",
+    "strength": "500 mg/10 ml",
+    "manufacturer": "City Overseas Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9665,
+    "name": "HTZ",
+    "ingredient": "Hydrochlorothiazide",
+    "strength": "25 mg",
+    "manufacturer": "UniMed UniHealth",
+    "unitPrice": 0.7
+  },
+  {
+    "id": 9666,
+    "name": "HPR-DS",
+    "ingredient": "Mefenamic acid",
+    "strength": "500 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 5.9
+  },
+  {
+    "id": 9667,
+    "name": "HPR",
+    "ingredient": "Mefenamic acid",
+    "strength": "50 mg/5 ml",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9668,
+    "name": "HPR",
+    "ingredient": "Mefenamic acid",
+    "strength": "250 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 3.0
+  },
+  {
+    "id": 9669,
+    "name": "HPC DS",
+    "ingredient": "Hydroxyprogesterone Caproate",
+    "strength": "500 mg/2 ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9670,
+    "name": "HPC",
+    "ingredient": "Hydroxyprogesterone Caproate",
+    "strength": "250 mg/ml",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9671,
+    "name": "Hopso-VL",
+    "ingredient": "Sofosbuvir + Velpatasvir",
+    "strength": "400 mg+100 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 1000.0
+  },
+  {
+    "id": 9672,
+    "name": "Hopso-LP",
+    "ingredient": "Ledipasvir + Sofosbuvir",
+    "strength": "90 mg+400 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 1000.0
+  },
+  {
+    "id": 9673,
+    "name": "HopSo",
+    "ingredient": "Sofosbuvir",
+    "strength": "400 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 450.0
+  },
+  {
+    "id": 9674,
+    "name": "Hopetavir",
+    "ingredient": "Sofosbuvir",
+    "strength": "400 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 600.0
+  },
+  {
+    "id": 9675,
+    "name": "Honycol",
+    "ingredient": "Glycerol + Liquid Sugar",
+    "strength": "(0.75 ml+1.93 ml)/5 ml",
+    "manufacturer": "Renata Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9676,
+    "name": "Humulin R",
+    "ingredient": "Insulin Human [Fast-Acting]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Eli Lilly and Company",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9677,
+    "name": "Humulin N",
+    "ingredient": "Insulin Human [Long-Acting]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Eli Lilly and Company",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9678,
+    "name": "Humulin N",
+    "ingredient": "Insulin Human [Long-Acting]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Eli Lilly and Company",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9679,
+    "name": "Humulin",
+    "ingredient": "Insulin Human [rDNA] + Isophane Insulin Human",
+    "strength": "30%+70% in 100 IU/ml",
+    "manufacturer": "Eli Lilly and Company",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9680,
+    "name": "Humulin",
+    "ingredient": "Insulin Human [rDNA] + Isophane Insulin Human",
+    "strength": "30%+70% in 100 IU/ml",
+    "manufacturer": "Eli Lilly and Company",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9681,
+    "name": "Humphry",
+    "ingredient": "Calcium Orotate",
+    "strength": "740 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9682,
+    "name": "Humphry",
+    "ingredient": "Calcium Orotate",
+    "strength": "400 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 8.02
+  },
+  {
+    "id": 9683,
+    "name": "Human Albumin",
+    "ingredient": "Albumin (Human)",
+    "strength": "20%",
+    "manufacturer": "City Overseas Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9684,
+    "name": "Human Albumin",
+    "ingredient": "Albumin (Human)",
+    "strength": "20%",
+    "manufacturer": "CSL Behring",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9685,
+    "name": "Humalog Mix",
+    "ingredient": "Insulin Lispro Protamine + Insulin Lispro",
+    "strength": "50%+50%",
+    "manufacturer": "Eli Lilly and Company",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9686,
+    "name": "Humalog Mix",
+    "ingredient": "Insulin Lispro Protamine + Insulin Lispro",
+    "strength": "75%+25%",
+    "manufacturer": "Eli Lilly and Company",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9687,
+    "name": "Humalog Mix",
+    "ingredient": "Insulin Lispro Protamine + Insulin Lispro",
+    "strength": "50%+50%",
+    "manufacturer": "Eli Lilly and Company",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9688,
+    "name": "Homatropine",
+    "ingredient": "Homatropine Hydrobromide",
+    "strength": "2%",
+    "manufacturer": "Reman Drug Laboratories Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9689,
+    "name": "Holoxan",
+    "ingredient": "Ifosfamide",
+    "strength": "1 gm/vial",
+    "manufacturer": "Baxter",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9690,
+    "name": "HYLO-GEL",
+    "ingredient": "Sodium Hyaluronate (Ophthalmic)",
+    "strength": "0.20%",
+    "manufacturer": "ZAS Corporation",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9691,
+    "name": "HYLO-COMOD",
+    "ingredient": "Sodium Hyaluronate (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "ZAS Corporation",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9692,
+    "name": "Hyginol",
+    "ingredient": "Chlorhexidine Gluconate + Cetrimide",
+    "strength": "0.3%+3%",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9693,
+    "name": "Hyginol",
+    "ingredient": "Chlorhexidine Hydrochloride + Cetrimide",
+    "strength": "0.1%+0.5%",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9694,
+    "name": "Hyginex Plus",
+    "ingredient": "Chlorhexidine Gluconate + Isopropyl alcohol",
+    "strength": "0.5%+70%",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9695,
+    "name": "Hyginex",
+    "ingredient": "Ethyl Alcohol + Hydrogen peroxide + Glycerol",
+    "strength": "96%+3%+98%",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9696,
+    "name": "Hygea Gold",
+    "ingredient": "Multivitamin & Multimineral [A-Z gold preparation]",
+    "strength": NaN,
+    "manufacturer": "Somatec Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 9697,
+    "name": "Hydroquin",
+    "ingredient": "Hydroxychloroquine Sulphate",
+    "strength": "200 mg",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 12.0
+  },
+  {
+    "id": 9698,
+    "name": "Hydronix",
+    "ingredient": "Hydroxyurea",
+    "strength": "500 mg",
+    "manufacturer": "Beacon Pharmaceuticals Ltd.",
+    "unitPrice": 15.0
+  },
+  {
+    "id": 9699,
+    "name": "Hydromer",
+    "ingredient": "Hypromellose",
+    "strength": "0.30%",
+    "manufacturer": "Ibn Sina Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9700,
+    "name": "Hydrocortisone",
+    "ingredient": "Hydrocortisone",
+    "strength": "100 mg/2 ml",
+    "manufacturer": "Rotexmedica GmbH, Germany",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9701,
+    "name": "Hydrocort",
+    "ingredient": "Hydrocortisone Acetate",
+    "strength": "1%",
+    "manufacturer": "Alco Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9702,
+    "name": "Hydrocid",
+    "ingredient": "Aluminium Hydroxide + Magnesium Hydroxide",
+    "strength": "(175 mg+225 mg)/5 ml",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9703,
+    "name": "Hydrason",
+    "ingredient": "Hydrocortisone",
+    "strength": "20 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9704,
+    "name": "Hydrason",
+    "ingredient": "Hydrocortisone",
+    "strength": "10 mg",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 3.5
+  },
+  {
+    "id": 9705,
+    "name": "Hydrason",
+    "ingredient": "Hydrocortisone",
+    "strength": "100 mg/2 ml",
+    "manufacturer": "Drug International Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9706,
+    "name": "Hypersol",
+    "ingredient": "Sodium Chloride (Ophthalmic Solution)",
+    "strength": "5%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9707,
+    "name": "Hyperoxi",
+    "ingredient": "Hydrogen peroxide",
+    "strength": "12 ml/100 ml",
+    "manufacturer": "Momotaz Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9708,
+    "name": "Hypen SR",
+    "ingredient": "Indapamide",
+    "strength": "1.5 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 6.0
+  },
+  {
+    "id": 9709,
+    "name": "Hypace",
+    "ingredient": "Ramipril",
+    "strength": "5 mg",
+    "manufacturer": "Techno Drugs Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 9710,
+    "name": "Hyloron",
+    "ingredient": "Sodium Hyaluronate (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9711,
+    "name": "Hyloron",
+    "ingredient": "Sodium Hyaluronate (Ophthalmic)",
+    "strength": "0.20%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9712,
+    "name": "Hybucin",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "10 mg",
+    "manufacturer": "Supreme Pharmaceutical Ltd.",
+    "unitPrice": 1.6
+  },
+  {
+    "id": 9713,
+    "name": "Hybrox",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "6 mg/ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9714,
+    "name": "Hybrox",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "15 mg/5 ml",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9715,
+    "name": "Hybrox",
+    "ingredient": "Ambroxol Hydrochloride",
+    "strength": "75 mg",
+    "manufacturer": "Kemiko Pharmaceuticals Ltd.",
+    "unitPrice": 5.0
+  },
+  {
+    "id": 9716,
+    "name": "Hyalgun",
+    "ingredient": "Sodium Hyaluronate (Injection)",
+    "strength": "0.20%",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9717,
+    "name": "Hunycof",
+    "ingredient": "Glycerol + Liquid Sugar",
+    "strength": "(0.75 ml+1.93 ml)/5 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9718,
+    "name": "Hunny",
+    "ingredient": "Glycerol + Liquid Sugar",
+    "strength": "(0.75 ml+1.93 ml)/5 ml",
+    "manufacturer": "Eskayef Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9719,
+    "name": "Humulin R",
+    "ingredient": "Insulin Human [Fast-Acting]",
+    "strength": "100 IU/ml",
+    "manufacturer": "Eli Lilly and Company",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9720,
+    "name": "Hyxim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "100 mg/5 ml",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9721,
+    "name": "Hyxim",
+    "ingredient": "Cefixime Trihydrate",
+    "strength": "200 mg",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 25.0
+  },
+  {
+    "id": 9722,
+    "name": "Hysopan",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "20 mg/ml",
+    "manufacturer": "Rephco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9723,
+    "name": "Hysomide",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "20 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 13.64
+  },
+  {
+    "id": 9724,
+    "name": "Hysomide",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "20 mg/ml",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9725,
+    "name": "Hysomide",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "10 mg",
+    "manufacturer": "Opsonin Pharma Ltd.",
+    "unitPrice": 6.9
+  },
+  {
+    "id": 9726,
+    "name": "Hysoma",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "10 mg",
+    "manufacturer": "Modern Pharmaceuticals Ltd.",
+    "unitPrice": 1.67
+  },
+  {
+    "id": 9727,
+    "name": "Hysocin",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "10 mg",
+    "manufacturer": "Pharmadesh Laboratories Ltd.",
+    "unitPrice": 3.44
+  },
+  {
+    "id": 9728,
+    "name": "Hysin",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "20 mg/ml",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9729,
+    "name": "Hysin",
+    "ingredient": "Hyoscine Butylbromide",
+    "strength": "10 mg",
+    "manufacturer": "Edruc Limited",
+    "unitPrice": 3.48
+  },
+  {
+    "id": 9730,
+    "name": "Hyronate",
+    "ingredient": "Sodium Hyaluronate (Injection)",
+    "strength": "0.20%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9731,
+    "name": "Hyronate",
+    "ingredient": "Sodium Hyaluronate (Ophthalmic)",
+    "strength": "0.10%",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9732,
+    "name": "Hyprosol",
+    "ingredient": "Hypromellose",
+    "strength": "0.30%",
+    "manufacturer": "Beximco Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9733,
+    "name": "Hyprogel",
+    "ingredient": "Hypromellose",
+    "strength": "0.30%",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9734,
+    "name": "Hypro Extra",
+    "ingredient": "Carboxymethylcellulose Sodium + Hypromellose",
+    "strength": "0.25%+0.3%",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9735,
+    "name": "Hypro",
+    "ingredient": "Hypromellose",
+    "strength": "0.50%",
+    "manufacturer": "Nipa Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9738,
+    "name": "Hyzith",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "500 mg",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 30.0
+  },
+  {
+    "id": 9739,
+    "name": "Hyzith",
+    "ingredient": "Azithromycin Dihydrate",
+    "strength": "200 mg/5 ml",
+    "manufacturer": "Millat Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9740,
+    "name": "Hypoten",
+    "ingredient": "Amlodipine Besilate",
+    "strength": "5 mg",
+    "manufacturer": "Cosmic Pharma Ltd.",
+    "unitPrice": 4.0
+  },
+  {
+    "id": 9741,
+    "name": "Hypose",
+    "ingredient": "Hypromellose",
+    "strength": "0.30%",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9742,
+    "name": "Hypophos",
+    "ingredient": "Calcium Acetate",
+    "strength": "667 mg",
+    "manufacturer": "Popular Pharmaceuticals Ltd.",
+    "unitPrice": 5.52
+  },
+  {
+    "id": 9743,
+    "name": "Hyponor",
+    "ingredient": "Norepinephrine",
+    "strength": "2 mg/2 ml",
+    "manufacturer": "Square Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9744,
+    "name": "Hypomer",
+    "ingredient": "Hypromellose + Carbomer",
+    "strength": "0.3%+0.22%",
+    "manufacturer": "Aristopharma Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9745,
+    "name": "Hypnofast",
+    "ingredient": "Midazolam",
+    "strength": "5 mg/ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9746,
+    "name": "Hypnofast",
+    "ingredient": "Midazolam",
+    "strength": "15 mg/3 ml",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 0.0
+  },
+  {
+    "id": 9747,
+    "name": "Hypnofast",
+    "ingredient": "Midazolam",
+    "strength": "7.5 mg",
+    "manufacturer": "Incepta Pharmaceuticals Ltd.",
+    "unitPrice": 8.0
+  },
+  {
+    "id": 9748,
+    "name": "Hypnocum",
+    "ingredient": "Midazolam",
+    "strength": "7.5 mg",
+    "manufacturer": "Healthcare Pharmaceuticals Ltd.",
+    "unitPrice": 10.0
+  },
+  {
+    "id": 9749,
+    "name": "Hypezide",
+    "ingredient": "Hydrochlorothiazide",
+    "strength": "50 mg",
+    "manufacturer": "Pacific Pharmaceuticals Ltd.",
+    "unitPrice": 1.0
+  }
+]
