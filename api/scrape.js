@@ -1,7 +1,8 @@
 const axios = require('axios');
 const cheerio = require('cheerio');
+const { URLSearchParams } = require('url');
 
-// This is a Vercel Serverless Function
+// This Vercel Serverless Function scrapes the DGDA website
 export default async function handler(request, response) {
     const { q } = request.query;
 
@@ -9,16 +10,18 @@ export default async function handler(request, response) {
         return response.status(400).json({ error: 'Search query "q" is required.' });
     }
 
-    const searchUrl = `https://medex.com.bd/search?q=${encodeURIComponent(q)}`;
+    const searchUrl = 'https://dgdagov.info/index.php/search-price';
 
     try {
-        const { data: html } = await axios.get(searchUrl, {
+        // The DGDA website uses a POST request to submit the search form.
+        // We need to simulate this by sending form data.
+        const params = new URLSearchParams();
+        params.append('name', q);
+
+        const { data: html } = await axios.post(searchUrl, params, {
             headers: {
-                // Use a more modern and common user-agent to better mimic a real browser
+                'Content-Type': 'application/x-www-form-urlencoded',
                 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36',
-                'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,image/apng,*/*;q=0.8',
-                'Accept-Language': 'en-US,en;q=0.9',
-                'Connection': 'keep-alive',
             }
         });
 
@@ -26,25 +29,29 @@ export default async function handler(request, response) {
         const medicines = [];
         let idCounter = 1;
 
-        $('.product-item-container').each((_, el) => {
-            const container = $(el);
-            const name = container.find('h3.product-title a').text().trim();
-            const ingredient = container.find('div.product-sub-title').text().trim();
-            const priceText = container.find('.product-price').first().text().trim();
-            const unitPriceMatch = priceText.match(/৳\s*([\d.]+)/);
-            const unitPrice = unitPriceMatch ? parseFloat(unitPriceMatch[1]) : 0;
-            const unitsPerStrip = 10;
-            const stripPrice = unitPrice * unitsPerStrip;
+        // The results are in a table with the class 'table-striped'
+        $('.table-striped tbody tr').each((_, el) => {
+            const columns = $(el).find('td');
+            if (columns.length >= 5) {
+                const genericName = $(columns[0]).text().trim();
+                const brandName = $(columns[1]).text().trim();
+                const strength = $(columns[3]).text().trim();
+                const priceText = $(columns[4]).text().trim();
 
-            if (name && unitPrice > 0) {
-                 medicines.push({
-                    id: idCounter++,
-                    name,
-                    ingredient,
-                    unitPrice,
-                    stripPrice,
-                    unitsPerStrip,
-                });
+                // Clean the price text to get only the number
+                const unitPrice = parseFloat(priceText.replace(/[^0-9.]/g, ''));
+
+                if (brandName && !isNaN(unitPrice) && unitPrice > 0) {
+                    medicines.push({
+                        id: idCounter++,
+                        name: brandName,
+                        ingredient: `${genericName} (${strength})`,
+                        unitPrice: unitPrice,
+                        // Assume 10 units per strip as this data is not on the site
+                        unitsPerStrip: 10, 
+                        stripPrice: unitPrice * 10 
+                    });
+                }
             }
         });
         
@@ -52,8 +59,7 @@ export default async function handler(request, response) {
 
     } catch (error) {
         console.error('Scraping failed:', error.message);
-        // Send a more specific error back to the frontend
-        return response.status(500).json({ error: 'Failed to fetch data from the external site. It may be temporarily down or blocking requests.' });
+        return response.status(500).json({ error: 'Failed to fetch data from the DGDA website.' });
     }
 }
 
