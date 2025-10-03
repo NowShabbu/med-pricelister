@@ -6,14 +6,10 @@
     <title>Medicine Pricelist Generator</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
-      // This config script tells Tailwind to use the 'class' strategy for dark mode.
-      tailwind.config = {
-        darkMode: 'class',
-      }
+      tailwind.config = { darkMode: 'class' }
     </script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <script>
-        // Set theme on initial load to prevent flash
         if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
             document.documentElement.classList.add('dark');
         } else {
@@ -21,29 +17,12 @@
         }
     </script>
     <style>
-        body {
-            font-family: 'Inter', sans-serif;
-        }
-        /* Custom styles for search input to hide default cancel icon */
-        input[type="search"]::-webkit-search-decoration,
-        input[type="search"]::-webkit-search-cancel-button,
-        input[type="search"]::-webkit-search-results-button,
-        input[type="search"]::-webkit-search-results-decoration {
-          -webkit-appearance:none;
-        }
+        body { font-family: 'Inter', sans-serif; }
+        input[type="search"]::-webkit-search-cancel-button { -webkit-appearance:none; }
         @media print {
-            body * {
-                visibility: hidden;
-            }
-            .receipt-modal-content, .receipt-modal-content * {
-                visibility: visible;
-            }
-            .receipt-modal-content {
-                position: absolute;
-                left: 0;
-                top: 0;
-                width: 100%;
-            }
+            body * { visibility: hidden; }
+            .receipt-modal-content, .receipt-modal-content * { visibility: visible; }
+            .receipt-modal-content { position: absolute; left: 0; top: 0; width: 100%; }
         }
     </style>
 </head>
@@ -54,40 +33,30 @@
             <h1 class="text-3xl md:text-4xl font-bold text-teal-600 dark:text-teal-400">Medicine Pricelist Generator</h1>
             <p class="text-gray-600 dark:text-gray-400 mt-2">Search for medicines, add them to your list, and generate a receipt.</p>
             <p class="text-xs text-gray-500 dark:text-gray-500 mt-1">Live data sourced from Medex for demonstration purposes.</p>
-            
-            <!-- Dark Mode Toggle -->
             <div class="absolute top-0 right-0">
-                <button id="theme-toggle" class="p-2 rounded-full text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-300 dark:focus:ring-gray-600">
-                    <svg id="theme-toggle-dark-icon" class="w-6 h-6 hidden" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
-                    <svg id="theme-toggle-light-icon" class="w-6 h-6 hidden" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm-.707 12.122l.707-.707a1 1 0 011.414 1.414l-.707.707a1 1 0 01-1.414-1.414zM4 11a1 1 0 100-2H3a1 1 0 100 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
+                <button id="theme-toggle" class="p-2 rounded-full text-gray-500 dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none">
+                    <svg id="theme-toggle-dark-icon" class="w-6 h-6 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+                    <svg id="theme-toggle-light-icon" class="w-6 h-6 hidden" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm-.707 12.122l.707-.707a1 1 0 011.414 1.414l-.707.707a1 1 0 01-1.414-1.414zM4 11a1 1 0 100-2H3a1 1 0 100 2h1z" fill-rule="evenodd" clip-rule="evenodd"></path></svg>
                 </button>
             </div>
         </header>
 
         <main class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            <!-- Medicine Selection Section -->
             <section class="lg:col-span-2 bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md">
                 <div class="flex justify-between items-center mb-4 border-b border-gray-200 dark:border-gray-700 pb-2">
                     <h2 class="text-2xl font-semibold">Search Medicines</h2>
                      <div class="relative">
                         <input type="search" id="search-box" placeholder="Start typing a medicine name..." class="w-64 pl-4 pr-10 py-2 border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 rounded-full focus:ring-2 focus:ring-teal-500 focus:border-teal-500">
-                        <svg class="absolute right-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-                        </svg>
+                        <svg class="absolute right-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
                     </div>
                 </div>
-                <div id="loader" class="text-center p-8 hidden">
-                    <p>Searching...</p>
+                <div id="loader" class="text-center p-8 hidden"><p>Searching...</p></div>
+                <div id="medicine-list" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+                     <p id="search-prompt" class="col-span-full text-center text-gray-500 dark:text-gray-400 p-8">Please use the search bar to find medicines.</p>
                 </div>
-                <div id="medicine-list" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 min-h-[200px]">
-                     <p id="search-prompt" class="col-span-full text-center text-gray-500 dark:text-gray-400 p-8 self-center">Please use the search bar to find medicines.</p>
-                </div>
-                 <div id="no-results" class="text-center p-8 hidden">
-                    <p class="text-gray-500 dark:text-gray-400">No medicines found matching your search.</p>
-                </div>
+                 <div id="no-results" class="text-center p-8 hidden"><p class="text-gray-500 dark:text-gray-400">No medicines found matching your search.</p></div>
             </section>
 
-            <!-- Pricelist & Receipt Section -->
             <section class="lg:col-span-1 bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md h-fit sticky top-8">
                 <h2 class="text-2xl font-semibold mb-4 border-b border-gray-200 dark:border-gray-700 pb-2">Your List</h2>
                 <div id="prescription-list" class="mb-4 max-h-96 overflow-y-auto">
@@ -95,11 +64,7 @@
                 </div>
 
                 <div class="space-y-4">
-                    <div class="flex items-center">
-                        <label for="commission" class="mr-2 font-medium">Commission (%):</label>
-                        <input type="number" id="commission" value="0" min="0" max="100" class="w-24 p-2 border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 rounded-md focus:ring-2 focus:ring-teal-500 focus:border-teal-500">
-                    </div>
-
+                    <div class="flex items-center"><label for="commission" class="mr-2 font-medium">Commission (%):</label><input type="number" id="commission" value="0" min="0" max="100" class="w-24 p-2 border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 rounded-md focus:ring-2 focus:ring-teal-500 focus:border-teal-500"></div>
                     <div class="bg-gray-100 dark:bg-gray-700 p-4 rounded-lg text-right">
                         <div class="text-lg">Subtotal: <span id="subtotal" class="font-semibold">৳0.00</span></div>
                         <div class="text-sm text-red-500 dark:text-red-400">Commission Deduction: <span id="commission-deduction" class="font-semibold">- ৳0.00</span></div>
@@ -109,22 +74,26 @@
                 </div>
 
                 <div class="mt-6 flex space-x-2">
-                    <button id="generate-receipt" class="w-full bg-teal-600 text-white py-2 px-4 rounded-md hover:bg-teal-700 transition duration-300 disabled:bg-gray-400 dark:disabled:bg-gray-600" disabled>Generate Receipt</button>
-                    <button id="reset-list" class="w-full bg-gray-600 text-white py-2 px-4 rounded-md hover:bg-gray-700 transition duration-300 disabled:bg-gray-400 dark:disabled:bg-gray-600" disabled>Reset</button>
+                    <button id="generate-receipt" class="w-full bg-teal-600 text-white py-2 px-4 rounded-md hover:bg-teal-700 disabled:bg-gray-400 dark:disabled:bg-gray-600" disabled>Generate</button>
+                    <button id="reset-list" class="w-full bg-gray-600 text-white py-2 px-4 rounded-md hover:bg-gray-700 disabled:bg-gray-400 dark:disabled:bg-gray-600" disabled>Reset</button>
                 </div>
             </section>
         </main>
     </div>
 
-    <!-- Receipt Modal -->
+    <footer class="text-center py-4 mt-8 border-t border-gray-200 dark:border-gray-700">
+        <p class="text-sm text-gray-500 dark:text-gray-400">
+            Credit: MedEx | Xed Tech. | Ahmed Shabbib
+        </p>
+    </footer>
+
+    <!-- Modals (Receipt, Confirmation) -->
     <div id="receiptModal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 hidden">
         <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl w-full max-w-lg p-6 relative">
-             <div class="receipt-modal-content text-gray-800 dark:text-gray-200">
+            <div class="receipt-modal-content text-gray-800 dark:text-gray-200">
                 <h2 class="text-2xl font-bold text-center mb-4">Medical Receipt</h2>
                 <p class="text-center text-sm text-gray-500 dark:text-gray-400 mb-4">Date: <span id="receipt-date"></span></p>
-                <div id="receipt-items" class="mb-4">
-                    <!-- Receipt items will be injected here -->
-                </div>
+                <div id="receipt-items" class="mb-4"></div>
                 <div class="border-t border-gray-200 dark:border-gray-700 pt-4 text-right">
                     <p>Subtotal: <strong id="receipt-subtotal"></strong></p>
                     <p class="text-red-600 dark:text-red-400">Commission (<span id="receipt-commission-percent"></span>%): <strong id="receipt-commission-deduction"></strong></p>
@@ -133,13 +102,11 @@
                 <p class="text-xs text-gray-400 dark:text-gray-500 text-center mt-6">Thank you!</p>
             </div>
             <div class="mt-6 flex justify-end space-x-2 print:hidden">
-                <button id="print-receipt" class="bg-blue-600 text-white py-2 px-4 rounded-md hover:bg-blue-700">Print / Save as PDF</button>
+                <button id="print-receipt" class="bg-blue-600 text-white py-2 px-4 rounded-md hover:bg-blue-700">Print</button>
                 <button id="close-receipt" class="bg-gray-300 text-gray-800 dark:bg-gray-600 dark:text-gray-200 py-2 px-4 rounded-md hover:bg-gray-400 dark:hover:bg-gray-500">Close</button>
             </div>
         </div>
     </div>
-
-    <!-- Confirmation Modal -->
     <div id="confirmModal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 hidden">
         <div class="bg-white dark:bg-gray-800 rounded-lg shadow-xl w-full max-w-sm p-6">
             <h3 class="text-lg font-semibold mb-4" id="confirm-title">Are you sure?</h3>
@@ -151,10 +118,8 @@
         </div>
     </div>
 
-
     <script>
     document.addEventListener('DOMContentLoaded', () => {
-        // DOM Elements
         const medicineListContainer = document.getElementById('medicine-list');
         const prescriptionListContainer = document.getElementById('prescription-list');
         const commissionInput = document.getElementById('commission');
@@ -175,12 +140,10 @@
         const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
         const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
 
-        // State
         let prescription = [];
-        let searchResults = []; // Holds the latest search results from the API
-        let searchTimeout;      // To prevent API calls on every keystroke (debounce)
+        let searchResults = [];
+        let searchTimeout;
 
-        // --- Theme Toggle Logic ---
         function updateThemeIcon() {
             if (document.documentElement.classList.contains('dark')) {
                 themeToggleLightIcon.classList.remove('hidden');
@@ -190,24 +153,19 @@
                 themeToggleDarkIcon.classList.remove('hidden');
             }
         }
-        
         themeToggleBtn.addEventListener('click', () => {
             const isDark = document.documentElement.classList.toggle('dark');
             localStorage.setItem('theme', isDark ? 'dark' : 'light');
             updateThemeIcon();
         });
 
-        // --- Core Functions ---
         function renderMedicines(medicines) {
             medicineListContainer.innerHTML = '';
             searchPrompt.classList.add('hidden');
-
+            noResultsEl.classList.add('hidden');
             if (medicines.length === 0) {
                 noResultsEl.classList.remove('hidden');
-            } else {
-                noResultsEl.classList.add('hidden');
             }
-
             medicines.forEach(med => {
                 const isAdded = prescription.some(item => item.id === med.id);
                 const card = document.createElement('div');
@@ -226,21 +184,18 @@
                 `;
                 medicineListContainer.appendChild(card);
             });
-
             document.querySelectorAll('.add-btn').forEach(button => {
                 button.addEventListener('click', () => addMedicineToPrescription(parseInt(button.dataset.id)));
             });
         }
         
         function addMedicineToPrescription(medId) {
-            const existingMed = prescription.find(item => item.id === medId);
-            if (existingMed) return;
-            
+            if (prescription.some(item => item.id === medId)) return;
             const medToAdd = searchResults.find(m => m.id === medId);
             if (medToAdd) {
                 prescription.push({ ...medToAdd, units: 1, days: 1 });
                 updatePrescriptionList();
-                renderMedicines(searchResults); // Re-render to update button state
+                renderMedicines(searchResults);
             }
         }
 
@@ -262,10 +217,8 @@
                         </div>
                         <div class="flex items-center justify-between mt-2 text-sm">
                             <div class="flex items-center space-x-2">
-                                <label>Units:</label>
-                                <input type="number" min="1" value="${item.units}" data-index="${index}" class="quantity-input w-16 p-1 border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 rounded">
-                                <label>Days:</label>
-                                <input type="number" min="1" value="${item.days}" data-index="${index}" class="days-input w-16 p-1 border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 rounded">
+                                <label>Units:</label><input type="number" min="1" value="${item.units}" data-index="${index}" class="quantity-input w-16 p-1 border rounded">
+                                <label>Days:</label><input type="number" min="1" value="${item.days}" data-index="${index}" class="days-input w-16 p-1 border rounded">
                             </div>
                             <span class="font-semibold text-gray-700 dark:text-gray-300">৳${itemTotal.toFixed(2)}</span>
                         </div>
@@ -279,70 +232,55 @@
         }
         
         function updateTotals() {
-            let subtotal = 0;
-            prescription.forEach(item => {
-                subtotal += item.unitPrice * item.units * item.days;
-            });
-            
+            let subtotal = prescription.reduce((acc, item) => acc + (item.unitPrice * item.units * item.days), 0);
             const commissionPercent = parseFloat(commissionInput.value) || 0;
             const commissionDeduction = (subtotal * commissionPercent) / 100;
             const total = subtotal - commissionDeduction;
-
             subtotalEl.textContent = `৳${subtotal.toFixed(2)}`;
             commissionDeductionEl.textContent = `- ৳${commissionDeduction.toFixed(2)}`;
             totalPriceEl.textContent = `৳${total.toFixed(2)}`;
         }
 
-        // --- Event Listeners ---
         searchBox.addEventListener('input', () => {
             clearTimeout(searchTimeout);
             const searchTerm = searchBox.value.trim();
-
             if (searchTerm.length < 3) {
-                // Clear results if search term is too short
                 searchResults = [];
                 medicineListContainer.innerHTML = '';
                 noResultsEl.classList.add('hidden');
                 searchPrompt.classList.remove('hidden');
                 return;
             }
-
             loader.classList.remove('hidden');
             noResultsEl.classList.add('hidden');
             searchPrompt.classList.add('hidden');
             medicineListContainer.innerHTML = '';
-
-            // Debounce the API call
             searchTimeout = setTimeout(async () => {
                 try {
                     const response = await fetch(`/api/scrape?q=${encodeURIComponent(searchTerm)}`);
-                    if (!response.ok) {
-                        throw new Error('Network response was not ok');
-                    }
                     const data = await response.json();
-                    searchResults = data; // Store latest search results
-                    renderMedicines(searchResults);
+                    if (response.ok) {
+                        searchResults = data;
+                        renderMedicines(searchResults);
+                    } else {
+                        throw new Error(data.error || 'Unknown error occurred');
+                    }
                 } catch (error) {
                     console.error("Failed to fetch medicines:", error);
-                    noResultsEl.innerHTML = `<p class="text-red-500">Error fetching data. The external site may be blocking requests. Please try again later.</p>`;
+                    noResultsEl.innerHTML = `<p class="text-red-500">Error: ${error.message}. The site may be blocking requests.</p>`;
                     noResultsEl.classList.remove('hidden');
                 } finally {
                     loader.classList.add('hidden');
                 }
-            }, 500); // Wait 500ms after user stops typing
+            }, 500);
         });
 
         prescriptionListContainer.addEventListener('change', (e) => {
             const index = e.target.dataset.index;
             if (index === undefined) return;
-            
-            if (e.target.classList.contains('quantity-input')) {
-                prescription[index].units = parseInt(e.target.value) || 1;
-            }
-            if (e.target.classList.contains('days-input')) {
-                prescription[index].days = parseInt(e.target.value) || 1;
-            }
-            updatePrescriptionList(); // Re-render to update the item total
+            if (e.target.classList.contains('quantity-input')) prescription[index].units = parseInt(e.target.value) || 1;
+            if (e.target.classList.contains('days-input')) prescription[index].days = parseInt(e.target.value) || 1;
+            updatePrescriptionList();
         });
 
         prescriptionListContainer.addEventListener('click', (e) => {
@@ -350,7 +288,7 @@
                 const idToRemove = parseInt(e.target.dataset.id);
                 prescription = prescription.filter(item => item.id !== idToRemove);
                 updatePrescriptionList();
-                renderMedicines(searchResults); // Re-render search results to update "Add" buttons
+                renderMedicines(searchResults);
             }
         });
 
@@ -365,47 +303,34 @@
             });
         });
 
-        // --- Modal Logic ---
         function showConfirmModal(message, onConfirm) {
             document.getElementById('confirm-message').textContent = message;
             confirmModal.classList.remove('hidden');
-
             const okBtn = document.getElementById('confirm-ok');
             const cancelBtn = document.getElementById('confirm-cancel');
-
-            const onOkClick = () => {
-                onConfirm();
-                hide();
-            };
-
+            const onOkClick = () => { onConfirm(); hide(); };
             const hide = () => {
                 confirmModal.classList.add('hidden');
                 okBtn.removeEventListener('click', onOkClick);
                 cancelBtn.removeEventListener('click', hide);
             };
-            
             okBtn.addEventListener('click', onOkClick, { once: true });
             cancelBtn.addEventListener('click', hide, { once: true });
         }
 
         generateReceiptBtn.addEventListener('click', () => {
-            document.getElementById('receipt-items').innerHTML = `
-                <table class="w-full text-sm">
-                    <thead><tr class="border-b border-gray-200 dark:border-gray-700"><th class="text-left py-1">Item</th><th class="text-center py-1">Qty</th><th class="text-center py-1">Days</th><th class="text-right py-1">Total</th></tr></thead>
-                    <tbody>${prescription.map(item => `<tr><td class="py-1">${item.name}</td><td class="text-center py-1">${item.units}</td><td class="text-center py-1">${item.days}</td><td class="text-right py-1">৳${(item.unitPrice * item.units * item.days).toFixed(2)}</td></tr>`).join('')}</tbody>
-                </table>`;
+            document.getElementById('receipt-items').innerHTML = `<table class="w-full text-sm"><thead><tr class="border-b"><th class="text-left py-1">Item</th><th class="text-center py-1">Qty</th><th class="text-center py-1">Days</th><th class="text-right py-1">Total</th></tr></thead><tbody>${prescription.map(item => `<tr><td class="py-1">${item.name}</td><td class="text-center py-1">${item.units}</td><td class="text-center py-1">${item.days}</td><td class="text-right py-1">৳${(item.unitPrice * item.units * item.days).toFixed(2)}</td></tr>`).join('')}</tbody></table>`;
             document.getElementById('receipt-date').textContent = new Date().toLocaleDateString();
             document.getElementById('receipt-subtotal').textContent = subtotalEl.textContent;
             document.getElementById('receipt-commission-percent').textContent = commissionInput.value;
             document.getElementById('receipt-commission-deduction').textContent = commissionDeductionEl.textContent;
             document.getElementById('receipt-total').textContent = totalPriceEl.textContent;
             receiptModal.classList.remove('hidden');
-        });
+});
 
         closeReceiptBtn.addEventListener('click', () => receiptModal.classList.add('hidden'));
         printReceiptBtn.addEventListener('click', () => window.print());
 
-        // --- Initial Load ---
         updateThemeIcon();
     });
     </script>
